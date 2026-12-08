@@ -343,6 +343,7 @@
 @@||tlh.gedidigital.it^|
 @@||tms.capitalone.com^|
 @@||torimochi.line-apps.com^|
+@@||tourism.visitorlando.com^|
 @@||tr.rdrtr.com^|
 @@||track.rutarget.ru^|
 @@||track.webgains.com^|
@@ -656,7 +657,6 @@ wykop.pl$badfilter
 ||092109.com^
 ||09241190c8.com^
 ||0924201a0b.com^
-||092dab5c34.ee06d8c0f3.com^
 ||0937562748.com^
 ||093yuht.com^
 ||0942b5p.0942b5a707ef15f34ab35d715dcb2a66f5598c16.com^
@@ -1584,7 +1584,6 @@ wykop.pl$badfilter
 ||12txt.com^
 ||12u.info^
 ||12x30.net^
-||12xelagua.org^
 ||12xhardcore.com^
 ||12ypksztq.com^
 ||12yr3wkwi5.com^
@@ -2493,7 +2492,6 @@ wykop.pl$badfilter
 ||22qt1c4n.xyz^
 ||22slots.com^
 ||22svkcdbyp.com^
-||22trs10.curson8n.com.br^
 ||22vie9ula.com^
 ||22yy6.com^
 ||22zalo.com^
@@ -2691,6 +2689,7 @@ wykop.pl$badfilter
 ||2837e2d3e4.com^
 ||285be011b5.413b3514f8.com^
 ||28a0578796.com^
+||28bwhny67o.com^
 ||28cb84740b.com^
 ||28d8f2171f.com^
 ||28ee238dde8640af.hd-plus.de^
@@ -3370,7 +3369,6 @@ wykop.pl$badfilter
 ||3b9d481d08.com^
 ||3ba1e5d478.com^
 ||3bc2.icrnhv2r4wcu4ult4t9pt2bb43n6j.cyou^
-||3bc2a6115d.com^
 ||3bcfbe6fbf.com^
 ||3bet.baby^
 ||3bet.bike^
@@ -3515,6 +3513,7 @@ wykop.pl$badfilter
 ||3j4q5cto91qe7x6xm6c5.cyou^
 ||3j4vjpx7k.com^
 ||3j8c56p9.de^
+||3jbexoee2j874ghlm76nme2vg.cfd^
 ||3jia5.com^
 ||3jkb97w0tp.com^
 ||3k2frl8r79.com^
@@ -5043,12 +5042,14 @@ wykop.pl$badfilter
 ||6vspt720xf.com^
 ||6w1.sharedlinkconnect.com^
 ||6w4ix4bxz1.com^
+||6w85rh77c39hnr3woelk2gf.cfd^
 ||6who4to62x56k6.w16flzftb66fmilzr1y7b.cyou^
 ||6wnybybh121q1jn9y3cfqb8ijym.cfd^
 ||6wu76ymne6gxq15.cfd^
 ||6wzdsf.ru^
 ||6x0gmnmz4.com^
 ||6x6iyrnym5uqpi.rest^
+||6xegvp2jai.com^
 ||6xhhygpw2z8bnp2x1h26m4k762qyuy4pt.cfd^
 ||6xigema.com^
 ||6xmgu8ocyqj9ujfv8vbqv.y6c6518mol6ye73.cyou^
@@ -5487,6 +5488,7 @@ wykop.pl$badfilter
 ||7ojze6gy31eprr42y.cfd^
 ||7ooo.ru^
 ||7oumxpup2wfqjeyclo.rest^
+||7p03iazo3n.com^
 ||7pe17z68y.com^
 ||7pk.com^
 ||7ploraon.com^
@@ -5749,7 +5751,6 @@ wykop.pl$badfilter
 ||88lajs2.com^
 ||88lajs4.com^
 ||88lotte.com^
-||88new.cc^
 ||88ng.com^
 ||88online.live^
 ||88online.me^
@@ -5841,6 +5842,7 @@ wykop.pl$badfilter
 ||8e7b6dbd30.b7eec80344.com^
 ||8ea1272194.com^
 ||8ecc2aee4f.com^
+||8ehgnkienng6y4nukjle11z.cfd^
 ||8ehhtsv9bo7i.monkeylearn.com^
 ||8enr.29ilxt25vjwn6p4h1.cyou^
 ||8eo93qj18r.com^
@@ -6347,6 +6349,7 @@ wykop.pl$badfilter
 ||9ey943k86ocip5t7g7kn6872x4.rest^
 ||9eys3zjja.com^
 ||9f0usaep8c.com^
+||9f0v3lpzag.com^
 ||9f3.fiqolvmbw4y5ve7itmp4gz7qmf.cyou^
 ||9f38fe9b98.com^
 ||9f88a926f4.com^
@@ -6395,6 +6398,7 @@ wykop.pl$badfilter
 ||9kkf51ovqex1.com^
 ||9kkjfywjz50v.www.eventus.io^
 ||9kos5nsw7.com^
+||9kp3x2unbfx7t4mox2.rest^
 ||9kqh3r24zv.com^
 ||9kvnwwkj.pandasuite.io^
 ||9kvptcrbor.data.adobedc.net^
@@ -7969,7 +7973,6 @@ wykop.pl$badfilter
 ||a8clk.star-mall.net^
 ||a8clk.starwifi.jp^
 ||a8clk.stken.owners-age.com^
-||a8clk.store.kadokawa.co.jp^
 ||a8clk.store.mago-ch.com^
 ||a8clk.stst-used.com^
 ||a8clk.stylestore.jp^
@@ -8864,7 +8867,6 @@ wykop.pl$badfilter
 ||aaa.tumanyi.com^
 ||aaa.vidox.net^
 ||aaa222222222theeeennnnticatorserviceessfavvvvvvvvvvvvvvv.s3.eu-central-3.ionoscloud.com^
-||aaa333.adrianvegaai.online^
 ||aaaa.jawfp2.org^
 ||aaaa.nocor.jp^
 ||aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa.com^
@@ -9153,6 +9155,7 @@ wykop.pl$badfilter
 ||abbppendices.info^
 ||abbqns.gowabi.com^
 ||abbserver.globalbookpublishing.com^
+||abbxinxfaq.in^
 ||abbywintersnudes.thumblogger.com^
 ||abbyychina.com^
 ||abc-ads.com^
@@ -9191,7 +9194,6 @@ wykop.pl$badfilter
 ||abc.countrysidecosmetics.co.uk^
 ||abc.cp-praxis.ch^
 ||abc.cranberrybd.com^
-||abc.decorationathome.fr^
 ||abc.demandvictory.com^
 ||abc.devries-home.de^
 ||abc.dooccn.com^
@@ -9206,7 +9208,6 @@ wykop.pl$badfilter
 ||abc.eugfashion.com^
 ||abc.everglobe.de^
 ||abc.evinel.com^
-||abc.exclusiveworldbd.com^
 ||abc.fahimtrader1.fahimtrader.xyz^
 ||abc.finsoffat.fi^
 ||abc.fireprooftrades.com^
@@ -9215,7 +9216,6 @@ wykop.pl$badfilter
 ||abc.funidata.fi^
 ||abc.fusiongrace.com^
 ||abc.garwoh.de^
-||abc.gemora.shop^
 ||abc.gg368.vip^
 ||abc.goldenbath.gr^
 ||abc.googadgets.com^
@@ -9226,7 +9226,6 @@ wykop.pl$badfilter
 ||abc.hkepc.net^
 ||abc.hse-network.com^
 ||abc.hyggebikes.com^
-||abc.industrialautomationco.com^
 ||abc.injawellness.com^
 ||abc.innovam-international.com^
 ||abc.innovam.nl^
@@ -9742,6 +9741,7 @@ wykop.pl$badfilter
 ||abrasivefirsthandsadly.com^
 ||abrasiveslayerrequires.com^
 ||abraumwracks.cfd^
+||abrbmtyuhaies.online^
 ||abrds.oneoff.world^
 ||abreastebook.com^
 ||abreedhokan.com^
@@ -9991,7 +9991,6 @@ wykop.pl$badfilter
 ||acb.vn-c.xyz^
 ||acb.vn-ol.top^
 ||acbbank.xyz^
-||acbd.holylandprayer.com^
 ||acbogaffmdurj.site^
 ||acbp0020171456.page.tl^
 ||acbras.com^
@@ -10926,7 +10925,6 @@ wykop.pl$badfilter
 ||ad-mediation.mochall.com^
 ||ad-mediation.tuanguwen.com^
 ||ad-miner.com^
-||ad-mix.de^
 ||ad-mixr.com^
 ||ad-move.jp^
 ||ad-mxq.shortv.net^
@@ -13636,7 +13634,6 @@ wykop.pl$badfilter
 ||adobe.autoscout24.ro^
 ||adobe.autoscout24.ru^
 ||adobe.autoscout24.se^
-||adobe.bccard.com^
 ||adobe.bupaglobal.com^
 ||adobe.chinesology.com^
 ||adobe.comex.galicia.ar^
@@ -13658,7 +13655,6 @@ wykop.pl$badfilter
 ||adobe.mooncake.mira-eshop.com^
 ||adobe.muemue.hk^
 ||adobe.navenegocios.ar^
-||adobe.ohpointcard.com^
 ||adobe.pmi.org^
 ||adobe.research.galicia.ar^
 ||adobe.sodimac.cl^
@@ -19081,7 +19077,6 @@ wykop.pl$badfilter
 ||aft.hardfest.nl^
 ||aft.hypnose-raves.nl^
 ||aft.inhetvolkspark.nl^
-||aft.kingdance.nl^
 ||aft.lucify.hardfest-events.nl^
 ||aft.newblaze.hardfest-events.nl^
 ||aft.onderderadarfestival.nl^
@@ -19109,6 +19104,7 @@ wykop.pl$badfilter
 ||aftyhytidvhkw.website^
 ||aftynepaxai.com^
 ||afubffmmbpepd.space^
+||afudnpcsipcjx.online^
 ||afuit.functionofbeauty.com^
 ||afunnygames.com^
 ||afutfjyhihsdy.space^
@@ -19161,10 +19157,12 @@ wykop.pl$badfilter
 ||agatorkoaltor.com^
 ||agattlaidvkmm.website^
 ||agaux.com^
+||agavesjokier.com^
 ||agavstdlunmyb.website^
 ||agbcrilvyxnoeb.com^
 ||agbebd.marketing411.com^
 ||agbet.co^
+||agbgzfclbclwc.online^
 ||agbmkhorbeeqf.space^
 ||agbong88.com^
 ||agcdn.com^
@@ -19365,6 +19363,7 @@ wykop.pl$badfilter
 ||agoqaa.stockmann.com^
 ||agorahtag.tech^
 ||agort.xyz^
+||agospopal.click^
 ||agossuoeach.com^
 ||agoutabinzuru.cfd^
 ||agoutiwwesdiscreeter.info^
@@ -20410,7 +20409,6 @@ wykop.pl$badfilter
 ||al.marukajozo-shop.jp^
 ||al.masuyone.com^
 ||al.megumistory.jp^
-||al.mikegray.jp^
 ||al.milanoo.com^
 ||al.mitsubachi-note.com^
 ||al.mizunoes.com^
@@ -20609,22 +20607,16 @@ wykop.pl$badfilter
 ||aldideal.eyhjplot.shop^
 ||aldideal.kdfomxgn.shop^
 ||aldideal.mbksoqzv.shop^
-||aldideal.qaglobalhubef.shop^
 ||aldideal.qjnpfdxc.shop^
-||aldideal.yxepdealzone.shop^
 ||aldideals.acornfieldgrocer.shop^
 ||aldideals.acornfieldpantry.shop^
 ||aldidequegh.cfd^
 ||aldieu.ciremo.shop^
 ||aldieu.elvicasave.shop^
-||aldieu.fermionfield.shop^
-||aldieu.neutrinonook.shop^
 ||aldieu.powerero.com^
 ||aldieu.powerivoa.com^
 ||aldieu.powernora.com^
-||aldieu.sybookhubnl.shop^
 ||aldieu.techaroa.com^
-||aldieu.voidvale.shop^
 ||aldieu.voltaroa.com^
 ||aldieu.volteloa.com^
 ||aldieu.voltivoa.com^
@@ -21808,6 +21800,7 @@ wykop.pl$badfilter
 ||amgs5.com^
 ||amh-whatsapp.com^
 ||amhen.com^
+||amhiassou.com^
 ||amhrzucur.com^
 ||amhsatowrjaf.in^
 ||ami.coppermakersquare.com^
@@ -25708,7 +25701,6 @@ wykop.pl$badfilter
 ||analytics.lopegames.com^
 ||analytics.loreframe.app^
 ||analytics.lostconnection.de^
-||analytics.lovemoney.com^
 ||analytics.loyalty-program.motorola-cloud.com^
 ||analytics.lrf.se^
 ||analytics.lrvt.de^
@@ -27337,6 +27329,7 @@ wykop.pl$badfilter
 ||analytics.smagpamadrid.com^
 ||analytics.smallpdf.com^
 ||analytics.smapone.com^
+||analytics.smark.net^
 ||analytics.smart.mercedes-benz.com^
 ||analytics.smartlabs.tv^
 ||analytics.smartlayersolutions.com^
@@ -28816,6 +28809,7 @@ wykop.pl$badfilter
 ||anews7.nvwu.com^
 ||anewyoufitness.com^
 ||aneysrbzvegua.space^
+||anezehcubbing.click^
 ||anf-whatsapp.com^
 ||anfblijzchzbr.site^
 ||anfclnzyegrtz.space^
@@ -30466,7 +30460,6 @@ wykop.pl$badfilter
 ||api.imoodonto.com.br^
 ||api.impactoautomacao.com.br^
 ||api.impactotecnologia.com.br^
-||api.impastiitaliani.com.br^
 ||api.imperialbet.xyz^
 ||api.imperiodacanastra.com^
 ||api.imperiodostecidosonline.com.br^
@@ -30777,7 +30770,6 @@ wykop.pl$badfilter
 ||api.oharaacademy.com.br^
 ||api.oilhouse.com.bd^
 ||api.olisoperfeito.com.br^
-||api.omanualdomecanico.online^
 ||api.onlinesystemmethod.com^
 ||api.ootoo.co.kr^
 ||api.open.oppomobile.com^
@@ -33461,6 +33453,7 @@ wykop.pl$badfilter
 ||areaflix.com^
 ||areareweld.com^
 ||areasnap.com^
+||arecaupcrowd.cfd^
 ||areekcookee.rest^
 ||areekwiney.com^
 ||arega.petalsgummies.com^
@@ -33766,6 +33759,7 @@ wykop.pl$badfilter
 ||artiooficers.info^
 ||artissanat.fr^
 ||artistchristinacarmel.ericksonbuilt.com^
+||artistdid.com^
 ||artistestate.com^
 ||artisticcoast.info^
 ||artisticcoast.pro^
@@ -34140,7 +34134,6 @@ wykop.pl$badfilter
 ||asiabay.shop^
 ||asiabayshop.com^
 ||asiacpx.com^
-||asiacuan303-site.pro^
 ||asiafilm.org^
 ||asiafind1.com^
 ||asiafriendfinder.com^
@@ -34591,6 +34584,7 @@ wykop.pl$badfilter
 ||astrologyflyabletruth.com^
 ||astronautlividlyreformer.com^
 ||astronconvey.cfd^
+||astronomyfitmisguided.com^
 ||astropeach.com^
 ||astrosy1.com^
 ||astrsk.net^
@@ -35109,8 +35103,6 @@ wykop.pl$badfilter
 ||attribution.airbridge.io^
 ||attribution.batesfootwear.com^
 ||attribution.grasshoppers.com^
-||attribution.hushpuppies.com^
-||attribution.keds.com^
 ||attribution.lebara.com^
 ||attribution.report^
 ||attribution.sperry.com^
@@ -35797,6 +35789,7 @@ wykop.pl$badfilter
 ||avramstroy.ru^
 ||avred.online^
 ||avredpzsensto.online^
+||avrpfjdxutjuw.online^
 ||avrqa.estellabartlett.com^
 ||avrsht.wolfsburger-jobanzeiger.de^
 ||avrsvlkv.com^
@@ -35925,6 +35918,7 @@ wykop.pl$badfilter
 ||awgrxtcvxnjqa.online^
 ||awgsaxnzev.in^
 ||awheftdbl.com^
+||awhihqvroworu.space^
 ||awhiledad.com^
 ||awhilediplomagloss.com^
 ||awigkovfqfjkb.website^
@@ -36407,6 +36401,7 @@ wykop.pl$badfilter
 ||azhhrdxzehqez.site^
 ||azhmv.francesvalentine.com^
 ||azhobfzcwtxvj.website^
+||azhvgxlvxasml.space^
 ||azilianabakas.cfd^
 ||azimuthsifters.cyou^
 ||aziqhpijhudvv.online^
@@ -36772,6 +36767,7 @@ wykop.pl$badfilter
 ||b4afsapz0.com^
 ||b4g7k9d2.com^
 ||b4q8n1x7m3r9v0z5ge.live^
+||b4t8i4xef9y4ohzjq7it3.cfd^
 ||b4v8n1.filmnadvd.sk^
 ||b52.cc^
 ||b52.club^
@@ -36845,6 +36841,7 @@ wykop.pl$badfilter
 ||b7tp47v2nb3x-a.akamaihd.net^
 ||b7zyb7coycfouw.cfd^
 ||b8036a31fa.com^
+||b80seixz08.com^
 ||b80wsvgkfc.com^
 ||b8442ed1e4.9365e2dd1f.com^
 ||b85752dc92.14c9b8ef90.com^
@@ -37297,6 +37294,7 @@ wykop.pl$badfilter
 ||balmyrind.com^
 ||baloe.xyz^
 ||baloeazsxqyuz.online^
+||balolosyrupybeennut.cfd^
 ||balook.com^
 ||balor-ghn.com^
 ||balox.xyz^
@@ -37341,6 +37339,7 @@ wykop.pl$badfilter
 ||ban.tipsport.sk^
 ||ban.zab.ru^
 ||banagolivedo.cfd^
+||banalennui.com^
 ||banamertur.com^
 ||banana.amazingtoys.ch^
 ||banana.arabtoons.net^
@@ -37389,6 +37388,7 @@ wykop.pl$badfilter
 ||bandicoot.mohit.dev^
 ||bandicoot.sigerr.org^
 ||bandiedtitanyl.com^
+||banditsschmitz.cyou^
 ||bandletscobs.qpon^
 ||bandoraclink.com^
 ||bandswell.com^
@@ -37931,6 +37931,7 @@ wykop.pl$badfilter
 ||basicallyspacecraft.com^
 ||basicconfig.com^
 ||basicflow.stape.dev^
+||basicmeet.com^
 ||basicstat.com^
 ||basilfish.com^
 ||basilic.io^
@@ -38314,7 +38315,6 @@ wykop.pl$badfilter
 ||bcmbmedbqx.top^
 ||bcmediagroup.com^
 ||bcmimhkecgwfj.space^
-||bcmjh.rebecca-kyle.com^
 ||bcmoney.xyz^
 ||bcnewltd.club^
 ||bcnproduction.com^
@@ -38383,7 +38383,6 @@ wykop.pl$badfilter
 ||bd-p2p.pull.yximgs.com^
 ||bd-retrieval1.2345.com^
 ||bd-s.baixing.net^
-||bd.abarashbo.com^
 ||bd.ahsrst.cn^
 ||bd.alamfashion.xyz^
 ||bd.allhouseplan.com^
@@ -39017,6 +39016,7 @@ wykop.pl$badfilter
 ||beentoimbredhaikwan.cyou^
 ||beeparentdo.com^
 ||beepergaily.com^
+||beepmess.com^
 ||beer2s.millerbrewing.com^
 ||beerfamilytree.com^
 ||beergeneralization.com^
@@ -39378,6 +39378,7 @@ wykop.pl$badfilter
 ||berlinprotocols.shop^
 ||berlinstil.de^
 ||berlipurplin.com^
+||bermnowy.rest^
 ||berninischulz.anunciojuridico.com.br^
 ||beroll.ru^
 ||beroxoy.pro^
@@ -40343,7 +40344,6 @@ wykop.pl$badfilter
 ||bhs.aminovault.com^
 ||bhs.apexbiosupply.com^
 ||bhs.apexpeptidesupply.com^
-||bhs.ascensionpeptides.com^
 ||bhs.atomixresearch.com^
 ||bhs.atomlabs.info^
 ||bhs.aurumpeptidelabs.com^
@@ -40789,6 +40789,7 @@ wykop.pl$badfilter
 ||bifrost.pl^
 ||bifvabfroza.in^
 ||bifyeldv.top^
+||bifzjtmkdufez.website^
 ||big-bang-ads.com^
 ||big-brief.com^
 ||big-cash.fr^
@@ -40922,6 +40923,7 @@ wykop.pl$badfilter
 ||bikearena.shop^
 ||bikeexerciser.com^
 ||bikemanw.com^
+||bikeparade.net^
 ||bikepaws.com^
 ||bikeplanet.shop^
 ||bikesattel.at^
@@ -40947,6 +40949,7 @@ wykop.pl$badfilter
 ||bildirimat.com^
 ||bildirnet.com^
 ||bildirt.com^
+||bilgelaziesedam.cfd^
 ||bilgin.pro^
 ||bilingualgeek.com^
 ||bilinkexchang.com^
@@ -41163,6 +41166,7 @@ wykop.pl$badfilter
 ||biqizo.vixpaulahermanny.com^
 ||biqtlcqiutnjk.online^
 ||biqubao.com^
+||biqytuzhmxprl.website^
 ||bircherlycium.click^
 ||birchflarechurch.com^
 ||bird.brondby.com^
@@ -41304,7 +41308,6 @@ wykop.pl$badfilter
 ||biticodes-app.com^
 ||biticodes.com^
 ||biticonsbank.com^
-||bitify.hydroetculture.com^
 ||bitiiy.com^
 ||bitiplex.ai^
 ||bitiq.live^
@@ -41497,7 +41500,6 @@ wykop.pl$badfilter
 ||bjrnhbqgaabez.website^
 ||bjs.com.data.adobedc.net^
 ||bjs.faxingzhan.com^
-||bjscjsd.com^
 ||bjsldgjjisnew.online^
 ||bjsr03odzu.com^
 ||bjsvp*.space^
@@ -41966,12 +41968,12 @@ wykop.pl$badfilter
 ||blog.techpointspot.com^
 ||blog.thehealthsecretsdiary.com^
 ||blog.thenewyoukpost.com^
-||blog.top5.co^
 ||blog.trinityconsultants.com^
 ||blog.with2.net^
 ||blog104.com^
 ||blog2026.online^
 ||blogad.com.tw^
+||blogad01.myweb.hinet.net^
 ||blogads.com^
 ||blogads.de^
 ||blogadswap.com^
@@ -42655,6 +42657,7 @@ wykop.pl$badfilter
 ||bnsmoi.valx.jp^
 ||bnstero.com^
 ||bnsthnozabfpi.online^
+||bnsuqmgwak.com^
 ||bnt-whatsapp.com^
 ||bntech.io^
 ||bntpbhktnkjrn.site^
@@ -43204,7 +43207,6 @@ wykop.pl$badfilter
 ||bore.pub^
 ||boreaddingobserve.com^
 ||borealcredvexsoft.com^
-||borealisglow.shop^
 ||boreasnetsuke.com^
 ||boreconcoursesentence.com^
 ||boredcrown.com^
@@ -43364,6 +43366,7 @@ wykop.pl$badfilter
 ||bouncyarrow.me^
 ||bouncybowl.info^
 ||bouncycircle.biz^
+||bouncyflame.com^
 ||bouncykayak.com^
 ||bouncymango.com^
 ||bouncyproperty.com^
@@ -43737,6 +43740,7 @@ wykop.pl$badfilter
 ||brakedteacup.rest^
 ||brakiefissive.com^
 ||braldanis.com^
+||brambleworks.xyz^
 ||bramerirent.eccocar.com^
 ||bramka-sms-za-darmo.pl^
 ||bramka.org^
@@ -44426,6 +44430,7 @@ wykop.pl$badfilter
 ||brookedmacaca.com^
 ||brookercreekcontent.com^
 ||brookharborstudio.bond^
+||brooklotus.com^
 ||brooklynway.openapp.link^
 ||brookmonta.com^
 ||brookrivet.com^
@@ -44603,6 +44608,7 @@ wykop.pl$badfilter
 ||bruny.net.anwalt.de^
 ||brunyxa-celytran.net^
 ||brusbfjvwpaqx.online^
+||brushedpoly.com^
 ||brushetenglandagacant.qpon^
 ||brushetlengthychorous.cyou^
 ||brusklylawton.com^
@@ -44632,6 +44638,7 @@ wykop.pl$badfilter
 ||brxdxu.ardennes-etape.nl^
 ||brxfinance.com^
 ||brxqlwrzcpcvx.website^
+||brxuzgpjnykea.website^
 ||bryanapps2.club^
 ||bryanyippie.com^
 ||brycys.24mx.se^
@@ -44734,6 +44741,7 @@ wykop.pl$badfilter
 ||bsptz.shopthemint.com^
 ||bspyoibtwrrc.com^
 ||bsqhqpzlidgjj.site^
+||bsrhfkduruehf.online^
 ||bsrji.bestgarlicsupplements.com^
 ||bsrkt.com^
 ||bsrowab.shop^
@@ -45242,6 +45250,7 @@ wykop.pl$badfilter
 ||bunaersam.info^
 ||bunchbox.co^
 ||bunchhigher.com^
+||buncossquail.click^
 ||bundasnovinhas.com^
 ||bundersiding.cyou^
 ||bundesanzeiger.fr^
@@ -45733,6 +45742,7 @@ wykop.pl$badfilter
 ||bwg-whatsapp.com^
 ||bwgabpdgm.com^
 ||bwgbqdhuyvkqu.site^
+||bwgtqwn7m2fknhkx1nx8zl2nm555.cfd^
 ||bwh-whatsapp.com^
 ||bwi-whatsapp.com^
 ||bwin.com^
@@ -46443,7 +46453,6 @@ wykop.pl$badfilter
 ||c22x1.xcdn.ovh^
 ||c2505048e9.com^
 ||c296565d82.f32bcceea3.com^
-||c2a7e16670.3bc2a6115d.com^
 ||c2b92903fa.com^
 ||c2c.vdberg-autoimport.nl^
 ||c2c24.pl^
@@ -46918,7 +46927,6 @@ wykop.pl$badfilter
 ||callrail.com^
 ||callreports.com^
 ||calls.thecaseadvisors.com^
-||calls.uptownleads.com^
 ||calltouch.ru^
 ||calltrack.co^
 ||calltrackingmetrics.com^
@@ -47308,6 +47316,7 @@ wykop.pl$badfilter
 ||canopylabs.com^
 ||canovaelectric.com^
 ||canpeoplefx.site^
+||canplate.com^
 ||canrwhwfhzobw.space^
 ||canseealltheugline.org^
 ||canseldomsulphur.com^
@@ -47325,6 +47334,7 @@ wykop.pl$badfilter
 ||cantonreporter.com^
 ||cantorspaver.com^
 ||cantpass.com^
+||cantrapcuit.click^
 ||cantripobliges.com^
 ||cantseeme.dapper.agency^
 ||canttouchme.adsimpact.nl^
@@ -47481,7 +47491,6 @@ wykop.pl$badfilter
 ||capi.depilarte.co^
 ||capi.desafio3detox.online^
 ||capi.deszinetalks.com^
-||capi.dhakafoodservice.com^
 ||capi.diabel.dentist^
 ||capi.digitaltoolslab.com^
 ||capi.direitolivrebrasil.com.br^
@@ -47685,7 +47694,6 @@ wykop.pl$badfilter
 ||capi.proyarnstudio.com^
 ||capi.pureinkbkk.com^
 ||capi.qarabic.net^
-||capi.qutobd.com^
 ||capi.radianbazar.com^
 ||capi.rasenduenger-abo.ch^
 ||capi.reconfigure-se.com^
@@ -48230,6 +48238,7 @@ wykop.pl$badfilter
 ||carefulcoffee.org^
 ||carefuldolls.com^
 ||carefultiger.com^
+||carefulwater.com^
 ||carelessnurse.com^
 ||carelyst.com^
 ||carepay.gaf.com^
@@ -48255,6 +48264,7 @@ wykop.pl$badfilter
 ||caringcoyote.com^
 ||caringdonut.com^
 ||caringfinch.com^
+||caringhill.org^
 ||caringmango.pro^
 ||caringmink.com^
 ||caringshake.com^
@@ -49036,6 +49046,7 @@ wykop.pl$badfilter
 ||cbdm.weathercn.com^
 ||cbdqehoncaict.site^
 ||cbds.news^
+||cbdvspxpjxzag.space^
 ||cbe3ab8bc7.com^
 ||cben1.net^
 ||cben9a9s1.com^
@@ -49050,6 +49061,7 @@ wykop.pl$badfilter
 ||cbfor49836.click^
 ||cbfvq.aloha.com^
 ||cbfvr.dumasai.co^
+||cbgfrrohe.com^
 ||cbgyhe.cn^
 ||cbh.hl.cn^
 ||cbh365.club^
@@ -49797,6 +49809,7 @@ wykop.pl$badfilter
 ||cdn.jhoncj.com^
 ||cdn.jiuzhilan.com^
 ||cdn.jkpes.com^
+||cdn.jllstudio.com^
 ||cdn.johov.com^
 ||cdn.jquery-cdn.cc^
 ||cdn.jquery-uim.download^
@@ -49861,7 +49874,6 @@ wykop.pl$badfilter
 ||cdn.meno-me.com^
 ||cdn.mequoda.com^
 ||cdn.metalocator.com^
-||cdn.metodolumens.com.br^
 ||cdn.metrike.com^
 ||cdn.mgln.ai^
 ||cdn.mircheigeshoa.com^
@@ -50766,6 +50778,7 @@ wykop.pl$badfilter
 ||certainlyyum.com^
 ||certainmoss.com^
 ||certainpapaya.pro^
+||certainradish.com^
 ||certainsugar.com^
 ||certainwing.com^
 ||certainwolveshonestly.com^
@@ -51201,6 +51214,7 @@ wykop.pl$badfilter
 ||changshuohr.net^
 ||changyangadvertising.com^
 ||changyi21.cn^
+||chankwalliesowenia.cfd^
 ||chanle79.me^
 ||chanlemmo.com^
 ||chanlemomo.cc^
@@ -51617,7 +51631,6 @@ wykop.pl$badfilter
 ||chicken.clerklabs.com^
 ||chicken.couleur.io^
 ||chicken.p2pmarketdata.com^
-||chicken.redbrushart.com^
 ||chicken18.com^
 ||chickenroad-jouer.fr^
 ||chickenroad-online.fr^
@@ -52401,7 +52414,6 @@ wykop.pl$badfilter
 ||ck.matratzen-nach-mass.de^
 ||ck.ncclick.co.kr^
 ||ck.storematch.jp^
-||ck.upyhyczh9repu9xkvlhtv3e.cfd^
 ||ck.wohnwagenmatratzen.com^
 ||ck.zzipps.com^
 ||ck123.io^
@@ -52849,7 +52861,6 @@ wykop.pl$badfilter
 ||click-eu-v4.expdirclk.com^
 ||click-eu-v4.explmclk.com^
 ||click-eu-v4.explodasclksec.com^
-||click-eu-v4.explorclk.com^
 ||click-eu-v4.expmclck.com^
 ||click-eu-v4.expmidclk.com^
 ||click-eu-v4.expmnclick.com^
@@ -52923,7 +52934,6 @@ wykop.pl$badfilter
 ||click-v4.explmclk.com^
 ||click-v4.explodasclksec.com^
 ||click-v4.explodnmainclck.com^
-||click-v4.explorclk.com^
 ||click-v4.expmclck.com^
 ||click-v4.expmidclk.com^
 ||click-v4.expmnclick.com^
@@ -53342,7 +53352,6 @@ wykop.pl$badfilter
 ||clicks.traffictrader.net^
 ||clicks.tunein.com^
 ||clicks.tyuwq.com^
-||clicks.uptownleads.com^
 ||clicks.variis.com^
 ||clicks.virtuagirl.com^
 ||clicks.virtuagirlhd.com^
@@ -53727,6 +53736,7 @@ wykop.pl$badfilter
 ||clnbze.to.com.pl^
 ||clnbze.wspolczesna.pl^
 ||clncmuylcjgzb.online^
+||clnirguokeckc.website^
 ||clnkq.thebeardstruggle.com^
 ||clnmetrics.cisco.com^
 ||clnnusgbmqhnr.space^
@@ -54062,6 +54072,7 @@ wykop.pl$badfilter
 ||cloudwp.io^
 ||cloudx.io^
 ||cloudy-inevitable.pro^
+||cloudyagate.com^
 ||cloudybamboo.com^
 ||cloudybarn.com^
 ||cloudylemon.pro^
@@ -54212,6 +54223,7 @@ wykop.pl$badfilter
 ||cm65.com^
 ||cm8.co-motion.ca^
 ||cm88.com^
+||cma88.vip^
 ||cmads.sv.publicus.com^
 ||cmads.us.publicus.com^
 ||cmadserver.de^
@@ -55155,7 +55167,6 @@ wykop.pl$badfilter
 ||collect.aof.dk^
 ||collect.arenowusa.store^
 ||collect.arrhythmiaacademy.com^
-||collect.artopstore.com^
 ||collect.asc-aqua.org^
 ||collect.asetek.com^
 ||collect.ashburyheights.co.nz^
@@ -55391,7 +55402,6 @@ wykop.pl$badfilter
 ||collect.safetias.online^
 ||collect.samuelryde.com^
 ||collect.sas.com^
-||collect.satatakarmakarstore.com^
 ||collect.scholarlyhelp.com^
 ||collect.scleasing.dk^
 ||collect.sculptedbyaimee.co.uk^
@@ -57217,7 +57227,6 @@ wykop.pl$badfilter
 ||connect.wentworthpuzzles.com^
 ||connect.wfd.hcahealthcare.com^
 ||connect.williamcorbier.com^
-||connect.worksperity.com^
 ||connect.xfull.com.br^
 ||connect.xo.com^
 ||connect.yallahmeals.com^
@@ -57985,6 +57994,7 @@ wykop.pl$badfilter
 ||cookeatshare.fr^
 ||cookedburpedlaptop.cyou^
 ||cookedupper.pro^
+||cookeefother.rest^
 ||cookevegas.com^
 ||cookie-accept.com^
 ||cookie-bar.conversionbear.com^
@@ -59398,6 +59408,7 @@ wykop.pl$badfilter
 ||cps.360buy.com^
 ||cps.yaoqing.com^
 ||cpsekmar.cuvee-privee.ma^
+||cpsfouymcpbmur.com^
 ||cpsmbor.ensorings.com^
 ||cpsml.redletterdays.co.uk^
 ||cpsst.shirtigo.com^
@@ -59951,6 +59962,7 @@ wykop.pl$badfilter
 ||crhvgfrhzsxmu.site^
 ||cri.harvardpilgrim.org^
 ||cribleborate.com^
+||cribralefface.click^
 ||cricbattle.com^
 ||cricdensest.com^
 ||crickball.com^
@@ -60481,7 +60493,6 @@ wykop.pl$badfilter
 ||csgohunt.com^
 ||csgojackpot.com^
 ||csgojoker.com^
-||csgoldpot.com^
 ||csgolive.com^
 ||csgolotto.net^
 ||csgolounge.com^
@@ -60911,7 +60922,6 @@ wykop.pl$badfilter
 ||ctx.candykingstore.com^
 ||ctx.care-assist.io^
 ||ctx.catalyst-cannabis.com^
-||ctx.chelseacannabis.co^
 ||ctx.clearear.ie^
 ||ctx.contact.valleyspringrecovery.com^
 ||ctx.cozycannabisdispensary.com^
@@ -61552,6 +61562,7 @@ wykop.pl$badfilter
 ||customfingerprints.bablosoft.com^
 ||customize.dtiserv.com^
 ||customize.titanfactorydirect.com^
+||customizejackets.com^
 ||customizerbox.com^
 ||customserver.zerolabs.co^
 ||customslandagency.com^
@@ -61845,6 +61856,7 @@ wykop.pl$badfilter
 ||cwtervpgcjuqa.website^
 ||cwtihirfcakbp.site^
 ||cwtnpitb.resonixsoundsolutions.com^
+||cwtrechal.cfd^
 ||cwtss.connection.com^
 ||cwttam.conga.com^
 ||cwtux.35bx.mareehaute.vin^
@@ -62173,6 +62185,7 @@ wykop.pl$badfilter
 ||czkawka.org^
 ||czkcwjtgn8tcf8lr.cyou^
 ||czkmdegerotnv.site^
+||czlukxfbsajri.online^
 ||czlyjx.merebe.co.kr^
 ||czmbp.evenflo.com^
 ||czmxjqgkoagvv.online^
@@ -62563,7 +62576,6 @@ wykop.pl$badfilter
 ||d.inspect-ar.com^
 ||d.islandloot.com^
 ||d.isototaal.nl^
-||d.janarajones.com^
 ||d.jeremyloreau.com^
 ||d.jobs.kpn.com^
 ||d.jotanunes.com^
@@ -62608,7 +62620,6 @@ wykop.pl$badfilter
 ||d.liveoptimum.co^
 ||d.ljusdesign.lighting^
 ||d.love4porn.com^
-||d.lykaia-nutrition.de^
 ||d.m-net.de^
 ||d.mafriosonline.com.br^
 ||d.mail.levi.com^
@@ -62859,14 +62870,12 @@ wykop.pl$badfilter
 ||d.vehgroshop.be^
 ||d.vehgroshop.co.uk^
 ||d.vehgroshop.com^
-||d.vehgroshop.cz^
 ||d.vehgroshop.de^
 ||d.vehgroshop.dk^
 ||d.vehgroshop.es^
 ||d.vehgroshop.fr^
 ||d.vehgroshop.it^
 ||d.vehgroshop.nl^
-||d.vehgroshop.pl^
 ||d.vehgroshop.se^
 ||d.vehgroshop.sk^
 ||d.velehome.com^
@@ -64840,7 +64849,6 @@ wykop.pl$badfilter
 ||daima.diaoben.net^
 ||daima.ijq.tv^
 ||daima.jiazhao.com^
-||daima.mubite.cn^
 ||daima.yggk.net^
 ||daima.ysdui.com^
 ||daimg.encar.com^
@@ -65190,6 +65198,7 @@ wykop.pl$badfilter
 ||dashingdrop.com^
 ||dashingleather.com^
 ||dashracegear.net^
+||dashww.hotscopes.net^
 ||dasistnews.net^
 ||dasperdolus.com^
 ||dasspielderlust.de^
@@ -67277,7 +67286,6 @@ wykop.pl$badfilter
 ||data-fe7ee41789.apps.iocnt.de^
 ||data-febb5dffb0.bigfm.de^
 ||data-febb5dffb0.bigkarriere.de^
-||data-febb5dffb0.fashionzone.de^
 ||data-fee2664334.petbook.de^
 ||data-ff3e44cd2a.apps.iocnt.de^
 ||data-ff5b197ecc.traceparts.com^
@@ -68593,7 +68601,6 @@ wykop.pl$badfilter
 ||data.email.firestonetire.com^
 ||data.email.gamma.be^
 ||data.email.gamma.nl^
-||data.email.genentech.com^
 ||data.email.getinvestly.com^
 ||data.email.getmode.com^
 ||data.email.gmfinancial.com^
@@ -70676,7 +70683,6 @@ wykop.pl$badfilter
 ||data.stiltz.co.uk^
 ||data.stokescientifics.com^
 ||data.stolarniapika.sklep.pl^
-||data.storeiconsupply.com^
 ||data.storesupport.se^
 ||data.straightdeal.com^
 ||data.strasser-strasser.com^
@@ -70752,7 +70758,6 @@ wykop.pl$badfilter
 ||data.tcsamericas.adobesandbox.com^
 ||data.tdc.dev.cjmadobe.com^
 ||data.teahaven.eu^
-||data.teamdigital.co^
 ||data.teamfollowup.ai^
 ||data.techandlock.com.au^
 ||data.techbrain.com.au^
@@ -71916,6 +71921,7 @@ wykop.pl$badfilter
 ||dcpqlckkntmoc.site^
 ||dcqe7gez5.com^
 ||dcqhleybjgzpr.site^
+||dcrkcouaaazil.space^
 ||dcrrffmhvhgfw.space^
 ||dcrtb-pixel.com^
 ||dcrun.co.uk^
@@ -73158,7 +73164,6 @@ wykop.pl$badfilter
 ||destc8.icu^
 ||destination.se^
 ||destinisayments.pro^
-||destravabariatricaserver.naprati.ca^
 ||destrave.bonzaki.com.br^
 ||destroyedspear.com^
 ||destyy.com^
@@ -73309,7 +73314,6 @@ wykop.pl$badfilter
 ||dev.contrastmatters.com^
 ||dev.coolfatburner.com^
 ||dev.cqc.la^
-||dev.cristalusitana.pt^
 ||dev.csint.com^
 ||dev.devred.com^
 ||dev.distinctiveresumetemplates.com^
@@ -73721,6 +73725,7 @@ wykop.pl$badfilter
 ||dgemzi.com^
 ||dgfgflod.com^
 ||dgfidud.shop^
+||dgfrklvgglqkg.site^
 ||dgfsajonlckrp.store^
 ||dgfwztiezalfv.online^
 ||dggaenaawxe8z.cloudfront.net^
@@ -73750,6 +73755,7 @@ wykop.pl$badfilter
 ||dgm2.com^
 ||dgmaustralia.com^
 ||dgmaxinteractive.com^
+||dgmgeipopaiue.website^
 ||dgmmntcknzljy.space^
 ||dgmolb.irishjobs.ie^
 ||dgndpwwitbjog.space^
@@ -75523,7 +75529,6 @@ wykop.pl$badfilter
 ||dlqetfcxdfzxr.online^
 ||dlqxtm.sssports.com^
 ||dlqycx.zenhotels.com^
-||dlrdmw.zanui.com.au^
 ||dlres.ind9ed.com^
 ||dlresctrl.phub.sandai.net^
 ||dlrioxg1637dk.cloudfront.net^
@@ -75603,6 +75608,7 @@ wykop.pl$badfilter
 ||dm.pw0.cn^
 ||dm.sanwen.net^
 ||dm.sanwen8.com^
+||dm.slim01.jp^
 ||dm.smasfleet.jp^
 ||dm.smfl.jp^
 ||dm.syntelli.com^
@@ -75936,6 +75942,7 @@ wykop.pl$badfilter
 ||dnuit.makefoodsimplebook.com^
 ||dnus40re.xyz^
 ||dnutc.modularclosets.com^
+||dnutqqughqjsn.com^
 ||dnvtyawatdnrr.site^
 ||dnwmeaivtrhfp.site^
 ||dnxcok.pentik.com^
@@ -76067,7 +76074,6 @@ wykop.pl$badfilter
 ||dofasao.pro^
 ||dofca.thebeardstruggle.com^
 ||dog.christinamoore.us^
-||dog.justsketch.me^
 ||dog.orbit.love^
 ||dog.rejuvenateyouohio.com^
 ||dog.streameon.com^
@@ -76275,6 +76281,7 @@ wykop.pl$badfilter
 ||dominallting.info^
 ||dominantroute.com^
 ||domineehexer.com^
+||dominieilamacaboose.cyou^
 ||dominioneastern.com^
 ||dominionpeak.net^
 ||domino.flycl.ps^
@@ -76405,7 +76412,6 @@ wykop.pl$badfilter
 ||dopattaoutcant.com^
 ||dopecontraction.com^
 ||dopesnownederland.com^
-||dopestore.pl^
 ||dopeycandidate.pro^
 ||dopiestdappled.com^
 ||dopljl.noleggiosemplice.it^
@@ -76492,7 +76498,6 @@ wykop.pl$badfilter
 ||dosya-indirici.online^
 ||dot-com-stats.sladewatkins.net^
 ||dot-metrix.com^
-||dot.fainternational.com.bd^
 ||dot.rckf.sh^
 ||dot.superfrete.com^
 ||dot.texastribune.org^
@@ -76569,6 +76574,7 @@ wykop.pl$badfilter
 ||doumeqtimrllx.online^
 ||doumob.com^
 ||doumpwd.com^
+||doupiontikes.com^
 ||doupuer.com^
 ||dousfhlyp.com^
 ||douxpatrix.click^
@@ -76598,6 +76604,7 @@ wykop.pl$badfilter
 ||dowerymatres.click^
 ||dowhatyouneed.com^
 ||dowjoneson.com^
+||dowmalthusanhinga.cfd^
 ||dowmarkets.com^
 ||down.bugeyu.com^
 ||down.feiyang163.com^
@@ -76809,7 +76816,6 @@ wykop.pl$badfilter
 ||dpkscisydbyzp.space^
 ||dpl-pr-googletm-tagging-1717453208.eu-central-1.elb.amazonaws.com^
 ||dplhmvbt.halsobolaget.se^
-||dplk.rivalenti.cz^
 ||dplp1.ibmnorthamerica.adobesandbox.com^
 ||dpm.demdex.net.iberostar.com^
 ||dpmnzkkkpgxzv.space^
@@ -77096,7 +77102,6 @@ wykop.pl$badfilter
 ||dressingcomplete.com^
 ||dreuihdvyukvl.site^
 ||drevuni.shop^
-||drewnoopalovo.com^
 ||dreycusps.com^
 ||dreyeli.info^
 ||dreyntebon.qpon^
@@ -77105,7 +77110,6 @@ wykop.pl$badfilter
 ||drf8e429z5jzt.cloudfront.net^
 ||drfacile.net^
 ||drfdisvc.walmart.com^
-||drflexa-ss.checkoutera.com^
 ||drfpywclmelnd.site^
 ||drfvtgbyk.xyz^
 ||drg-telemetry-ingest-pmtl7ijarq-ew.a.run.app^
@@ -77180,6 +77184,7 @@ wykop.pl$badfilter
 ||drmcmm.baidu.com^
 ||drmgsqxgfhgtf.website^
 ||drmjwmkg.salonpro.lt^
+||drnpctplconpc.website^
 ||drnrr.supplylife.com^
 ||drnsvp.starcasino.be^
 ||droghvadutsov.space^
@@ -78429,7 +78434,6 @@ wykop.pl$badfilter
 ||duologinsupersdk.ewan.cn^
 ||duomai.com^
 ||duomeng.cn^
-||duomeng.net^
 ||duomeng.org^
 ||duongdenkhungthanh.com^
 ||duop.safetygenius.co.nz^
@@ -78475,6 +78479,7 @@ wykop.pl$badfilter
 ||durmastspatio.com^
 ||durnavo.shop^
 ||durocases-ss.primeshopers.com^
+||dursrohluycdt.site^
 ||durumiavardar.com^
 ||duryltubbist.com^
 ||duryodhansyndrome.com^
@@ -78591,6 +78596,7 @@ wykop.pl$badfilter
 ||dvmdwmnyj3u4h.cloudfront.net^
 ||dvmhm.gratsi.com^
 ||dvmira.keskisenkello.fi^
+||dvmqofyiyqkqe.site^
 ||dvnfo.com^
 ||dvnmstkybzyeu.site^
 ||dvnqhdmze.xyz^
@@ -78988,7 +78994,6 @@ wykop.pl$badfilter
 ||dwzymufmsgzlj.online^
 ||dx-fu.com^
 ||dx.fixlow.shop^
-||dx.kipifs.icu^
 ||dx.mountain.com^
 ||dx.thermo.com^
 ||dx.thermofisher.com^
@@ -79172,6 +79177,7 @@ wykop.pl$badfilter
 ||dywjcc.top^
 ||dywolfer.de^
 ||dywpcs.avenida.com.br^
+||dyxjwtfkwyaxz.online^
 ||dyxpzildxdxkr.site^
 ||dyyeforested.info^
 ||dyzaxqldzrxbw.space^
@@ -79492,7 +79498,6 @@ wykop.pl$badfilter
 ||e.hduic.com^
 ||e.heimat.style^
 ||e.hf355.cn^
-||e.hkmqp.com^
 ||e.hogyp.com^
 ||e.huaas.com^
 ||e.hun3f.cn^
@@ -79529,6 +79534,7 @@ wykop.pl$badfilter
 ||e.kuaishou.com^
 ||e.kube.new^
 ||e.kxhie.com^
+||e.kzwsh.cn^
 ||e.labcanary.com^
 ||e.ladeworks.com^
 ||e.lbaoj.com^
@@ -79942,6 +79948,7 @@ wykop.pl$badfilter
 ||eaeiacjiwsufg.site^
 ||eaetyfdjguduu.site^
 ||eafc11d005.29aeedbe86.com^
+||eafheomvxy.com^
 ||eafro.kissdonttell.com^
 ||eagerangle.com^
 ||eageranise.com^
@@ -81189,7 +81196,6 @@ wykop.pl$badfilter
 ||ediva.gr^
 ||edjbpudsjptpi.website^
 ||edjnr.sokolovelaw.com^
-||edkark.xyz^
 ||edkuizazseeex.site^
 ||edl.emsdevsolutions.com^
 ||edlekarnapilulky.cz^
@@ -81341,6 +81347,7 @@ wykop.pl$badfilter
 ||ee.w82ph.cn^
 ||ee.zowmgxpz.cn^
 ||ee.zq13n.cn^
+||ee06d8c0f3.com^
 ||ee1-api.twibida.com^
 ||ee11.relationshipone.com^
 ||ee13.relationshipone.com^
@@ -81516,10 +81523,13 @@ wykop.pl$badfilter
 ||efficiency.visma.lv^
 ||efficiency.visma.se^
 ||efficiencyinclinedpeaches.com^
+||efficientbelt.biz^
+||efficientbelt.pro^
 ||efficientbook.biz^
 ||efficientdenim.com^
 ||efficientdescent.com^
 ||efficientfrog.com^
+||efficientkiwi.com^
 ||efficientlilac.com^
 ||efficientorbit.co^
 ||efficientwing.com^
@@ -81561,6 +81571,7 @@ wykop.pl$badfilter
 ||eflru.cheerdental.com^
 ||efm.verintsystemsinc.com^
 ||efmh.cn^
+||efmirkvvfyihr.site^
 ||efmjvchffbmar.online^
 ||efmurkagwzgyy.space^
 ||efmwfw.bellcosme.com^
@@ -81702,7 +81713,6 @@ wykop.pl$badfilter
 ||egutbisobtaga.online^
 ||egvemw.aboutyou.ee^
 ||egvhd2ggc1.com^
-||egvillagemalldj.shop^
 ||egvlsbzuolczs.site^
 ||egvmdcbddgial.website^
 ||egvnfpnb31.com^
@@ -82095,7 +82105,6 @@ wykop.pl$badfilter
 ||ekzwoygfoevjf.online^
 ||ekzyqldtqnnth.online^
 ||el.quizlet.com^
-||el.rifaselcharrito.site^
 ||el.siglo.mx^
 ||el2m3qr7v.com^
 ||ela-3-tnk.com^
@@ -82213,6 +82222,7 @@ wykop.pl$badfilter
 ||element-1h.net.mydays.de^
 ||elementalconsessionconsession.com^
 ||elementarycustomer.pro^
+||elementarypoetry.pro^
 ||elementarysinger.com^
 ||elementfleet51.net.mydays.de^
 ||elements.video^
@@ -82943,6 +82953,7 @@ wykop.pl$badfilter
 ||email-insider.branch.rocks^
 ||email-iterable.branch.rocks^
 ||email-klaviyo.branch.rocks^
+||email-link.adtidy.info^
 ||email-link.mg-staging.surkus.com^
 ||email-link.mg.surkus.com^
 ||email-links.crowdfireapp.com^
@@ -83978,7 +83989,6 @@ wykop.pl$badfilter
 ||ensighten.maurices.com^
 ||ensighten.norton.com^
 ||ensighten.postoffice.co.uk^
-||ensighten.safeauto.com^
 ||ensighten.staging2.cedar.digital^
 ||ensightenone.danskespil.dk^
 ||ensina.maiconmelo.com.br^
@@ -84026,6 +84036,7 @@ wykop.pl$badfilter
 ||enterpriseswith1337.net^
 ||enterprisingoperation-7.com^
 ||entertainenslave.com^
+||entertainlavish.com^
 ||entertainment-specials.com^
 ||entertainskin.com^
 ||enthalpiezzs.info^
@@ -84055,6 +84066,7 @@ wykop.pl$badfilter
 ||entreesmoothstir.com^
 ||entrenador-personal.com^
 ||entrepreneurs46.com^
+||entrepterode.cyou^
 ||entridebug.stape.dev^
 ||entries.tanphysics.com^
 ||entruempelung-meister.at^
@@ -84396,6 +84408,7 @@ wykop.pl$badfilter
 ||eqflwqjdoucvm.space^
 ||eqghuu.com^
 ||eqgjmqagdjx.com^
+||eqgthgxrkniap.website^
 ||eqgztqakyjron.online^
 ||eqhpbxwjonvtq.site^
 ||eqhqnbjk.com^
@@ -84452,7 +84465,6 @@ wykop.pl$badfilter
 ||equallyneedily.com^
 ||equallyyolked.com^
 ||equation33.com^
-||equationowl.shop^
 ||equativ.com^
 ||equatorspitefulbilliards.com^
 ||equeslltrians.info^
@@ -84515,6 +84527,7 @@ wykop.pl$badfilter
 ||erate.co.il^
 ||eravie.shop^
 ||eravoli.shop^
+||erazbfbzvlyq.com^
 ||erb.tremblant.ca^
 ||erbhz.havenwellwithin.com^
 ||erbqwgtbxifxz.online^
@@ -84552,6 +84565,7 @@ wykop.pl$badfilter
 ||erezb.gethlth.com^
 ||erezzydxykqwk.space^
 ||erfd.intersport.ba^
+||erfgzttksyy.com^
 ||erfhhbodnciqs.site^
 ||erfolg.digitallotsen.com^
 ||erfskhnpter.xyz^
@@ -84781,6 +84795,7 @@ wykop.pl$badfilter
 ||erush.raresultimate.com^
 ||erutinmo.snagajob.com^
 ||erutinmos.snagajob.com^
+||eruvjoqnyackpp.com^
 ||eruxqubjoayra.website^
 ||eruxtftk.shop^
 ||ervaring.theqlounge.nl^
@@ -84876,7 +84891,6 @@ wykop.pl$badfilter
 ||eshm72fwql.com^
 ||eshop.alebdaa.ae^
 ||eshop.bcbyfatima.com^
-||eshop.eurobdshop.com^
 ||eshop.templedayspa.com.au^
 ||eshopping.co.bw^
 ||eshp.kaoramart.com^
@@ -85743,6 +85757,7 @@ wykop.pl$badfilter
 ||euzjz.modlily.com^
 ||euzlrelammhfi.online^
 ||euznkzunuotfe.online^
+||euzqfnscebzer.site^
 ||ev-analytics-js.s3.eu-west-1.amazonaws.com^
 ||ev.alpha7prost.com^
 ||ev.api.bdg.com^
@@ -86790,7 +86805,6 @@ wykop.pl$badfilter
 ||exc.snowworld.com^
 ||exc.traprenovatie-expert.nl^
 ||excafwcwlpevm.site^
-||excavajo69.gimmeporn.xyz^
 ||excavajo71.gimmeporn.xyz^
 ||excavatedefeatedshudder.com^
 ||excavatenearbywand.com^
@@ -86896,6 +86910,7 @@ wykop.pl$badfilter
 ||excuseduchess.com^
 ||excuselift.com^
 ||excuseschewerspokers.cfd^
+||excussblunger.com^
 ||exd4.destinia.com.au^
 ||exdirectopl.com^
 ||exdiroplect.com^
@@ -87019,6 +87034,7 @@ wykop.pl$badfilter
 ||exogyrayech.qpon^
 ||exoinvexium.com^
 ||exoj.hedgy-hackvaxter.se^
+||exoleteamvis.com^
 ||exonerrotter.com^
 ||exoptsvgdyffs.space^
 ||exorexopt.com^
@@ -87277,6 +87293,7 @@ wykop.pl$badfilter
 ||extramonies.com^
 ||extrangers.dreamhosters.com^
 ||extrashop.fr^
+||extrasmall-title.pro^
 ||extrawatch.com^
 ||extremas.com.ar^
 ||extreme-dm.com^
@@ -87807,6 +87824,7 @@ wykop.pl$badfilter
 ||fabricww.com^
 ||fabryczna.viessmann.pl^
 ||fabryka-nagrod.com^
+||fabsdpmdvtikm.site^
 ||fabulousbooking.com^
 ||fabulousbreeze.com^
 ||fabulousbridge.com^
@@ -88141,6 +88159,7 @@ wykop.pl$badfilter
 ||falthammer-markt.com^
 ||falune.shop^
 ||falunea.shop^
+||falunslandingbodeful.cyou^
 ||falutineaglet.com^
 ||falyterbzvxks.site^
 ||fam-8.net^
@@ -88212,6 +88231,7 @@ wykop.pl$badfilter
 ||fancywhim.com^
 ||fandangomediasettlement.e.epiqnotification.com^
 ||fandommetrics.com^
+||fandomzentner.com^
 ||fanegaswarman.com^
 ||fanever21.com^
 ||fanexch.com^
@@ -88909,6 +88929,7 @@ wykop.pl$badfilter
 ||fccqqfbwvrgo.com^
 ||fcdptie.shop^
 ||fcdqtb.stilettoshop.se^
+||fcdyrjnzokrap.site^
 ||fceaj.vrsnscents.com^
 ||fcepahafyq.com^
 ||fcf18679b7.com^
@@ -89116,7 +89137,6 @@ wykop.pl$badfilter
 ||feasibleunpredictable.com^
 ||feast-events.guardianapis.com^
 ||featherstage.com^
-||featherswallet.net^
 ||feathr.co^
 ||feature-fix.net.mydays.de^
 ||feature-flag-edge.live.clickbus.net^
@@ -89298,6 +89318,7 @@ wykop.pl$badfilter
 ||fellowshiplyricsceasless.com^
 ||fellowshipoftheminds.com^
 ||fellowshipvillage.fellowshiplifeinc.org^
+||fellowsoptimes.rest^
 ||fellowunsulkysud.cyou^
 ||felnavi.shop^
 ||felor.xyz^
@@ -89934,6 +89955,7 @@ wykop.pl$badfilter
 ||fiftyt.com^
 ||fifubhqxlrokg.online^
 ||fifzsym.top^
+||figarybragitenicer.cfd^
 ||figato.fr^
 ||figbirddesign.com^
 ||figglefodge.com^
@@ -90204,7 +90226,6 @@ wykop.pl$badfilter
 ||filmiser.pl^
 ||filmiserial.pl^
 ||filmkorn.shop^
-||filmline.pl^
 ||filmm.me^
 ||filmmkt.inmueblesanzuz.com^
 ||filmnice.com^
@@ -91184,6 +91205,7 @@ wykop.pl$badfilter
 ||fjcgyzakpsskx.space^
 ||fjctlnn.top^
 ||fjdfqy.com^
+||fjdlzdovopezp.site^
 ||fjdvzx.cn^
 ||fjdzgn.paulfredrick.com^
 ||fjetd.wilko.com^
@@ -92015,6 +92037,7 @@ wykop.pl$badfilter
 ||fnnusx.gefro.de^
 ||fnoamj.onsetfitness.com.br^
 ||fnogs.com^
+||fnojvnougo.com^
 ||fnoqgg.roninwear.com^
 ||fnozzitywh.com^
 ||fnport.com^
@@ -92066,6 +92089,7 @@ wykop.pl$badfilter
 ||focalink.com^
 ||focallysufism.com^
 ||focalrenet.cfd^
+||focalvocabulary.com^
 ||focas.jp^
 ||fochapusit.lovable.app^
 ||focheglyzy.com^
@@ -92533,6 +92557,7 @@ wykop.pl$badfilter
 ||formularespiterouge.com^
 ||formulearchin.com^
 ||formumactif.fr^
+||formyldunst.com^
 ||formysql.com^
 ||foronhausgeraete.de^
 ||forpci3.siege-corp.com^
@@ -93321,6 +93346,7 @@ wykop.pl$badfilter
 ||frankerreedits.com^
 ||frankfred.com^
 ||frankfurterallgemeinezeitunggmbh.data.adobedc.net^
+||frankgreenauonline.shop^
 ||franklycommission.com^
 ||franklyprocesses.com^
 ||franko.info^
@@ -93768,6 +93794,7 @@ wykop.pl$badfilter
 ||frizzsince.com^
 ||frjbyduygjwbk.site^
 ||frjcysbrsmklq.site^
+||frjytkovagcmo.site^
 ||frkdu.minibardelivery.com^
 ||frkyhxyvwrnrl.website^
 ||frlrtvnmanlbf.online^
@@ -94041,6 +94068,7 @@ wykop.pl$badfilter
 ||ftaysn.meinekette.de^
 ||ftblltrck.com^
 ||ftbpro.com^
+||ftbscqrzbuqrg.site^
 ||ftc.alshechacademy.org^
 ||ftc.forthecreators.co^
 ||ftcih.trytroop.com^
@@ -94090,6 +94118,7 @@ wykop.pl$badfilter
 ||ftpshop.com.vn^
 ||ftpshopvn.com^
 ||ftpxy.plus.rtl.de^
+||ftqaoghnowac.com^
 ||ftqmv.midtownumbrellas.com^
 ||ftqn9wedv.com^
 ||ftqoceevwykvm.website^
@@ -94274,6 +94303,7 @@ wykop.pl$badfilter
 ||fully.bregje.nl^
 ||fulmar.net.anwalt.de^
 ||fulohsdudxyhc.site^
+||fulthrelatch.click^
 ||fultonandassociates.com^
 ||fulvenebocca.com^
 ||fuma8ligq.com^
@@ -95137,7 +95167,6 @@ wykop.pl$badfilter
 ||g.trustedhomewares.com.au^
 ||g.unpuzzle.co.uk^
 ||g.venit-lift.com^
-||g.vitaliamagazin.com^
 ||g.welcometolapampa.de^
 ||g.westkendalltoyota.com^
 ||g.whatsapp.net.iberostar.com^
@@ -95452,6 +95481,7 @@ wykop.pl$badfilter
 ||gaffprismed.com^
 ||gafglmrhuwikh.website^
 ||gafiaxbgloyvs.space^
+||gafjidxgzxbsz.website^
 ||gaflphlwqqhch.site^
 ||gafpjt.maybe-baby.co.kr^
 ||gafsjogoxeepk.online^
@@ -95907,7 +95937,6 @@ wykop.pl$badfilter
 ||garn.garnspecialisten.se^
 ||garn.garnspesialisten.no^
 ||garnddierite.info^
-||garnetbear.shop^
 ||garnishdecoction.com^
 ||garoberat.cyou^
 ||garosesia.com^
@@ -96075,6 +96104,7 @@ wykop.pl$badfilter
 ||gau.gaudium.dk^
 ||gau.groobee.io^
 ||gaubong.us^
+||gaucpugpnifeh.site^
 ||gauderyreligio.click^
 ||gaudsmuyusaethide.cyou^
 ||gauduwnunxbow.space^
@@ -96215,6 +96245,7 @@ wykop.pl$badfilter
 ||gblkeras.com^
 ||gblock.greenhousedata.com^
 ||gblpemzjjjyiy.online^
+||gblqesvgchruf.online^
 ||gblwebcen.com^
 ||gbmcc.fpro.com^
 ||gbmfid.1mg.com^
@@ -97024,6 +97055,7 @@ wykop.pl$badfilter
 ||gestapostanza.shop^
 ||gestatejiggly.com^
 ||gestenfreezes.click^
+||gestionale.marcapiumamaterassi.it^
 ||gestionandoportunidades.com^
 ||gestiondocumentaire.ricoh.fr^
 ||gestione-patrimoniale.com^
@@ -97443,6 +97475,7 @@ wykop.pl$badfilter
 ||getter.fun^
 ||getterapheses.com^
 ||getterms.io^
+||gettermutchesspins.cyou^
 ||gettine.com^
 ||gettitachef-ss.olladeals.com^
 ||gettoknow.skookum.com^
@@ -97693,6 +97726,7 @@ wykop.pl$badfilter
 ||ggfpasvmhfxyb.website^
 ||ggga.greatgarden.co.uk^
 ||gggblvs.com^
+||gggcqwrzmfcnw.site^
 ||ggglu.senitaathletics.com^
 ||gggpppht.com^
 ||gggsex.info^
@@ -98356,6 +98390,7 @@ wykop.pl$badfilter
 ||gjirc.findyourhealthyplace.com^
 ||gjiut.toryburch.com^
 ||gjiympgypuqkl.space^
+||gjizpyeeppfxd.space^
 ||gjjtey.mystylebags.it^
 ||gjk1sc9o2.com^
 ||gjkame6.com^
@@ -98434,6 +98469,7 @@ wykop.pl$badfilter
 ||gkgrvoqpciyvj.online^
 ||gkgygj.verivox.de^
 ||gkhergik.com^
+||gkhnpqxpmoayt.site^
 ||gkhowdigwwclj.site^
 ||gkhrjlvjscfqi.online^
 ||gkikhldehxcuh.space^
@@ -98961,6 +98997,7 @@ wykop.pl$badfilter
 ||gml-grp.com^
 ||gml.email^
 ||gmljko.ie-erabi.net^
+||gmlsxdeqomdwc.space^
 ||gmlxsukuxhlku.site^
 ||gmm.drmarcelcasagrande.com.br^
 ||gmmads.com^
@@ -101105,6 +101142,7 @@ wykop.pl$badfilter
 ||gpndmekruvrzt.site^
 ||gpnpcumptjlun.site^
 ||gpnsmlkgttmjd.site^
+||gpnxfdfldiwpo.website^
 ||gpoaccess.com^
 ||gpofwj.crucerosonline.cl^
 ||gppact.rub-lab.com^
@@ -101280,6 +101318,7 @@ wykop.pl$badfilter
 ||grain.ekvintagewood.com^
 ||grainedeschamps.com^
 ||grainfffieldsdiscolors.info^
+||grainhazels.com^
 ||grainmass.com^
 ||grainporn.com^
 ||grainsglints.cfd^
@@ -101296,6 +101335,8 @@ wykop.pl$badfilter
 ||granatenauset.com^
 ||granbbkzs3.com^
 ||grand.ele.me^
+||grandband.biz^
+||grandband.pro^
 ||grandbetting.fr^
 ||grandbook.pro^
 ||grandcanyontimes.com^
@@ -102108,6 +102149,7 @@ wykop.pl$badfilter
 ||gswtol.com^
 ||gswxb.31philliplim.com^
 ||gsxbxvd.cn^
+||gsxlrobuhhabi.space^
 ||gsxytzcnwtyht.online^
 ||gsyegj.shatura.com^
 ||gsyhhpzcaysaz.site^
@@ -102124,7 +102166,6 @@ wykop.pl$badfilter
 ||gt.drinkmana.com^
 ||gt.drinkmana.de^
 ||gt.duowan.com^
-||gt.estimulodemae.com.br^
 ||gt.feelopus.com^
 ||gt.glowtheorybd.com^
 ||gt.gogotours.ca^
@@ -102221,6 +102262,7 @@ wykop.pl$badfilter
 ||gtjogn.rockdenim.com^
 ||gtjpbvbdqwnlp.site^
 ||gtjqyk.meinenamenskette.ch^
+||gtjymcwjjrlsp.website^
 ||gtkdp.phyto-c.com^
 ||gtkgxcfx5f.com^
 ||gtklh.playoffproof.com^
@@ -102386,7 +102428,6 @@ wykop.pl$badfilter
 ||gtm.adoredrinks.com.br^
 ||gtm.adoronena.com.br^
 ||gtm.adr.ia.br^
-||gtm.adrelevance.se^
 ||gtm.adresult.dk^
 ||gtm.adrianabenevenutobuffet.com^
 ||gtm.adrianarueda.online^
@@ -102471,7 +102512,6 @@ wykop.pl$badfilter
 ||gtm.alarmtjek.dk^
 ||gtm.alavancasdocrescimento.com.br^
 ||gtm.albatroztransportes.com.br^
-||gtm.albuco.com.br^
 ||gtm.alchemyorganics.com^
 ||gtm.aldeiasingular.com.br^
 ||gtm.alea-evolution.com^
@@ -102618,7 +102658,6 @@ wykop.pl$badfilter
 ||gtm.aprazivel.com.br^
 ||gtm.aprendacomalineaurora.com.br^
 ||gtm.aprendacomoinvestir.com.br^
-||gtm.aprendaescrevermusica.com.br^
 ||gtm.aprendecursoshoy.site^
 ||gtm.aprendepersonalizados.site^
 ||gtm.aprovapost.com.br^
@@ -102822,7 +102861,6 @@ wykop.pl$badfilter
 ||gtm.barresoul.com^
 ||gtm.bartolobali.com^
 ||gtm.basedigitalhub.com.br^
-||gtm.bateranaigreja.com.br^
 ||gtm.bateupix.com^
 ||gtm.bathroomnation.co.uk^
 ||gtm.bbqsandbuffets.co.uk^
@@ -102954,7 +102992,6 @@ wykop.pl$badfilter
 ||gtm.blog.renaltracker.com^
 ||gtm.bloomex.ca^
 ||gtm.bloomit.dk^
-||gtm.bloomx.com.br^
 ||gtm.blownlondon.com^
 ||gtm.bluegreenitaly.com^
 ||gtm.bluestok.com.br^
@@ -102978,7 +103015,6 @@ wykop.pl$badfilter
 ||gtm.bonaparte.ag^
 ||gtm.bonniebeauty.it^
 ||gtm.bonustakaritoeszkozok.hu^
-||gtm.bookadesertsafaritrip.com^
 ||gtm.bookiepad.de^
 ||gtm.booking.craftfunnel.com^
 ||gtm.boolchand.com^
@@ -103315,7 +103351,6 @@ wykop.pl$badfilter
 ||gtm.classphotoefilm.com.br^
 ||gtm.classs.com.br^
 ||gtm.claudiafontan.com^
-||gtm.claudiavarenne.site^
 ||gtm.claudioalmeida.com.br^
 ||gtm.cleaningservicebrazilian.com^
 ||gtm.cleantechxpo.com^
@@ -103795,7 +103830,6 @@ wykop.pl$badfilter
 ||gtm.dralidianegandolpho.com.br^
 ||gtm.dralilianjacobi.com.br^
 ||gtm.draluizalee.com.br^
-||gtm.dramarcelamontenegro.com.br^
 ||gtm.dramariliagentil.com.br^
 ||gtm.dranataliaqueiroz.com.br^
 ||gtm.dranataliaultremari.com.br^
@@ -103942,7 +103976,6 @@ wykop.pl$badfilter
 ||gtm.eleveconference.com.br^
 ||gtm.elianamukune.com.br^
 ||gtm.elianasato.com.br^
-||gtm.elianezanluchi.com.br^
 ||gtm.elisa.fi^
 ||gtm.elisemidio.com^
 ||gtm.elisethomasonprintstudio.com^
@@ -104428,7 +104461,6 @@ wykop.pl$badfilter
 ||gtm.getdieselshop.com^
 ||gtm.getdistrocalifornia.com^
 ||gtm.getfractionalfreedom.com^
-||gtm.getharley.com^
 ||gtm.gethesperia.com^
 ||gtm.getindio.com^
 ||gtm.getlazo.app^
@@ -105069,7 +105101,6 @@ wykop.pl$badfilter
 ||gtm.kamalubagno.it^
 ||gtm.kammak.gl^
 ||gtm.kanhalife.com^
-||gtm.kanzofitoterapia.com^
 ||gtm.kaptursoftware.co.uk^
 ||gtm.karanyisounds.com^
 ||gtm.karinaaramos.com.br^
@@ -105372,7 +105403,6 @@ wykop.pl$badfilter
 ||gtm.lotyere.com^
 ||gtm.loudgroup.pl^
 ||gtm.loudspeakerspeak.com^
-||gtm.louisemayberry.com^
 ||gtm.louisemiranda.com^
 ||gtm.louisliving.be^
 ||gtm.loula.com.br^
@@ -105781,7 +105811,6 @@ wykop.pl$badfilter
 ||gtm.mnzpormarlene.com.br^
 ||gtm.moasilver.com.br^
 ||gtm.mobilabonnementpriser.dk^
-||gtm.mobilease.com.br^
 ||gtm.mobiledoggear.com^
 ||gtm.mobilerbjudande.se^
 ||gtm.mobilityacademy.de^
@@ -105939,7 +105968,6 @@ wykop.pl$badfilter
 ||gtm.naveguepelamenopausa.com.br^
 ||gtm.navratanfateh.com^
 ||gtm.nayanepeixoto.com.br^
-||gtm.nbbturismo.com.br^
 ||gtm.nbold.com^
 ||gtm.nboldapp.com^
 ||gtm.nebius.com^
@@ -106413,7 +106441,6 @@ wykop.pl$badfilter
 ||gtm.powerpubli.com^
 ||gtm.powersludge.com^
 ||gtm.powpixel.shop^
-||gtm.poxaslim.com.br^
 ||gtm.ppbrasil.com^
 ||gtm.ppowerup.com.br^
 ||gtm.practicebetter.io^
@@ -106645,7 +106672,6 @@ wykop.pl$badfilter
 ||gtm.reidocoreano.com.br^
 ||gtm.reinemarine.com^
 ||gtm.reinigung-in-bayern.de^
-||gtm.rekonvert.co^
 ||gtm.relacionamentorebote.com.br^
 ||gtm.relaxshop.com.br^
 ||gtm.remedigap.com^
@@ -106693,7 +106719,6 @@ wykop.pl$badfilter
 ||gtm.reviewyourmortgage.com.au^
 ||gtm.revisahub.com.br^
 ||gtm.revitalash.sa^
-||gtm.reviveclothbd.com^
 ||gtm.rfcfloors.com^
 ||gtm.rgpluciabarros.com.br^
 ||gtm.rhlovers.com^
@@ -106896,7 +106921,6 @@ wykop.pl$badfilter
 ||gtm.sehr.pt^
 ||gtm.sejaphd.com^
 ||gtm.sejaumgfe.com.br^
-||gtm.sekmingi.lt^
 ||gtm.sekretyrozwodu.pl^
 ||gtm.selina-pv.com^
 ||gtm.selocarbonozero.com.br^
@@ -107160,7 +107184,6 @@ wykop.pl$badfilter
 ||gtm.stnicholas.com.br^
 ||gtm.stochero.com^
 ||gtm.stockerbrasil.com.br^
-||gtm.stockhousecg.com.br^
 ||gtm.stokki.com.br^
 ||gtm.stooly.fr^
 ||gtm.storagescholars.com^
@@ -107357,7 +107380,6 @@ wykop.pl$badfilter
 ||gtm.thermmaster.ba^
 ||gtm.thermondo.de^
 ||gtm.thesaltlickdenver.com^
-||gtm.theshashkasyndicate.com^
 ||gtm.thesinglemaltshop.com^
 ||gtm.thespicehouse.com^
 ||gtm.thestartbr.com.br^
@@ -107980,7 +108002,6 @@ wykop.pl$badfilter
 ||gtm2.glmpatrimonial.com.br^
 ||gtm2.gohotsite.com^
 ||gtm2.inpbe.com^
-||gtm2.kanzofitoterapia.com^
 ||gtm2.ligeira.net^
 ||gtm2.lumixprime.com.br^
 ||gtm2.meucreditodigital.com^
@@ -109983,6 +110004,7 @@ wykop.pl$badfilter
 ||hauke-verteilung.com^
 ||haulcurvedpink.com^
 ||hauledquaverguardian.com^
+||haulmsceltislija.cfd^
 ||haulsquirt.com^
 ||haumdnmzotykn.space^
 ||haunchstart.com^
@@ -110398,6 +110420,7 @@ wykop.pl$badfilter
 ||hdbcode.com^
 ||hdbcome.com^
 ||hdbet.com^
+||hdbkdyaster.click^
 ||hdbkell.com^
 ||hdbkome.com^
 ||hdblive.com^
@@ -111391,7 +111414,6 @@ wykop.pl$badfilter
 ||hhmako.cloud^
 ||hhmlk.sandiegogullsshop.com^
 ||hhmrsmghtbdln.site^
-||hhn.cxslcc.cn^
 ||hhnbo.resortcerts.com^
 ||hhohq.skininspired.in^
 ||hhoiaeqnqppsh.site^
@@ -111412,6 +111434,7 @@ wykop.pl$badfilter
 ||hhtteocvkxvph.online^
 ||hhttm.top^
 ||hhttnorbobjds.website^
+||hhtwmticvhffg.site^
 ||hhtzaekrnfyzc.site^
 ||hhtzqdpufbpnl.online^
 ||hhuams.steps.nl^
@@ -111764,6 +111787,7 @@ wykop.pl$badfilter
 ||hisearch-dre.dt.dbankcloud.com^
 ||hisearch-drru.dt.dbankcloud.com^
 ||hishopes.com^
+||hishtaloned.com^
 ||hisifsrn.bindiatelier.com^
 ||hispaforfearshim.cyou^
 ||hispidtux.com^
@@ -111922,7 +111946,6 @@ wykop.pl$badfilter
 ||hitter.ru^
 ||hittracker.com^
 ||hitwake.com^
-||hitweb.chosun.com^
 ||hitweb2.chosun.com^
 ||hitwebcounter.com^
 ||hityvod.pl^
@@ -112662,6 +112685,7 @@ wykop.pl$badfilter
 ||holidayslettucecircumvent.com^
 ||holika.com^
 ||holilymerida.com^
+||hollaedsprew.com^
 ||hollandbusinessadvertising.nl^
 ||hollandreporter.com^
 ||hollandwinly.cyou^
@@ -113122,6 +113146,7 @@ wykop.pl$badfilter
 ||hotel-marketing.hrs.com^
 ||hotel-schildsheide.de^
 ||hotelboard.org^
+||hotelcloset.com^
 ||hoteldesventesantilles.fr^
 ||hotelduomo.it^
 ||hotelembuguacu.blob.core.windows.net^
@@ -113311,7 +113336,6 @@ wykop.pl$badfilter
 ||hozrlqkkuwskb.website^
 ||hp.gcafe.vn^
 ||hp.hubs.vn^
-||hp.kipifs.icu^
 ||hp.myway.com^
 ||hp.taboola.com^
 ||hp1.tcbnet.ne.jp^
@@ -113476,6 +113500,7 @@ wykop.pl$badfilter
 ||hqsawmshhxcoe.site^
 ||hqscene.com^
 ||hqstcsetsckmf.website^
+||hqtnnyqutnncq.space^
 ||hqtul.trimbodymd.com^
 ||hqurnvlwjlqgk.space^
 ||hqvldtiayuvrho.com^
@@ -113623,6 +113648,7 @@ wykop.pl$badfilter
 ||hshsl.ralphchristian.com^
 ||hshxjlmolqarw.space^
 ||hsidzjaffpbjf.website^
+||hsjcuhxsxvcei.site^
 ||hsjjoaotgdfzw.online^
 ||hsjmr.sillysanta.fi^
 ||hsjnnr.icu^
@@ -113868,6 +113894,7 @@ wykop.pl$badfilter
 ||httr.redskins.com^
 ||htttkhcaclhsg.space^
 ||htufkxrviozxm.space^
+||htujvghkhgkqr.space^
 ||htukmobukvkdi.website^
 ||htuxcnfthocuo.online^
 ||htvixv.xyz^
@@ -113982,7 +114009,6 @@ wykop.pl$badfilter
 ||hub.marketingfezzi.com^
 ||hub.maxperram.com.au^
 ||hub.meighans.com.au^
-||hub.mentalist-saudi.com^
 ||hub.miamiluxuryaccess.com^
 ||hub.monkhouse.com.au^
 ||hub.mulqueen.com.au^
@@ -114163,6 +114189,7 @@ wykop.pl$badfilter
 ||hulkycuddie.qpon^
 ||hull.sgaas.net^
 ||hulledbubinga.com^
+||hullinghyponym.com^
 ||hulloedunregal.cfd^
 ||hulmovvkhsyrp.website^
 ||hulvertaluks.cyou^
@@ -115514,6 +115541,7 @@ wykop.pl$badfilter
 ||ic0f53yd.net.mydays.de^
 ||ic7.co^
 ||icahm62q.xyz^
+||icanixmqvtvvz.site^
 ||icanmining.ru^
 ||icarefone.org^
 ||icariablunker.com^
@@ -116000,6 +116028,7 @@ wykop.pl$badfilter
 ||iekfxxkrpjock.space^
 ||ielabsdg-dc.net.mydays.de^
 ||ieladhfhoiclv.online^
+||ielhjetsnnsqg.site^
 ||ieliryzgkzlam.website^
 ||ielts.arifacademy.com^
 ||ieluqbvv.telemetry.connect.us-east-1.amazonaws.com^
@@ -116176,6 +116205,7 @@ wykop.pl$badfilter
 ||igbzdceraoqme.space^
 ||igc0.destinia.at^
 ||igcbjsdkueyxv.site^
+||igcklpzai.com^
 ||igcum80w74.data.adobedc.net^
 ||igcvczotebzhr.space^
 ||igdcv.nydj.com^
@@ -116357,7 +116387,6 @@ wykop.pl$badfilter
 ||ihuxptfrsqjqv.space^
 ||ihvnk.irisandromeo.com^
 ||ihwdun.xyz^
-||ihx.infinitehse.com^
 ||ihywcnzlauulc.space^
 ||ihyyqfiijucca.space^
 ||ihzmxf.runo.co.kr^
@@ -116429,6 +116458,7 @@ wykop.pl$badfilter
 ||iiudqzonbgwtd.site^
 ||iiutq.xyz^
 ||iiuzelzusndqi.website^
+||iivamyxafrbjk.site^
 ||iivmm.coolinastore.com^
 ||iivt.com^
 ||iiwkyrrdmmbvw.site^
@@ -116440,6 +116470,7 @@ wykop.pl$badfilter
 ||iixyftmpnljnz.space^
 ||iiyurrfshxirs.online^
 ||iiyvlebuvfdie.online^
+||iizesrggnhbsf.site^
 ||iizqf.mobilemob.com.au^
 ||iizravrqlhq.com^
 ||iizvfsqtjgqgz.online^
@@ -117943,6 +117974,7 @@ wykop.pl$badfilter
 ||impeccablecase.com^
 ||impeccablewriter.com^
 ||impectorinternational.com^
+||impedeceiling.cyou^
 ||impedegrimy.com^
 ||impedimentorganized.com^
 ||impeditenomoty.com^
@@ -119290,7 +119322,6 @@ wykop.pl$badfilter
 ||info.personable.com^
 ||info.personalaidcenter.com^
 ||info.pestfree.direct^
-||info.pettail.com.br^
 ||info.pharmaseek.com^
 ||info.philadelphia.aleragroup.com^
 ||info.philadelphiaunion.com^
@@ -120129,6 +120160,7 @@ wykop.pl$badfilter
 ||insenz.com^
 ||inseparalled.com^
 ||insertillegimateillegimatepack.com^
+||inservecedis.cyou^
 ||insetspurdah.cfd^
 ||insfengdata.com^
 ||insgb.cleftday.com^
@@ -121106,6 +121138,7 @@ wykop.pl$badfilter
 ||iohgttbethmaj.online^
 ||iohphatxdcmpm.website^
 ||iohqwaarinkpi.site^
+||iohzpqbwlvqog.space^
 ||iohzuartnbtpm.online^
 ||ioifstgithxhd.site^
 ||ioiicfpzgviil7bz2pul4.cfd^
@@ -121175,7 +121208,6 @@ wykop.pl$badfilter
 ||ios.bugly.tencent.com^
 ||ios.qnios.cn^
 ||ios04-9.net.mydays.de^
-||ios88.my^
 ||iosipa.b0.upaiyun.com^
 ||iosppk.com^
 ||ioswhi.com^
@@ -121314,6 +121346,7 @@ wykop.pl$badfilter
 ||ipjsonapi.com^
 ||ipk8.i469r3ukrhjokmzrh77oqt7pwuvzfhhv8x42.cyou^
 ||ipkasp.nissan.co.jp^
+||ipkitlzqdsmta.site^
 ||ipkobiznes-pl.banco-ctt-2026.com^
 ||ipkonline.prospero-classical.com^
 ||ipkooooooooo.zohodesk.ca^
@@ -121547,7 +121580,6 @@ wykop.pl$badfilter
 ||ira.get-ryze.ai^
 ||iracema.leadadv.com.br^
 ||iracundbridger.cfd^
-||iran.medbookstorebd.com^
 ||irancloudmining.com^
 ||irancoinmine.com^
 ||iranicrocuta.cyou^
@@ -121811,6 +121843,7 @@ wykop.pl$badfilter
 ||islbaho.top^
 ||islbauibzeiqs.site^
 ||islegridstudio.bond^
+||isletahumilis.click^
 ||islfwt.glamira.co.za^
 ||islgmc.easymoebel-shop.de^
 ||islkopcuomvsr.website^
@@ -122044,6 +122077,7 @@ wykop.pl$badfilter
 ||itkdlu.howrse.sk^
 ||itkdlu.lowadi.com^
 ||itkldppgctfkx.site^
+||itkrlgpzrepia.space^
 ||itletroec.com^
 ||itllo.bronzesnake.com^
 ||itloh.tsc.ai^
@@ -122225,6 +122259,7 @@ wykop.pl$badfilter
 ||ivcfsi3dr0.com^
 ||ivcmdzkjmmfz.com^
 ||ivcsmrt.com^
+||ivcvllwef.com^
 ||ivcxpw.kogan.com^
 ||ivcymdknugpjt.site^
 ||ivdguf.elephorm.com^
@@ -122391,6 +122426,7 @@ wykop.pl$badfilter
 ||iwtserve.com^
 ||iwugeoaxjcvuv.online^
 ||iwunljidrmhdh.online^
+||iwvgvaphthllu.website^
 ||iwvqiwojwidnz.site^
 ||iwwncorporate.info^
 ||iwwnegalitarianlimey.info^
@@ -122516,6 +122552,7 @@ wykop.pl$badfilter
 ||iyogo.shop^
 ||iyqnahkspthlb.site^
 ||iyqtpifqeoavq.site^
+||iyqvljdkgsbiy.website^
 ||iyresfhhvgqex.site^
 ||iyrrtosjcravm.online^
 ||iyrvomabqnqdo.online^
@@ -122581,6 +122618,7 @@ wykop.pl$badfilter
 ||izkzzhiyxnm.com^
 ||izlenzi.com^
 ||izli.fr^
+||izmsiyoyzuhlp.space^
 ||izmsj.co.jp^
 ||izmwgtpuaeipn.online^
 ||izngibxwtlvqg.site^
@@ -122675,6 +122713,7 @@ wykop.pl$badfilter
 ||j348.citizensvoice.com^
 ||j3bexb2xq4.n722hynfokho77l.cyou^
 ||j3fvhzit0.com^
+||j3fx89vfol1cv851t.cfd^
 ||j3gc7vn.7zqzg6zukvm4ny5v1q.cyou^
 ||j3gkwzt7o.com^
 ||j3h6dtais2.educadoresenred.org^
@@ -123055,6 +123094,7 @@ wykop.pl$badfilter
 ||jazancci.org.sa^
 ||jazdren.shop^
 ||jazeeraairways.data.adobedc.net^
+||jazjszpwvbqvj.site^
 ||jazmora.site^
 ||jazuoujihigip.site^
 ||jazzdocumentary.com^
@@ -123455,6 +123495,7 @@ wykop.pl$badfilter
 ||jeiuukvjmedjs.space^
 ||jeiwumcsw.com^
 ||jej.r1n3b9g39344iw2u.cyou^
+||jejitrbyybouq.site^
 ||jejlaueaxfsjt.website^
 ||jejzf.dearannabelle.com^
 ||jekvc.losethebackpain.com^
@@ -123587,6 +123628,7 @@ wykop.pl$badfilter
 ||jexbndsybbpni.space^
 ||jexenward.com^
 ||jexmuna.shop^
+||jexphjnpjnyvv.online^
 ||jexrkdmiv.com^
 ||jexuri.shop^
 ||jexvani.shop^
@@ -123662,6 +123704,7 @@ wykop.pl$badfilter
 ||jfjle4g5l.com^
 ||jfjxdvdareawn.space^
 ||jfjypahszciyg.site^
+||jfkafbywbcgqh.space^
 ||jfkevitl.neuroflash.com^
 ||jfljazeimhaqv.space^
 ||jfljl.crm.limo^
@@ -123768,6 +123811,7 @@ wykop.pl$badfilter
 ||jgsceqkcobpvh.website^
 ||jgshare.cn^
 ||jgsik.skeencare.co^
+||jgsqmwrceynqi.online^
 ||jgstny.com^
 ||jgtjw.com^
 ||jgtpolska.lovable.app^
@@ -123937,7 +123981,6 @@ wykop.pl$badfilter
 ||jiguangzhuisu.com^
 ||jihaxrndufelb.online^
 ||jihehuaban.com.cn^
-||jihehuaban.com^
 ||jihihbae.shopmylegacy.ca^
 ||jihpggmcxwapx.online^
 ||jihzn.feature.com^
@@ -123945,6 +123988,7 @@ wykop.pl$badfilter
 ||jijcyb.competitivecyclist.com^
 ||jijeahjtjzpxr.space^
 ||jijihy01.cfd^
+||jijolbmikj.in^
 ||jijrafocr.com^
 ||jijswitreaqv.in^
 ||jijtajwhek.in^
@@ -124252,6 +124296,7 @@ wykop.pl$badfilter
 ||jlawrkjcpahca.space^
 ||jlbmbquodyvxr.site^
 ||jlbowtwjqkxoa.space^
+||jlbvxeeqtbfni.website^
 ||jlcarral.com^
 ||jlcbm.litjoycrate.com^
 ||jldtlh.fashionnova.com^
@@ -124260,6 +124305,7 @@ wykop.pl$badfilter
 ||jlffeu.nadula.com^
 ||jlfiber.advancedtech.com^
 ||jlfiszmkxnyfb.site^
+||jlgvpllalkpvt.site^
 ||jlhkumsptbwuz.site^
 ||jlhmxduyftkae.site^
 ||jlhoefzaqqbsz.online^
@@ -125025,6 +125071,7 @@ wykop.pl$badfilter
 ||jqpaisehvpnvp.website^
 ||jqphuor.in^
 ||jqpsi.evinature.com^
+||jqpsqyjyptbjq.online^
 ||jqrgweazndruf.online^
 ||jqrlt.groomie.club^
 ||jqronboikqdxd.site^
@@ -125475,6 +125522,7 @@ wykop.pl$badfilter
 ||jtbunh.xyz^
 ||jtcnn.com^
 ||jtcqp.zjoxa.com^
+||jtcyezxi.com^
 ||jtdcz.clubllondon.us^
 ||jtdkmjuiogidh.site^
 ||jtemxykefwgmw.online^
@@ -126038,6 +126086,7 @@ wykop.pl$badfilter
 ||jxgd1688.com^
 ||jxghou.sollumeesthe.com^
 ||jxhikyldhuqsz.site^
+||jxhvzsygyzuma.website^
 ||jxihpj.shinanoyusui.jp^
 ||jxiiwldewtdql.online^
 ||jxiqoaszcfxve.website^
@@ -126194,6 +126243,7 @@ wykop.pl$badfilter
 ||jziweafbssqyj.store^
 ||jzixypd.icu^
 ||jzjtijnsgpnpe.site^
+||jzjwjkphcdjpo.website^
 ||jzjxmj.com^
 ||jzkapp.com^
 ||jzkdrpijw30voy0.club^
@@ -126363,6 +126413,7 @@ wykop.pl$badfilter
 ||k69wes8q8.com^
 ||k6d.falang.net^
 ||k6f9acdo.xyz^
+||k6liyt4p7r7bcv95c.rest^
 ||k6p5kaelz.com^
 ||k6r.net^
 ||k7.karbilyazilim.com^
@@ -126475,6 +126526,7 @@ wykop.pl$badfilter
 ||kaasinocasino.fr^
 ||kaazarrpl.shop^
 ||kab201k0xs.com^
+||kabalassmut.com^
 ||kabbmedia.com^
 ||kabokc.webuy.com^
 ||kabongahaulse.com^
@@ -127249,6 +127301,7 @@ wykop.pl$badfilter
 ||kelewverfsrbr.online^
 ||kelfnfabbwugq.online^
 ||keliones.lt^
+||kellyshelioid.rest^
 ||kelocote.prpl.co.il^
 ||kelpiesregna.com^
 ||kelpmetorealiuk.com^
@@ -127508,6 +127561,7 @@ wykop.pl$badfilter
 ||kfphcdwvqtn.com^
 ||kfpirfg.in^
 ||kfqbfenhkmizx.space^
+||kfqgypukpmhdp.space^
 ||kfqjyh.govplanet.com^
 ||kfqmie.fiszki.pl^
 ||kfqmlaniiddgw.online^
@@ -127654,6 +127708,7 @@ wykop.pl$badfilter
 ||khedassphene.com^
 ||kheejcqnll.com^
 ||kheivutb.com^
+||khellinaufait.cfd^
 ||khetinspeak.cfd^
 ||kheymvlsbxckz.online^
 ||khfiwx.sephora.com.br^
@@ -128062,7 +128117,6 @@ wykop.pl$badfilter
 ||kitchen.juicer.cc^
 ||kitchen.letshibachi.com^
 ||kitchenbasin.com^
-||kitchendecor.shop^
 ||kitchenmagic.fr^
 ||kitchentablegang.org^
 ||kitchiepinnet.com^
@@ -128443,7 +128497,6 @@ wykop.pl$badfilter
 ||kliks.affiliate4you.nl^
 ||kliks.nl^
 ||kliksaya.com^
-||klikttpetir.site^
 ||klima224.eu.cc^
 ||klimaanlageportal.de^
 ||klimpost24pl.eu.cc^
@@ -129228,6 +129281,7 @@ wykop.pl$badfilter
 ||kqftc.com^
 ||kqg8jh8rk.com^
 ||kqggvflpqqeby.space^
+||kqgjlaunyqwrk.online^
 ||kqgohxbrqclyo.online^
 ||kqgsg.katoura.com^
 ||kqgwzkikouvmk.site^
@@ -129489,6 +129543,7 @@ wykop.pl$badfilter
 ||kshuiz.top^
 ||ksi2trk.com^
 ||ksiolvcitumph.space^
+||ksiwnoiptgowq.site^
 ||ksjjog.xspo.de^
 ||ksk-mjto-001.com^
 ||kskai.visionveda.in^
@@ -129507,6 +129562,7 @@ wykop.pl$badfilter
 ||ksn-stat-install.kaspersky-labs.com^
 ||ksnhwtjoaoeim.space^
 ||ksnip.com^
+||ksobtrczrfrdy.space^
 ||kspm33.com^
 ||kspotson.de^
 ||ksprjvv.com^
@@ -129800,6 +129856,7 @@ wykop.pl$badfilter
 ||kunzhang.name^
 ||kuolkoola.com^
 ||kupanova24.shop^
+||kupgmzinhgoqi.space^
 ||kupll.freshcleantees.com^
 ||kupona.de^
 ||kuponacdn.de^
@@ -129936,6 +129993,7 @@ wykop.pl$badfilter
 ||kvwrhr.hobbyking.com^
 ||kvwssal.icu^
 ||kvxc7buwv3.com^
+||kvxeoovjjludt.site^
 ||kvxzhhrvxjomq.website^
 ||kvyblkzkbesan.online^
 ||kvylquisaduxr.store^
@@ -131029,6 +131087,7 @@ wykop.pl$badfilter
 ||landscapestoleabbey.com^
 ||landscapeunderminelength.com^
 ||landsideresendtrousers.com^
+||landsizes.com^
 ||landslidegraphsystems.com^
 ||landslideprisonsimile.com^
 ||landsnail.brownfield.dev^
@@ -131321,6 +131380,7 @@ wykop.pl$badfilter
 ||laurelcourtesyreservation.com^
 ||laurelhighlandstoday.com^
 ||lauren.glassworkslondon.com^
+||lauroylpunkins.click^
 ||lauruscauda.click^
 ||lausk.lchaimmeats.com^
 ||lautaro.jaidogrescue.org^
@@ -131342,6 +131402,7 @@ wykop.pl$badfilter
 ||lavoixedunord.fr^
 ||lavonie.shop^
 ||lavov.theperfectblueprint.com^
+||lavrzvsbllnff.website^
 ||lavtcyojffug.com^
 ||lavune.shop^
 ||lavylua.pro^
@@ -131353,6 +131414,7 @@ wykop.pl$badfilter
 ||lawful-promise.com^
 ||lawfullylimetreecharges.com^
 ||lawfulness85.com^
+||lawgvevhxtvhp.website^
 ||lawlessbrahmas.cfd^
 ||lawlowvat.net^
 ||lawmanbevor.com^
@@ -131700,6 +131762,7 @@ wykop.pl$badfilter
 ||lcprd2.samsungcloudsolution.net^
 ||lcqbi7nsv.com^
 ||lcqcytea.panicframe.com^
+||lcqdmreobuqet.online^
 ||lcqeurxbcj.icu^
 ||lcqncipmxvelsw.com^
 ||lcrebbqmvlbtno.com^
@@ -131765,6 +131828,7 @@ wykop.pl$badfilter
 ||ldcheg.glamira.pt^
 ||ldckmk.divarese.com.tr^
 ||ldcqh.reynspooner.com^
+||ldcxpclrhroyb.website^
 ||lddebten.fuse-wealth.com^
 ||lddebten0.assuranceaxis.com^
 ||lddebtsp.armoniaeconomica.com^
@@ -131957,7 +132021,6 @@ wykop.pl$badfilter
 ||leads.goldenshovel.com^
 ||leads.radioedit.iheart.com^
 ||leads.su^
-||leads.uptownleads.com^
 ||leads.whatboxdigital.com^
 ||leadsandmore.go2cloud.org^
 ||leadsblue.com^
@@ -132141,7 +132204,6 @@ wykop.pl$badfilter
 ||ledaren.cn^
 ||ledg.erlive.at^
 ||ledger-app.at^
-||ledger-firmware.nupocc.com^
 ||ledger-lives-desktop.io^
 ||ledger-nano.com^
 ||ledger.bakertaxservices.com^
@@ -132230,6 +132292,7 @@ wykop.pl$badfilter
 ||legfigaro.fr^
 ||legfrissebb.info^
 ||leggyenglishdemonstration.com^
+||leggyintimidatebullying.com^
 ||leggymomme.top^
 ||leghe.tappycard.com^
 ||legiano-enligne.fr^
@@ -132730,6 +132793,7 @@ wykop.pl$badfilter
 ||lftw3i7d5.com^
 ||lftxali.fancyapi.com^
 ||lftza.simplyseattle.com^
+||lfurqrysfmsbv.site^
 ||lfuzec.bglen.net^
 ||lfv8zk.ru^
 ||lfvjt.banded.com^
@@ -133231,6 +133295,7 @@ wykop.pl$badfilter
 ||lightwars.com^
 ||lignewires.rest^
 ||ligninkeftiu.com^
+||ligulaidol.cfd^
 ||ligupxjukssuu.space^
 ||ligxyv.hackers.co.kr^
 ||ligydaloca.com^
@@ -133335,7 +133400,6 @@ wykop.pl$badfilter
 ||lime.stivx.no^
 ||lime.suggestic.com^
 ||lime.supplementsquick.com^
-||lime.swapnilumbarkarfitness.in^
 ||lime.tripmap.com^
 ||lime.uniq-solutions.com^
 ||lime.viaggisicuri.com^
@@ -133386,7 +133450,6 @@ wykop.pl$badfilter
 ||lincolnreport.com^
 ||lincolnshirefitness.co.uk^
 ||lindagraham-mft.net^
-||lindawei.cn^
 ||lindependnant.fr^
 ||lindependnt.fr^
 ||lindner-brennholzhandel.de^
@@ -134509,6 +134572,7 @@ wykop.pl$badfilter
 ||linorea.shop^
 ||linostee.com^
 ||linphone-matomo.gtec.pro^
+||linseysmakaridiotry.cfd^
 ||linshopee.com^
 ||lintertungus.rest^
 ||linthermands.pro^
@@ -134599,6 +134663,7 @@ wykop.pl$badfilter
 ||lispaircraftcraziness.com^
 ||lisperaiverssecpar.cfd^
 ||lisperscathjct.qpon^
+||lisperterrors.rest^
 ||list.z.qingting.fm^
 ||list1holp.com^
 ||listbot.com^
@@ -135685,7 +135750,6 @@ wykop.pl$badfilter
 ||load.ads.levameuguia.com^
 ||load.ads.magiamix.com.br^
 ||load.ads.martinsfontespaulista.com.br^
-||load.ads.mundoware.com.br^
 ||load.ads.panelamineirastore.com.br^
 ||load.ads.themens.com.br^
 ||load.ads.ulti188capi.com^
@@ -135873,10 +135937,7 @@ wykop.pl$badfilter
 ||load.api.blog.igrovers.com^
 ||load.api.blog.jekkax.com^
 ||load.api.blog.manjirax.com^
-||load.api.blog.meatualizei.com^
-||load.api.blog.zigglir.com^
 ||load.api.blogaki.com^
-||load.api.boobluk.com^
 ||load.api.brunarezendenutri.com.br^
 ||load.api.bumcax.com^
 ||load.api.carlosmonge.org^
@@ -135915,7 +135976,6 @@ wykop.pl$badfilter
 ||load.api.kauos.com^
 ||load.api.kimoplex.com^
 ||load.api.kintarox.com^
-||load.api.kudaplox.com^
 ||load.api.laganeb.com^
 ||load.api.larayn.com^
 ||load.api.laysterapeuta.com.br^
@@ -135945,7 +136005,6 @@ wykop.pl$badfilter
 ||load.api.pontodepartidaoficial.com.br^
 ||load.api.pos.inades.com.br^
 ||load.api.provexus.com^
-||load.api.pulsip.com^
 ||load.api.rafaelasilva.sbs^
 ||load.api.reconquistasuamor.com^
 ||load.api.relationship.pracierre.com^
@@ -135997,6 +136056,7 @@ wykop.pl$badfilter
 ||load.asd.mrpianik.com^
 ||load.asdf.route66auctions.com^
 ||load.aserver.joggles.com^
+||load.asma.eurobdshop.com^
 ||load.asset.vasodynetech.com^
 ||load.assets.bluepillsecrets.com^
 ||load.assets.bodycandy.com^
@@ -136045,7 +136105,6 @@ wykop.pl$badfilter
 ||load.at.wijkopenkluswoningen.nl^
 ||load.atad.aclsnow.com^
 ||load.atad.cpraedcourse.com^
-||load.atad.cprcare.com^
 ||load.atc.ipriceit.it^
 ||load.atendimento.conciergeai.com.br^
 ||load.athena.lotteries-acc.nl^
@@ -136088,11 +136147,9 @@ wykop.pl$badfilter
 ||load.beselffull.com^
 ||load.beta.ondui.com^
 ||load.bexccvey.diogostein.com^
-||load.bfaipyzr.osnordic.dk^
 ||load.bil.billigteknik.dk^
 ||load.bingo.kommunaldigital.de^
 ||load.bitter.amsterdamguide.dk^
-||load.bka.breathehr.com^
 ||load.bkirkmxy.drimzzz.com^
 ||load.bkshpsst.bookshop.org^
 ||load.bls.hardcorewaterfowl.com^
@@ -136116,7 +136173,6 @@ wykop.pl$badfilter
 ||load.brandsbyovo.com^
 ||load.brandtrack.instalcance.com.br^
 ||load.bridge.intermundial.com.co^
-||load.bridge.intermundial.es^
 ||load.bridge.intermundial.it^
 ||load.bridge.intermundial.pt^
 ||load.bridge.sena.nl^
@@ -136158,7 +136214,6 @@ wykop.pl$badfilter
 ||load.capi.fortknight.ca^
 ||load.capi.fortknightoptics.com^
 ||load.capi.joyarodriguez.com^
-||load.capi.ki.immo^
 ||load.capi.labornursemama.com^
 ||load.capi.leadiasjunior.com^
 ||load.capi.macrofitcoaching.co^
@@ -136383,7 +136438,6 @@ wykop.pl$badfilter
 ||load.custom.suchtfrei-therapie.de^
 ||load.custom.thegalobart.us^
 ||load.custom.tropicos.com^
-||load.custom.valo.rs^
 ||load.customer.crownmoney.com.au^
 ||load.customer.stonecoastal.com.au^
 ||load.customer.valorresidential.com.au^
@@ -136435,7 +136489,6 @@ wykop.pl$badfilter
 ||load.d.miro-reisen.ch^
 ||load.d.mondialoptic.com^
 ||load.d.my-oi.com^
-||load.d.nashvillecares.org^
 ||load.d.nordicbasketball.de^
 ||load.d.nordichaandbold.dk^
 ||load.d.nordicsportshop.dk^
@@ -136443,7 +136496,6 @@ wykop.pl$badfilter
 ||load.d.opalauctions.com^
 ||load.d.pacmanlive.co.uk^
 ||load.d.palominoseniorliving.com^
-||load.d.panda-tierversicherung.com^
 ||load.d.patientlevel.com^
 ||load.d.poweroflovesummit.com^
 ||load.d.praktischarzt.at^
@@ -136537,11 +136589,9 @@ wykop.pl$badfilter
 ||load.data.autobattery.cz^
 ||load.data.autohierverkaufen.de^
 ||load.data.automationswithapollo.com^
-||load.data.autoquotescalculator.com^
 ||load.data.autoreset.nl^
 ||load.data.awqaf.org.au^
 ||load.data.barry-callebaut.com^
-||load.data.barte.com^
 ||load.data.baseballtradingpins.net^
 ||load.data.beeyondsecurity.com^
 ||load.data.berryswap.shop^
@@ -136698,7 +136748,6 @@ wykop.pl$badfilter
 ||load.data.nevertheless.free.nf^
 ||load.data.nextive.de^
 ||load.data.notar-agentur.de^
-||load.data.noxiya.com^
 ||load.data.nunnallylawfirm.com^
 ||load.data.nutrilaisvidotti.com.br^
 ||load.data.oesterdam.nl^
@@ -136760,7 +136809,6 @@ wykop.pl$badfilter
 ||load.data.solarpowersupply.ie^
 ||load.data.solarpowersupply.nl^
 ||load.data.source-promo.co.uk^
-||load.data.source-promo.es^
 ||load.data.source-werbeartikel.at^
 ||load.data.source-werbeartikel.ch^
 ||load.data.source-werbeartikel.com^
@@ -136860,7 +136908,6 @@ wykop.pl$badfilter
 ||load.dev.thetubconnection.com^
 ||load.dev.toposdebolo.pt^
 ||load.dev.ventisec.com^
-||load.dfdghrgb.restaurantcinco.no^
 ||load.dfdghrgb.restaurantklokken.dk^
 ||load.dglytks-stp.altlabs.co^
 ||load.dgx.digitalix.xyz^
@@ -136929,7 +136976,6 @@ wykop.pl$badfilter
 ||load.dtmtg.carlamassagista.com.br^
 ||load.dtstrm.kvlu.ch^
 ||load.dtx-crivor.vieirajr.com^
-||load.dtx-moinho.fazendadomoinho.com.br^
 ||load.dudu.thailandesim.com^
 ||load.dulce.savora.ro^
 ||load.dus.devolkitchens.com^
@@ -136974,7 +137020,6 @@ wykop.pl$badfilter
 ||load.dwga.getqualityroots.com^
 ||load.dwga.getrejuvapaw.com^
 ||load.dwga.getsnoozy.shop^
-||load.dwga.gron.us^
 ||load.dwga.healthy-club.co^
 ||load.dwga.high90s.shop^
 ||load.dwga.high90sflower.shop^
@@ -137092,7 +137137,6 @@ wykop.pl$badfilter
 ||load.events.esbdigital.com^
 ||load.events.hirethebankswindon.co.uk^
 ||load.events.itgoat.com^
-||load.events.laboratoriomental.pro^
 ||load.events.missionlegalcenter.com^
 ||load.events.myhealthguide.org^
 ||load.events.offsidedrip.com^
@@ -137110,7 +137154,6 @@ wykop.pl$badfilter
 ||load.evga.envolee.com^
 ||load.ewdk.e-wheels.dk^
 ||load.exch.cemex.nl^
-||load.f1.dskfight.com^
 ||load.f1.dskfight.pt^
 ||load.f1.mmastil.se^
 ||load.f1.mmastyle.irish^
@@ -137152,7 +137195,6 @@ wykop.pl$badfilter
 ||load.ff.cartercountydodge.com^
 ||load.ff.fifojobs.de^
 ||load.ff.hileymazdafortworth.com^
-||load.ff.randyhileychevrolet.com^
 ||load.ff.swopetoyota.com^
 ||load.fg.dokoba.com^
 ||load.fg.jaguarswisswatches.com^
@@ -137211,7 +137253,6 @@ wykop.pl$badfilter
 ||load.flawlessfinejewelry.ie^
 ||load.flickerty.jellycat.com^
 ||load.florens.leuchtmittelmarkt.com^
-||load.florens.tellmecards.com^
 ||load.flow.bethgatza.com^
 ||load.flow.cloudstrive.ai^
 ||load.flow.driplockerofficial.co.uk^
@@ -137364,7 +137405,6 @@ wykop.pl$badfilter
 ||load.ggl.mon-jouet-educatif.com^
 ||load.ggl.mon-mocassin.com^
 ||load.ggl.mon-sac-a-dos.fr^
-||load.ggl.my-plush.ie^
 ||load.ggl.petites-pirates.com^
 ||load.ggl.plafonniermoderne.com^
 ||load.ggl.roidurideau.com^
@@ -137385,7 +137425,6 @@ wykop.pl$badfilter
 ||load.gmt.goldenhost.co^
 ||load.gnct.seizoensboxen.nl^
 ||load.go.accesstohe.co.uk^
-||load.go.agence-bb.ch^
 ||load.go.biosphereskincare.com^
 ||load.go.bothways.love^
 ||load.go.californie-12.ch^
@@ -137703,7 +137742,6 @@ wykop.pl$badfilter
 ||load.gtm.ecolesyassamine.com^
 ||load.gtm.ecomlabs.de^
 ||load.gtm.edinos.pl^
-||load.gtm.educanaescola.shop^
 ||load.gtm.efemflora.com^
 ||load.gtm.eformula.com^
 ||load.gtm.egreenplanet.it^
@@ -138081,7 +138119,6 @@ wykop.pl$badfilter
 ||load.gtm.manutea.sk^
 ||load.gtm.marbo.com.br^
 ||load.gtm.marcolang.com.br^
-||load.gtm.maretoa.com.br^
 ||load.gtm.maria-black.com^
 ||load.gtm.marottastore.com^
 ||load.gtm.martinus-apotheke.de^
@@ -139147,7 +139184,6 @@ wykop.pl$badfilter
 ||load.module.dupixent.com^
 ||load.module.sevenpeaksgear.com^
 ||load.module.wylizane.com^
-||load.moeda.mwresearch.com.br^
 ||load.mokfurtezvba.gbt-shop.fi^
 ||load.molham-v3.feedogo.com^
 ||load.monitor.derisbooks.com.br^
@@ -139201,7 +139237,6 @@ wykop.pl$badfilter
 ||load.mtr.dortex.es^
 ||load.mtr.dortex.fr^
 ||load.mtr.dortex.it^
-||load.mtr.dortex.se^
 ||load.mtr.holland-label.nl^
 ||load.mtr.neonbay.co.uk^
 ||load.mtrcs.atrio-leonberg.de^
@@ -139231,7 +139266,6 @@ wykop.pl$badfilter
 ||load.mundi.tuploor.com^
 ||load.mundi.velunob.com^
 ||load.mundi.zaenx.com^
-||load.mundi.zuremod.com^
 ||load.murad.analysify.com^
 ||load.murphyhome.ie^
 ||load.muse.originalculprit.co.uk^
@@ -139289,7 +139323,6 @@ wykop.pl$badfilter
 ||load.nfs.coversmart.co.nz^
 ||load.nfs.promiseforlife.ca^
 ||load.nfs.seniorschoice.co.uk^
-||load.nin.ninjoo.com^
 ||load.nl25.achilles-store.nl^
 ||load.nn.nejbalonky.cz^
 ||load.nootiz.com^
@@ -139322,7 +139355,6 @@ wykop.pl$badfilter
 ||load.nwr.residencesatcapitolview.com^
 ||load.nwr.solsticeorlando.com^
 ||load.nz.gerrards.co.nz^
-||load.o.organicmingletea.com^
 ||load.oasut.covermio.de^
 ||load.official.sazobd.shop^
 ||load.olivetree.emilyrollings.com^
@@ -139350,11 +139382,7 @@ wykop.pl$badfilter
 ||load.papaya.ua^
 ||load.parrot.kijimea.at^
 ||load.party.andvault.com^
-||load.pay.ateliedonovelo.online^
-||load.pay.bonecasdepapel.store^
-||load.pay.concurseiros.site^
 ||load.pay.figurinhascartoon.site^
-||load.pay.lojinhadopapel.shop^
 ||load.pay.planilhasimples.online^
 ||load.pb.projectbreak.com.au^
 ||load.pe.ecom-accelerator.io^
@@ -139439,7 +139467,6 @@ wykop.pl$badfilter
 ||load.pulse.hartog.eu^
 ||load.pulse.henkelmanshop.es^
 ||load.pulse.lean-green.nl^
-||load.pulse.luxello.eu^
 ||load.pulse.obi4wan.com^
 ||load.pulse.singathiwemedia.co.za^
 ||load.pulse.studentenhuisverkopen.nl^
@@ -139648,14 +139675,12 @@ wykop.pl$badfilter
 ||load.sb.auraprosauna.com^
 ||load.sc.berlin-dance-music-event.com^
 ||load.sc.boncharter.com^
-||load.sc.habity.es^
 ||load.scale.saudioffers.store^
 ||load.scaracode.com^
 ||load.scdn.kybunjoya.swiss^
 ||load.scotgo.schoolofphilosophy.org^
 ||load.scripte.easytocookmeals.com^
 ||load.sct.amplockus.com^
-||load.sd.bezba.sk^
 ||load.sd.dermaknowlogy.dk^
 ||load.sd.goodskin.dk^
 ||load.sd.havetime.ch^
@@ -139761,7 +139786,6 @@ wykop.pl$badfilter
 ||load.server.buildersstirling.co.uk^
 ||load.server.bvsoficina.com.br^
 ||load.server.calcadosjotape.com.br^
-||load.server.cancelata.com.br^
 ||load.server.carmedia24.fi^
 ||load.server.casadasaliancas.com.br^
 ||load.server.casadaspedrasbrasileiras.com.br^
@@ -139776,7 +139800,6 @@ wykop.pl$badfilter
 ||load.server.comdeusoficial.online^
 ||load.server.compendia.no^
 ||load.server.compreseguranca.com.br^
-||load.server.compromissotdl.com^
 ||load.server.conquestmaps.com^
 ||load.server.consuladoracao.com.br^
 ||load.server.consulta.laquaodonto.com.br^
@@ -139822,7 +139845,6 @@ wykop.pl$badfilter
 ||load.server.franzolin.eng.br^
 ||load.server.gabimodesto.com.br^
 ||load.server.giftory.com^
-||load.server.gigger.se^
 ||load.server.girodomilhao.com^
 ||load.server.global-authority.com^
 ||load.server.glowden.net^
@@ -139866,7 +139888,6 @@ wykop.pl$badfilter
 ||load.server.matakanaessentials.co.nz^
 ||load.server.maxframe.com.br^
 ||load.server.maximahl.ch^
-||load.server.mdrxlabs.com^
 ||load.server.medsol-rx.com^
 ||load.server.mexhome.com^
 ||load.server.mm-automatico.online^
@@ -139898,7 +139919,6 @@ wykop.pl$badfilter
 ||load.server.prodhan.com^
 ||load.server.produtosdelicia.com.br^
 ||load.server.professorarita.com.br^
-||load.server.projetosejapoliglota.com^
 ||load.server.projetotripulante.com.br^
 ||load.server.projuridicoweb.com^
 ||load.server.promasterservicesut.com^
@@ -140021,7 +140041,6 @@ wykop.pl$badfilter
 ||load.sg.gogreen.bd^
 ||load.sg.signital.com^
 ||load.sga.gmundner.com^
-||load.sga.nooralmal.com^
 ||load.sga.sentaro.com.au^
 ||load.sgt.oqood.ai^
 ||load.sgtm-setup.triocoachingacademy.com^
@@ -140214,7 +140233,6 @@ wykop.pl$badfilter
 ||load.sgtm.eibenstock.co.uk^
 ||load.sgtm.elektroplein.2thenext.nl^
 ||load.sgtm.elinogueira.com^
-||load.sgtm.eliteteencounseling.com^
 ||load.sgtm.elodiedetails.com^
 ||load.sgtm.enovainsurance.dk^
 ||load.sgtm.entreprisesbmorel.com^
@@ -140623,7 +140641,6 @@ wykop.pl$badfilter
 ||load.sgtm.swamdeep.com^
 ||load.sgtm.synastra.co^
 ||load.sgtm.t-store.store^
-||load.sgtm.tamamykonos.com^
 ||load.sgtm.tbsppress.com^
 ||load.sgtm.teamdigitaal.nl^
 ||load.sgtm.teentherapycenter.com^
@@ -140746,7 +140763,6 @@ wykop.pl$badfilter
 ||load.sgtmeu.mycnhstore.com^
 ||load.sgtmeu.tailorstore.com^
 ||load.sgtmi.ayuverabd.com^
-||load.sgtmsetup.wavelength-counselling.com^
 ||load.sgtmstps.naturamedrd.com^
 ||load.sgtmus.caseih.com.br^
 ||load.sgtmus.mycnhistore.com^
@@ -140773,7 +140789,6 @@ wykop.pl$badfilter
 ||load.sig.cue2convert.com^
 ||load.signal.databuilder.ninja^
 ||load.signal.solidcore.co^
-||load.sio.striderseo.com^
 ||load.sit.arab-platform.com^
 ||load.site.railroute.eu^
 ||load.sjw.stanfordjazz.org^
@@ -141031,7 +141046,6 @@ wykop.pl$badfilter
 ||load.ss.deepbel.com.br^
 ||load.ss.deinlieblingstier.co^
 ||load.ss.dentiplay.cl^
-||load.ss.derooy-locuridemunca.ro^
 ||load.ss.desiccantdirect.com^
 ||load.ss.designliving365.com^
 ||load.ss.despegue.uno^
@@ -141139,7 +141153,6 @@ wykop.pl$badfilter
 ||load.ss.gmpkursus.dk^
 ||load.ss.godservice.se^
 ||load.ss.gopolorvision.com^
-||load.ss.gpc.pe^
 ||load.ss.grabandgrow.ie^
 ||load.ss.graficascity.cl^
 ||load.ss.gregregal.com^
@@ -141219,7 +141232,6 @@ wykop.pl$badfilter
 ||load.ss.kenolopesautomacao.cloud^
 ||load.ss.keyagency.nl^
 ||load.ss.kfz-flow.de^
-||load.ss.kgpack.de^
 ||load.ss.kidsandcomaine.com^
 ||load.ss.kidscan.org.nz^
 ||load.ss.killchic.com^
@@ -141241,7 +141253,6 @@ wykop.pl$badfilter
 ||load.ss.languagewire.com^
 ||load.ss.lapland.nl^
 ||load.ss.latitudejewellers.com.au^
-||load.ss.learn.mncnt.com^
 ||load.ss.lebonchoixpro.fr^
 ||load.ss.legacy.vet^
 ||load.ss.lemarpol.com.pl^
@@ -141257,7 +141268,6 @@ wykop.pl$badfilter
 ||load.ss.livingwellza.com.au^
 ||load.ss.lizenzdealz.de^
 ||load.ss.lovestruck.com^
-||load.ss.loweskin.com^
 ||load.ss.lp.longbaths.com^
 ||load.ss.lundcomedyfestival.com^
 ||load.ss.luxuracover.com^
@@ -141271,7 +141281,6 @@ wykop.pl$badfilter
 ||load.ss.manitou.pl^
 ||load.ss.manzilebd.com^
 ||load.ss.marcelloads.com^
-||load.ss.marcinklups.pl^
 ||load.ss.marketero.es^
 ||load.ss.marksandangels.it^
 ||load.ss.mastersofhardcore.com^
@@ -141647,7 +141656,6 @@ wykop.pl$badfilter
 ||load.ssc-us.griefinstitute.com^
 ||load.ssc-us.halfmoonseminars.org^
 ||load.ssc-us.innovationsinpsychotherapy.com^
-||load.ssc-us.pesilife.com^
 ||load.ssc-us.pesipublishing.com^
 ||load.ssc-us.traumaandaddictions.com^
 ||load.ssc.ausable.com.br^
@@ -141723,7 +141731,6 @@ wykop.pl$badfilter
 ||load.sskv2.isic.nl^
 ||load.sskv2.isic.no^
 ||load.sskv2.isicdanmark.dk^
-||load.sskv2.kilroy.be^
 ||load.sskv2.kilroy.is^
 ||load.ssl.mojecieplo.org^
 ||load.ssmetrics.bodyloom.com^
@@ -141789,7 +141796,6 @@ wykop.pl$badfilter
 ||load.sst.april-please.com^
 ||load.sst.arabon.be^
 ||load.sst.armra.com^
-||load.sst.arsportswear.com^
 ||load.sst.arturinterieur.be^
 ||load.sst.askjuno.co^
 ||load.sst.assessment-training.com^
@@ -141869,7 +141875,6 @@ wykop.pl$badfilter
 ||load.sst.brepen.pt^
 ||load.sst.brepen.se^
 ||load.sst.brightree.com^
-||load.sst.brillishine.com^
 ||load.sst.btc-city.com^
 ||load.sst.bubblitz.com^
 ||load.sst.buddyschoice.dk^
@@ -142243,7 +142248,6 @@ wykop.pl$badfilter
 ||load.sst.maximumbusiness.hu^
 ||load.sst.maxinutrition.at^
 ||load.sst.mbhstore.com^
-||load.sst.mcxess.com^
 ||load.sst.meafarma.it^
 ||load.sst.medibilje.rs^
 ||load.sst.medicinegems.com^
@@ -142516,7 +142520,6 @@ wykop.pl$badfilter
 ||load.sst.srsecurevision.xyz^
 ||load.sst.stape.compare^
 ||load.sst.stapedesk.com^
-||load.sst.starmamas.com^
 ||load.sst.store.exaktus.pt^
 ||load.sst.store.set3.com^
 ||load.sst.stpetecountryfest.com^
@@ -142789,7 +142792,6 @@ wykop.pl$badfilter
 ||load.stape.cacy.com.br^
 ||load.stape.califorstyle.com.br^
 ||load.stape.carteirasegura.com.br^
-||load.stape.chantaldessous.de^
 ||load.stape.cips.org^
 ||load.stape.clinicavinculosfortaleza.com.br^
 ||load.stape.complicacoes.com.br^
@@ -142840,13 +142842,11 @@ wykop.pl$badfilter
 ||load.stape.hplhusene.dk^
 ||load.stape.hub2g.com.br^
 ||load.stape.igancheiras.com.br^
-||load.stape.iiyama-sklep.pl^
 ||load.stape.ilarone.com.br^
 ||load.stape.insightz.com.br^
 ||load.stape.islakitecenter.com.br^
 ||load.stape.joepahl.com^
 ||load.stape.jornadari.com.br^
-||load.stape.kauy.com.br^
 ||load.stape.kbhus-kontor.dk^
 ||load.stape.koldingaapark.dk^
 ||load.stape.kvaegtorvet-slagelse.dk^
@@ -142941,7 +142941,6 @@ wykop.pl$badfilter
 ||load.stape.tatoscredito.com.br^
 ||load.stape.terapeutaderesultados.com.br^
 ||load.stape.thaismassa.com.br^
-||load.stape.thebookbusiness.com.br^
 ||load.stape.topbanker.es^
 ||load.stape.toptutors.dk^
 ||load.stape.trekloeveren.dk^
@@ -142995,10 +142994,8 @@ wykop.pl$badfilter
 ||load.stp.gaudzy.com^
 ||load.stp.gtmplayground.com^
 ||load.stp.kickflipanalytics.com^
-||load.stp.lawzana.com^
 ||load.stp.sgtautotransport.com^
 ||load.stp.technozom.com^
-||load.stp.verdealpeko.com^
 ||load.stpio.hype-shoes.com^
 ||load.str.clickintelligence.co.uk^
 ||load.str.stranzinger-logistik.at^
@@ -143009,7 +143006,6 @@ wykop.pl$badfilter
 ||load.strawberry.fitness-chefsache.de^
 ||load.stream.wagglemail.com^
 ||load.sts.livrariadopsicologo.com.br^
-||load.stss.freshegg.co.uk^
 ||load.stsv.book.brillen.com^
 ||load.stsv.brillen.de^
 ||load.stsv.brillen.pl^
@@ -143138,7 +143134,6 @@ wykop.pl$badfilter
 ||load.tag.mydatalab.online^
 ||load.tag.picheny.com^
 ||load.tag.poolnator.com^
-||load.tag.stake.com.co^
 ||load.tag.tincastro.com^
 ||load.tag.vigorafit.com^
 ||load.tag.wholesalingsuccess.com^
@@ -143316,7 +143311,6 @@ wykop.pl$badfilter
 ||load.track.gentilia.it^
 ||load.track.gilpa.dk^
 ||load.track.healthlifes-fredfunnel.shop^
-||load.track.hernandeznm.com^
 ||load.track.horsepartner.dk^
 ||load.track.inesgran.com^
 ||load.track.jameswedmoretraining.com^
@@ -143438,7 +143432,6 @@ wykop.pl$badfilter
 ||load.tracklabs.solazze.com^
 ||load.tracklabs.thecaliberdynamics.com^
 ||load.tracklabs.thecallibercompany.com^
-||load.tracklabs.usealphex.com.br^
 ||load.tracklabs.zawah.jp^
 ||load.tracklabs.zenhausjp.com^
 ||load.trafego.ersanunciospago.com^
@@ -143478,7 +143471,6 @@ wykop.pl$badfilter
 ||load.tss.homaio.com^
 ||load.tss.inview.ch^
 ||load.tss.mon-emballage.com^
-||load.tss.oogarden.de^
 ||load.tss.tribudexplorateurs.com^
 ||load.tssga.thestandardstitch.com^
 ||load.tst.yourstape.com^
@@ -143609,7 +143601,6 @@ wykop.pl$badfilter
 ||load.wol.wolftrack.at^
 ||load.woo.wooper.ch^
 ||load.work.sgtm.pp.ua^
-||load.worker.zample.com^
 ||load.wosmkvmc.bodusod.bg^
 ||load.wsgtm.apolisglobal.com^
 ||load.wunderful.wunderbook.app^
@@ -143641,11 +143632,9 @@ wykop.pl$badfilter
 ||load.xyz.liftmaxpros.com^
 ||load.xyz.lucidprivateoffices.com^
 ||load.xyz.padinvestors.com^
-||load.xyz.smartplantivy.co.uk^
 ||load.xyz.statiedrive.nl^
 ||load.xyz.stayhealthy.ch^
 ||load.ycwc.rotimshop.de^
-||load.yerbalist.botanyfarms.com^
 ||load.yerbalist.bult.com^
 ||load.yerbalist.getsluggersaz.com^
 ||load.yerbalist.greenpathcannabis.com^
@@ -145047,6 +145036,7 @@ wykop.pl$badfilter
 ||logging.thefragranceshop.co.uk^
 ||logging.to^
 ||logging.vstlsrv.com^
+||logging.zozo.com^
 ||logging1.unicorncasino.link^
 ||loggingapi.spingo.com^
 ||loggingservices.tribune.com^
@@ -145578,6 +145568,7 @@ wykop.pl$badfilter
 ||lomvmz5ze3.com^
 ||lonaci.fr^
 ||lonarzelq.com^
+||londimprest.rest^
 ||londonairportstransfer.co.uk^
 ||londonfurnituremakers.shop^
 ||londontea.net^
@@ -145720,6 +145711,7 @@ wykop.pl$badfilter
 ||lopqrx.xyz^
 ||lopsideddebate.com^
 ||lopwds.shop^
+||loqeuzassx.icu^
 ||loqnomgwbsiel.site^
 ||loquaxbingo.co.uk^
 ||loquenthankul.cfd^
@@ -145904,6 +145896,7 @@ wykop.pl$badfilter
 ||louse.sigle.io^
 ||lousingarchlypsia.cfd^
 ||lousoozi.net^
+||loutremyth.com^
 ||louxoxo.com^
 ||louyet.be^
 ||lovablyablymilted.cfd^
@@ -146832,6 +146825,7 @@ wykop.pl$badfilter
 ||luckland.com^
 ||lucklayed.info^
 ||luckrio-casino.fr^
+||luckukgw.in^
 ||lucky-31-france.fr^
 ||lucky-8-france.fr^
 ||lucky-day-uk.com^
@@ -147028,7 +147022,6 @@ wykop.pl$badfilter
 ||lumitos.com^
 ||lumivale.org^
 ||lummeboric.com^
-||lumo.linealesteoeste.com.br^
 ||lumontix.com^
 ||lumpyactive.com^
 ||lumpygnome.com^
@@ -147042,6 +147035,7 @@ wykop.pl$badfilter
 ||luna.ipeqakids.com^
 ||luna.vivapool.pl^
 ||lunacyumpireunleave.cfd^
+||lunaform.site^
 ||lunamedia.io^
 ||lunar-amber-cdn-23.workers.dev^
 ||lunar.infinitybet.win^
@@ -147764,7 +147758,6 @@ wykop.pl$badfilter
 ||m.cgaij.com^
 ||m.chunyin.site^
 ||m.cjieh.com^
-||m.cjjcby.cn^
 ||m.ckaim.com^
 ||m.cncare.us^
 ||m.codlw.com^
@@ -147864,6 +147857,7 @@ wykop.pl$badfilter
 ||m.gtiou.com^
 ||m.guanren6.com^
 ||m.guifei99.com^
+||m.gujinyue.com^
 ||m.gwdqp.com^
 ||m.gxunj.com^
 ||m.gxwztv.com^
@@ -147887,7 +147881,6 @@ wykop.pl$badfilter
 ||m.history.com^
 ||m.historyvault.com^
 ||m.hjues.com^
-||m.hkmqp.com^
 ||m.hogyp.com^
 ||m.hue14.com^
 ||m.hue2b.com^
@@ -148201,7 +148194,6 @@ wykop.pl$badfilter
 ||m.yourbabyacademy.com^
 ||m.ysgsq.cn^
 ||m.yuandajiayuan.com^
-||m.yubanfen.cn^
 ||m.yule.360.com^
 ||m.yzjlsb.com^
 ||m.zaoss.com^
@@ -148482,6 +148474,7 @@ wykop.pl$badfilter
 ||machineryvegetable.com^
 ||machogodynamis.com^
 ||machreewhiz.com^
+||machzorevans.rest^
 ||maciesprososgoths.cyou^
 ||mack7oyes.com^
 ||mackaytracking.newyorklifeinvestments.com^
@@ -148722,6 +148715,7 @@ wykop.pl$badfilter
 ||magnolia77.top^
 ||magnoliastatenews.com^
 ||magnonjohnnie.cfd^
+||magntxvvfxfbh.space^
 ||magnum4d.my^
 ||magnumbd.com^
 ||magnus.ms^
@@ -149294,6 +149288,7 @@ wykop.pl$badfilter
 ||mannstil.com^
 ||manntv.oewabox.at^
 ||manorflounderheady.com^
+||manorowlapprehension.com^
 ||manpowerspiritualunrented.com^
 ||manrm.greencompassglobal.com^
 ||mansfieldtimes.com^
@@ -149382,6 +149377,8 @@ wykop.pl$badfilter
 ||mapi.juniorneves.com.br^
 ||mapi.m.jd.com^
 ||mapixl.com^
+||maple-grid.quiet-amber-cdn-63.workers.dev^
+||maple-quill.nova-echo-cdn-34.workers.dev^
 ||maple-umami.vercel.app^
 ||maple30.com^
 ||maplecoral.com^
@@ -149450,7 +149447,6 @@ wykop.pl$badfilter
 ||marchpublicationpiggy.com^
 ||marchshotgun.com^
 ||marciaarmata.com^
-||marcin.stape.work^
 ||marcjacobsfactoryoutlet.us^
 ||marcofama.it^
 ||marcom.biodex.com^
@@ -150169,7 +150165,6 @@ wykop.pl$badfilter
 ||marketing.esecuritysolutions.com^
 ||marketing.esenetworks.com^
 ||marketing.espec.com^
-||marketing.esporta.ca^
 ||marketing.essellc.com^
 ||marketing.et.support^
 ||marketing.etcnow.com^
@@ -150925,7 +150920,6 @@ wykop.pl$badfilter
 ||marketing.plantprod.com^
 ||marketing.plastiq.com^
 ||marketing.plazahomemortgage.com^
-||marketing.plidek.com^
 ||marketing.plsx.com^
 ||marketing.plus-projects.com^
 ||marketing.pmanetwork.com^
@@ -151683,6 +151677,7 @@ wykop.pl$badfilter
 ||mars.reachkit.ai^
 ||marsads.com^
 ||marshalcurve.com^
+||marshalincomeunwaved.cfd^
 ||marshall-poland.com^
 ||marshallfrance.fr^
 ||marshmallowreinsertihhng.info^
@@ -151868,6 +151863,7 @@ wykop.pl$badfilter
 ||matchendiredt.fr^
 ||matcheshonoraryunderwater.com^
 ||matchesproductionsinteract.com^
+||matchetforaged.cyou^
 ||matchingitv.com^
 ||matchingrelationspint.com^
 ||matchjunkie.com^
@@ -155026,7 +155022,6 @@ wykop.pl$badfilter
 ||mautic.*.vn^
 ||mautic.200lab.io^
 ||mautic.bdev.co.th^
-||mautic.chetaomaysaigon.vn^
 ||mautic.cloudify.vn^
 ||mautic.com^
 ||mautic.datatrics.com^
@@ -155253,6 +155248,7 @@ wykop.pl$badfilter
 ||mbitspctools.live^
 ||mbizarnmmptvh.space^
 ||mbjbs.thecoutureclub.com^
+||mbjeyeozqrjbe.online^
 ||mbjrkm2.com^
 ||mbjrkmms.com^
 ||mbkkrjbdhhdef.online^
@@ -155296,6 +155292,7 @@ wykop.pl$badfilter
 ||mbt-8.com^
 ||mbthynqxqpotz.online^
 ||mbtk-bank.com^
+||mbtmzjjghgtis.website^
 ||mbtneybebmsnc.space^
 ||mbtrx.com^
 ||mbtzp314nhw-fsgcyfyn-2t6s5g-qw899a73f.pages.dev^
@@ -155567,6 +155564,7 @@ wykop.pl$badfilter
 ||mdmexclusives.com^
 ||mdnhinc.com^
 ||mdnlawfirm.org^
+||mdnxrfhugnntq.website^
 ||mdockyrsaxayt.online^
 ||mdogki.dressto.com.br^
 ||mdokua.shiseido.co.jp^
@@ -155888,6 +155886,7 @@ wykop.pl$badfilter
 ||mdzcc.flydancefitness.com^
 ||mdznads.com^
 ||mdznads.pages.dev^
+||mdzowfoufvxix.space^
 ||me-ad-lgsmartad-com.aws-prd.net^
 ||me-cam-pixel-tracker-prod.azure-api.net^
 ||me-device-event-api-glb.gservice.emarsys.net^
@@ -156241,7 +156240,6 @@ wykop.pl$badfilter
 ||med.namendaxrhcp.com^
 ||med.namzaric.com^
 ||med.pasichnyk-lukian.com.ua^
-||med.rapaflo.com^
 ||med.rectiv.com^
 ||med.saphris.com^
 ||med.saphrishcp.com^
@@ -158057,7 +158055,6 @@ wykop.pl$badfilter
 ||metrics.atlascopco.com^
 ||metrics.atlascopcogroup.com^
 ||metrics.atmosphere.ca^
-||metrics.atomic.com^
 ||metrics.atp.demo.exante.eu^
 ||metrics.atresmedia.com^
 ||metrics.atresplayer.com^
@@ -158583,7 +158580,6 @@ wykop.pl$badfilter
 ||metrics.cosmeticsdesign-asia.com^
 ||metrics.cosmeticsdesign-europe.com^
 ||metrics.cosmeticsdesign.com^
-||metrics.cosmeticsdesignsummit.com^
 ||metrics.cosmolex.com^
 ||metrics.cosmopolitan.co.uk^
 ||metrics.cosstores.com^
@@ -158742,7 +158738,6 @@ wykop.pl$badfilter
 ||metrics.digitaleditions.com.au^
 ||metrics.digitalike.de^
 ||metrics.digitalmatter.ai^
-||metrics.dijitalgocebeokulu.com^
 ||metrics.dimensione.com^
 ||metrics.dinersclub.se^
 ||metrics.dio.me^
@@ -159085,7 +159080,6 @@ wykop.pl$badfilter
 ||metrics.foodnavigator.com^
 ||metrics.foodnavigatorsummit.com^
 ||metrics.foodnetwork.com^
-||metrics.foodproteinvision.com^
 ||metrics.foodtogoconference.co.uk^
 ||metrics.footkorner.com^
 ||metrics.forbestravelguide.com^
@@ -161988,6 +161982,7 @@ wykop.pl$badfilter
 ||mfgufp.menkyolive.net^
 ||mfgvhabnnlwkd.online^
 ||mfgygyhpddlyo.online^
+||mfhkdgtyxcmrv.site^
 ||mfifgbwxafrbq.site^
 ||mfilterit.net^
 ||mfiomoaa.com^
@@ -162961,6 +162956,7 @@ wykop.pl$badfilter
 ||misty-president.com^
 ||mistyforestolqt.online^
 ||mistyhorizon.com^
+||mistypechirred.com^
 ||mistysteel.co^
 ||misuragowf.cfd^
 ||misuraunnail.com^
@@ -163620,6 +163616,7 @@ wykop.pl$badfilter
 ||mmpool.org^
 ||mmptrack.com^
 ||mmqap.intimatesforall.com^
+||mmqavrxflpqtd.space^
 ||mmqkf.theplantguy.com^
 ||mmqmskaixmdkl.space^
 ||mmrcg.feelreformed.com^
@@ -164125,6 +164122,7 @@ wykop.pl$badfilter
 ||modificationdispatch.com^
 ||modifiedchaos.com^
 ||modifiedseem.com^
+||modldccdloeds.online^
 ||modlily.net^
 ||modmobile24.com^
 ||modorganizer.com^
@@ -164214,6 +164212,8 @@ wykop.pl$badfilter
 ||moilegrogram.cfd^
 ||moimczcuqzkxc.website^
 ||moin.alqasimbd.com^
+||moiraitrutine.com^
+||moireedpangaunwink.cyou^
 ||moisturelibellous.com^
 ||moiugzcbeoyyy.space^
 ||moiwup.josefsteiner.de^
@@ -164726,6 +164726,7 @@ wykop.pl$badfilter
 ||moonshine.nieucabinetdoors.com^
 ||moontrkr.com^
 ||moontuftboy.com^
+||moonwager.com^
 ||mooragemisos.cyou^
 ||moorechirost.mywellnessoffer.com^
 ||mooredturbcruety.cyou^
@@ -164895,6 +164896,7 @@ wykop.pl$badfilter
 ||mosangkeji.com^
 ||moscmzvpxnjjq.website^
 ||moseslaketoday.com^
+||moseyedleep.com^
 ||mosflower.cn^
 ||moshimo.com^
 ||moshiur.1xgadget.com^
@@ -165880,7 +165882,6 @@ wykop.pl$badfilter
 ||mtgvrhc.com^
 ||mtgxgv.fleurancenature.fr^
 ||mtgylw.raadshop.com^
-||mth.belanutricao.com^
 ||mthnulmutizgj.site^
 ||mthonpga.com^
 ||mthp.napoleoncasino.be^
@@ -165903,7 +165904,6 @@ wykop.pl$badfilter
 ||mtktz.tryinda.com^
 ||mtkure.gazin.com.br^
 ||mtl.stockpoint.it^
-||mtl.ttsqgs.com^
 ||mtleu.mechewellness.com^
 ||mtlsyk.trendhim.ro^
 ||mtm.123multimedia.com^
@@ -165999,6 +165999,7 @@ wykop.pl$badfilter
 ||mtree.com^
 ||mtrgg.supplementwarehouse.com^
 ||mtrics.cdc.gov^
+||mtrogqnlvrnzr.online^
 ||mtrokjdgwtrhw.space^
 ||mtrs.ameco.com.mx^
 ||mtrs.ameco.com^
@@ -166774,6 +166775,7 @@ wykop.pl$badfilter
 ||mxradon.com^
 ||mxrgzkyrwigqb.online^
 ||mxrz.xyz^
+||mxsilfdsmdpg.com^
 ||mxsvjc.hackers.ac^
 ||mxtads.com^
 ||mxtkypzdwdrzl.site^
@@ -167192,6 +167194,7 @@ wykop.pl$badfilter
 ||myipscanner.com^
 ||myiptest.com^
 ||myiqvn5w3.com^
+||myiupltskaxon.online^
 ||myiyufaoudldo.site^
 ||myjackpotcasino.fr^
 ||myjbn51.8v9ootltl34mnxv.cyou^
@@ -167768,7 +167771,6 @@ wykop.pl$badfilter
 ||nahdlvqwqkzxby.com^
 ||naherflirt.de^
 ||nahg4lhbr.com^
-||nahid.buzylyshop.com^
 ||nahin.nabihababycollection.com^
 ||nahna.org^
 ||nahnoji.cz^
@@ -167828,6 +167830,7 @@ wykop.pl$badfilter
 ||nakoguesthouse.co.bw^
 ||nakooarsenal.com^
 ||nakooverawn.cyou^
+||nakotarrackessenis.cyou^
 ||nakshatra.northeastrail.info^
 ||nala.headuplabs.com^
 ||naldexo.shop^
@@ -169109,7 +169112,6 @@ wykop.pl$badfilter
 ||neoss.falocolombia.com^
 ||neoss.fastpavos.com^
 ||neoss.hntrendshop.com^
-||neoss.hondumkt.com^
 ||neoss.hypeimports.com^
 ||neoss.importamostodo.co^
 ||neoss.importsguate.com^
@@ -169136,7 +169138,6 @@ wykop.pl$badfilter
 ||neoss.macarenatropical.com^
 ||neoss.maemiaccesorios.com^
 ||neoss.maemioficial.com^
-||neoss.magicbabycol.com^
 ||neoss.magnohonduras.com^
 ||neoss.manze.mx^
 ||neoss.mapaestelar.pe^
@@ -170700,6 +170701,7 @@ wykop.pl$badfilter
 ||nielledentotic.cfd^
 ||niels.matchcrafters.de^
 ||nielsen-netratings.com^
+||nielseugehaisla.cyou^
 ||nievkvaxxpwwd.space^
 ||nifeshilluk.com^
 ||niffcancri.cyou^
@@ -170714,6 +170716,7 @@ wykop.pl$badfilter
 ||nifyeldc.top^
 ||nig.com^
 ||nigelmidnightrappers.com^
+||nigglessizer.click^
 ||niggotchesil.cyou^
 ||nightbesties.com^
 ||nighter.club^
@@ -171366,6 +171369,7 @@ wykop.pl$badfilter
 ||nmuqvohacmvfz.online^
 ||nmvcxewbxwrws.space^
 ||nmvniwslrprun.space^
+||nmwlkphtwpwcv.website^
 ||nmws-analytics.sogei.it^
 ||nmxefyqfkjemw.site^
 ||nmxzdhybtiwga.online^
@@ -171911,6 +171915,7 @@ wykop.pl$badfilter
 ||nosense.raburg.de^
 ||noshercreches.qpon^
 ||noshhaha.com^
+||nosingsgloom.com^
 ||nosjew.glamira.de^
 ||noslipfall.com^
 ||nosopqaeu.stape.qa^
@@ -172285,6 +172290,7 @@ wykop.pl$badfilter
 ||nptducyolrful.online^
 ||npteptptaexam.quantresear.ch^
 ||nptkpt.vangraaf.com^
+||nptrddlukizbf.site^
 ||npttech.com^
 ||npu7z.graszaaddirect.nl^
 ||npugjzhcvhxiw.store^
@@ -172356,6 +172362,7 @@ wykop.pl$badfilter
 ||nqslmtuswqdz.com^
 ||nqsm.medicus.ca^
 ||nqsncoau.buzz^
+||nqsrxskyveaqi.space^
 ||nqthdvvtqqkqb.space^
 ||nqujxpsgreztv.online^
 ||nqumc.webinopoly.com^
@@ -172409,6 +172416,7 @@ wykop.pl$badfilter
 ||nrg.red-by-sfr.fr^
 ||nrgdsbuviocit.store^
 ||nrged.com^
+||nrgfaqsnxwavs.site^
 ||nrgzr.oneorganizedmom.com^
 ||nrich.ai^
 ||nrils.michaelkors.com^
@@ -173130,6 +173138,7 @@ wykop.pl$badfilter
 ||nwcqt.bellabubear.com^
 ||nwcrzarmm.com^
 ||nwdjmbqeebpzn.site^
+||nwdsgvmnaklvf.site^
 ||nweawlzu.shop^
 ||nweeks.pl^
 ||nwemnd.com^
@@ -173470,6 +173479,7 @@ wykop.pl$badfilter
 ||nzgtquhbfvhnp.site^
 ||nzhgy.farrow-ball.com^
 ||nzht.cn^
+||nzhuylgcpvkce.site^
 ||nzhzsh.dickhannahtoyota.com^
 ||nzigunflybfhu.store^
 ||nzihbokpcqppj.website^
@@ -174200,6 +174210,7 @@ wykop.pl$badfilter
 ||ochrm.sokolovelaw.com^
 ||ochrocuprose.click^
 ||ochslumped.cyou^
+||ochtpameczfya.space^
 ||ochxpgojofbgk.space^
 ||oci.dyn.com^
 ||ocinzfdyslxja.online^
@@ -174919,6 +174930,7 @@ wykop.pl$badfilter
 ||ohlladamnak.in^
 ||ohm-dot-hackster-io.appspot.com^
 ||ohmageochred.com^
+||ohmagetempyo.cfd^
 ||ohmbet.com^
 ||ohmfacl.shop^
 ||ohmy.bid^
@@ -175107,6 +175119,7 @@ wykop.pl$badfilter
 ||ojcg5dfr.eu.cc^
 ||ojclas.flower-webshop.jp^
 ||ojcsisweajwmf.website^
+||ojdryusrugpvp.site^
 ||ojepuqxoj.com^
 ||ojevjamihdgxf.site^
 ||ojfascbw.in^
@@ -175267,6 +175280,7 @@ wykop.pl$badfilter
 ||okmhmkjnm.com^
 ||okmhnd.com^
 ||okmwfq.xyz^
+||oknialeadgkcp.space^
 ||oknjv.nucific.com^
 ||okno.ooo^
 ||oknoplastik.sk^
@@ -175408,7 +175422,6 @@ wykop.pl$badfilter
 ||olesyytrapont.info^
 ||olevendaai.com^
 ||olevi.shop^
-||oleviet777.com^
 ||olfalxrmjvnun.site^
 ||olfdr.dxl.com^
 ||olg.ca^
@@ -176093,6 +176106,7 @@ wykop.pl$badfilter
 ||omtrdc.net^
 ||omtrns.sstats.q8.dk^
 ||omttniumhalogens.info^
+||omuq2jghwnncv7m9gp8w.rest^
 ||omvzcq.vidaxl.be^
 ||omwvapmytccsc.online^
 ||omwvtaafvqa.in^
@@ -176550,6 +176564,7 @@ wykop.pl$badfilter
 ||onotube.com^
 ||onoztg.ultimate-guitar.com^
 ||onpaslsre.in^
+||onptdgjxtnoue.site^
 ||onpvgckoqivky.space^
 ||onrbmrwalqttw.website^
 ||onrdtavwodzi.in^
@@ -176733,6 +176748,7 @@ wykop.pl$badfilter
 ||opacifyuplinkunspell.qpon^
 ||opacousxanthan.qpon^
 ||opads.us^
+||opalcut.com^
 ||opalekogroszek.pl^
 ||opalizejupes.cfd^
 ||opalmetely.com^
@@ -177288,7 +177304,6 @@ wykop.pl$badfilter
 ||oqyiapj.cn^
 ||oqzena.shop^
 ||or.5.p2l.info^
-||or.ornobd.com^
 ||or6gu73b276xy8.rest^
 ||or6p0f4i8.com^
 ||ora.carlaarrabitoarchitetto.com^
@@ -178476,6 +178491,7 @@ wykop.pl$badfilter
 ||ovantfaits.com^
 ||ovardu.com^
 ||ovarinheat.cyou^
+||ovatelydashed.cyou^
 ||ovbunoemrssaj.site^
 ||ovbxpk.nabytek-bogart.cz^
 ||ovdreni.shop^
@@ -178586,6 +178602,7 @@ wykop.pl$badfilter
 ||ovret.com^
 ||ovrlhebryos.in^
 ||ovrsso.gemo.fr^
+||ovruknswzigha.site^
 ||ovsaopbvoajdn.website^
 ||ovtbzywa.in^
 ||ovtgamosh.in^
@@ -178708,6 +178725,7 @@ wykop.pl$badfilter
 ||owxjywbradusj.online^
 ||owyweb-whatsapp.com^
 ||owywlwjvvkcjc.site^
+||owzdrtjsqapjl.space^
 ||owzmdz.glamira.co.uk^
 ||owzpc.lionbeddenshop.nl^
 ||ox-bio.com^
@@ -178847,6 +178865,7 @@ wykop.pl$badfilter
 ||oyizgdrkljrbv.space^
 ||oyjdfcmxrudoo.space^
 ||oyjtdthtoynft.space^
+||oykbzjupah.com^
 ||oykrja.intersena.com.br^
 ||oylg7.com^
 ||oylgen.steezy.co^
@@ -178921,6 +178940,7 @@ wykop.pl$badfilter
 ||ozkaro.shop^
 ||ozkbdxdu.icu^
 ||ozkkuy.fabianafilippi.com^
+||ozkpzubzu.in^
 ||ozkqakffarri.com^
 ||ozlhjzqupdyuu.site^
 ||ozljitrwzoleg.online^
@@ -180104,6 +180124,7 @@ wykop.pl$badfilter
 ||paralyzedhelmetnell.com^
 ||paramedicexam.quantresear.ch^
 ||paramedicwarlock.com^
+||paramemdjsyfg.site^
 ||parameter.dk^
 ||parameterscoal.com^
 ||parametersfrequency.com^
@@ -180992,6 +181013,7 @@ wykop.pl$badfilter
 ||pastelskill.com^
 ||paster-cmp.hismarttv.com^
 ||pastesbin.com^
+||pastesdautiesserolin.cfd^
 ||pastfibres.cfd^
 ||pastibnavl.lovable.app^
 ||pastocalen.store^
@@ -181139,6 +181161,7 @@ wykop.pl$badfilter
 ||pauxihypoxia.com^
 ||pavagedisawa.cfd^
 ||pavanesbedizen.com^
+||pavannemoll.com^
 ||pavdiibdvr.com^
 ||pavdrix.shop^
 ||pavegrove.shop^
@@ -181321,6 +181344,7 @@ wykop.pl$badfilter
 ||pbhfjbikzvyxc.space^
 ||pbiauzycouesz.space^
 ||pbikowiwtqlpd.website^
+||pbiownjpdczcz.online^
 ||pbizeusoaxyfl.online^
 ||pbjs-analytics.refinery89.com^
 ||pbjs-stream.bydata.com^
@@ -181449,7 +181473,6 @@ wykop.pl$badfilter
 ||pcci.pccinnovation.org^
 ||pccitbsqibmsu.site^
 ||pccleaner.com^
-||pccleanerpro.com^
 ||pccyy.com^
 ||pcd.autohome.com.cn^
 ||pcdag.rimzoneonline.com^
@@ -182323,6 +182346,7 @@ wykop.pl$badfilter
 ||pewitsaviated.click^
 ||pewnekonta.pl^
 ||pewnyzabieg.pl^
+||pewresward.rest^
 ||pewter-slip.shop^
 ||pexchic.com^
 ||pexcsvjiecyoi.site^
@@ -182397,6 +182421,7 @@ wykop.pl$badfilter
 ||pfivvdqcuvmig.space^
 ||pfivwhdsliscy.online^
 ||pfj.preferences.pilotcompany.com^
+||pfjvmhoryhvro.online^
 ||pfjzzl.com^
 ||pfk94y5ke.com^
 ||pfkorxvpmpazz.online^
@@ -182744,6 +182769,7 @@ wykop.pl$badfilter
 ||phlebotomyexam.quantresear.ch^
 ||phliechtenstein.com^
 ||phlithuania.com^
+||phlmloxf.com^
 ||phltwhfd.sateno.bg^
 ||phluant.com^
 ||phmtcfsfjtcpm.space^
@@ -183101,7 +183127,6 @@ wykop.pl$badfilter
 ||pieingtsungtu.com^
 ||piekne-slowianki.pl^
 ||pielegniarsko-poloznicze.pl^
-||pieprznij.pl^
 ||pieprzyc.com^
 ||pier-import.fr^
 ||piercedwhitier.com^
@@ -183567,6 +183592,7 @@ wykop.pl$badfilter
 ||pitpitharbi.cfd^
 ||pitpropsizygia.com^
 ||pitrisfinnack.rest^
+||pitrisquaife.click^
 ||pitsensation.com^
 ||pittaking.openapp.link^
 ||pittedshends.cfd^
@@ -184413,6 +184439,7 @@ wykop.pl$badfilter
 ||pjiqxloavgohn.online^
 ||pjisahjzjzcqe.space^
 ||pjkfjz.juken-net.com^
+||pjlaibgzugvhq.online^
 ||pjlvhk.winkbottle.com^
 ||pjmpz.riigiduk.com^
 ||pjmryh.zapatos.es^
@@ -185676,6 +185703,7 @@ wykop.pl$badfilter
 ||plovcq.loacker.com^
 ||plowh.com^
 ||plowmenepoptic.com^
+||plowssish.cyou^
 ||ploy.baofeng.net^
 ||ploy.batmobi.net^
 ||ploybite.com^
@@ -185809,7 +185837,6 @@ wykop.pl$badfilter
 ||plutonium.cointelegraph.com^
 ||pluxpdzouwubj.space^
 ||plv.geocomply.com^
-||plvau.terraqueabeachproperties.com^
 ||plvb.su^
 ||plvnigmapl.gloryft.com^
 ||plvnly.loberon.fr^
@@ -186118,6 +186145,7 @@ wykop.pl$badfilter
 ||podargefem.com^
 ||podatki-gov-pl-zwrot-podatek.kitanetz.com^
 ||podatki.avtosi.si^
+||podatki.unavare.com^
 ||podawacz.cmcmedia.pl^
 ||podbex.com^
 ||podbooth.martela.com^
@@ -186188,6 +186216,7 @@ wykop.pl$badfilter
 ||pointclicktrack.com^
 ||pointdigestion.com^
 ||pointerpointer.fr^
+||pointiii.com^
 ||pointillist.com^
 ||pointingdowry.com^
 ||pointless-plenty.com^
@@ -186571,6 +186600,7 @@ wykop.pl$badfilter
 ||popcpm.com^
 ||popdemission.com^
 ||popdn.ehplabs.ca^
+||popeanhussar.cfd^
 ||popec.net^
 ||popedomwresterfingian.qpon^
 ||popeld.com^
@@ -186613,6 +186643,7 @@ wykop.pl$badfilter
 ||poppastabour.com^
 ||poppkookne.com^
 ||popplantation.com^
+||poppledoutpass.rest^
 ||poppyrimpace.com^
 ||poppysol.com^
 ||poprevenue.com^
@@ -186765,6 +186796,7 @@ wykop.pl$badfilter
 ||port-connection.com^
 ||port-stagios-stager.net.mydays.de^
 ||port.bg^
+||port.seamclothing.com^
 ||port7.xhamster.com^
 ||port7.xhamster.desi^
 ||port7.xhamster2.com^
@@ -186863,6 +186895,7 @@ wykop.pl$badfilter
 ||possiblepencil.com^
 ||possiblyheaeeling.info^
 ||posst.co^
+||possumleaf.com^
 ||post-49.com^
 ||post-canada-delivery2023.com^
 ||post-canada-reschedule2024.com^
@@ -187224,6 +187257,7 @@ wykop.pl$badfilter
 ||ppauvlzcsdotc.website^
 ||ppb.pwpphotobooth.com^
 ||ppbbhvizrkryo.website^
+||ppbeafdfzfxzr.site^
 ||ppc-direct.com^
 ||ppcent.org^
 ||ppcmate.com^
@@ -187369,6 +187403,7 @@ wykop.pl$badfilter
 ||pqglor.forkwell.com^
 ||pqgowujqezaow.website^
 ||pqhiobsa.regency-living.com^
+||pqhswjwadkxnn.website^
 ||pqhvq.tommys-express.com^
 ||pqiicj.misterspex.se^
 ||pqitcohyrrnzv.online^
@@ -187818,6 +187853,7 @@ wykop.pl$badfilter
 ||pressesdesciences-po.fr^
 ||pressfortruth.ca^
 ||pressingefficiencyincompetence.com^
+||pressingplants.live^
 ||pressize.com^
 ||pressly.com^
 ||pressmedieda.info^
@@ -188042,6 +188078,7 @@ wykop.pl$badfilter
 ||printmail.biz^
 ||printscout.beacon.pharos.com^
 ||printspoofer.com^
+||printwedding.rest^
 ||printyourgesicht24.de^
 ||prioralmatricrousing.cfd^
 ||priority-app.hotdoc.com.au^
@@ -188651,7 +188688,6 @@ wykop.pl$badfilter
 ||professionaltrafficmonitor.com^
 ||professor.universitariomais10.com.br^
 ||professorline.com^
-||professorpips.academy^
 ||proficredit.pl^
 ||profil.forum^
 ||profile-api.amplitude.com^
@@ -189927,6 +189963,7 @@ wykop.pl$badfilter
 ||pull-3045.kxcdn.com^
 ||pullcf.com^
 ||pulldooreanvilbick.cfd^
+||pulledaliipoeniobate.cyou^
 ||pulledbagsful.cfd^
 ||pulletsbucky.cyou^
 ||pullipstyle.fr^
@@ -190196,6 +190233,7 @@ wykop.pl$badfilter
 ||puppygames.fr^
 ||puppylover.fr^
 ||puppytooth.com^
+||puprzvffdckjw.site^
 ||pups.baidu.cn^
 ||pups.baidu.com^
 ||pups.bdimg.com^
@@ -190644,6 +190682,7 @@ wykop.pl$badfilter
 ||pw321.com^
 ||pwaefamkqslht.site^
 ||pwaoyd.kras.nl^
+||pwbceoaiwxnqa.space^
 ||pwbgfclmc5hwuuh.cfd^
 ||pwbxyinigxrju.website^
 ||pwc.pravda.com.ua^
@@ -191354,6 +191393,7 @@ wykop.pl$badfilter
 ||qcnmt.swimoutlet.com^
 ||qcobvdvhldboz.online^
 ||qcofd.trueseamoss.com^
+||qcpdhcjt.com^
 ||qcppad.merrell.com^
 ||qcpqn.bunkbedsforadults.com^
 ||qcpzd.shopatlasgrey.com^
@@ -191601,6 +191641,7 @@ wykop.pl$badfilter
 ||qfolfaguuzvmm.site^
 ||qfp.intuit.com^
 ||qfpdiqbjienhw.site^
+||qfqgmaptbhtuq.site^
 ||qfqgsg.bodylogicmd.com^
 ||qfqgzbbjjutfs.site^
 ||qfqwgarymap.com^
@@ -191905,6 +191946,7 @@ wykop.pl$badfilter
 ||qjjxjz.dcshoes.jp^
 ||qjkgb.nonstopdogwear.com^
 ||qjklzm.telethon.fr^
+||qjlgiblmtxaih.space^
 ||qjlho.giairl.com^
 ||qjlkjd.studio.co.uk^
 ||qjlwjjggqcoj.com^
@@ -192084,6 +192126,7 @@ wykop.pl$badfilter
 ||qlvxcj.masongarments.com^
 ||qlwyflpjlqbpa.site^
 ||qlwzyqlwowzpu.online^
+||qlxebusftjtuq.website^
 ||qlyvinhfifdwv.site^
 ||qlzn6i1l.com^
 ||qm.iruik.com^
@@ -192240,6 +192283,7 @@ wykop.pl$badfilter
 ||qoclick.com^
 ||qocoll.com^
 ||qodqynakgsfho.space^
+||qodvvsjijuxel.space^
 ||qoebdgzpnonpu.online^
 ||qoeejx.bizzbee.com^
 ||qoerhsebttsgn.com^
@@ -192338,9 +192382,11 @@ wykop.pl$badfilter
 ||qpfxfxdwnuxrd.space^
 ||qpgdg.cheapfood.co.uk^
 ||qpgke.modani.com^
+||qpgxlzviylnko.site^
 ||qphil.philosophy.com^
 ||qphlllvgt.com^
 ||qphrpxcvautxa.space^
+||qphslolrjfvfs.website^
 ||qphtsq.envirosafetyproducts.com^
 ||qpielh.kfhi.or.kr^
 ||qpijaslke.in^
@@ -192676,6 +192722,7 @@ wykop.pl$badfilter
 ||qssjr.farmrio.com^
 ||qsskp.legalinjuryadvocates.com^
 ||qsstats.com^
+||qstdgyhrnvyij.space^
 ||qstmn.getevo.ai^
 ||qstzar.cn^
 ||qsuhnxxdlrcoq.space^
@@ -193258,6 +193305,7 @@ wykop.pl$badfilter
 ||quorveliq.com^
 ||quorven.com^
 ||quota-whatsapp.com^
+||quotasyoicks.com^
 ||quotationfirearmrevision.com^
 ||quotationgambling.com^
 ||quote.bathplanetoffers.com^
@@ -193369,6 +193417,7 @@ wykop.pl$badfilter
 ||qvtsdmtmmp.com^
 ||qvtsz.jeromealexander.com^
 ||qvttf.criminalattorneyfortworth.com^
+||qvufdtytyzeud.online^
 ||qvujlogasdcdg.site^
 ||qvunfguuday.com^
 ||qvvep.minimlrefills.co.uk^
@@ -193376,6 +193425,7 @@ wykop.pl$badfilter
 ||qvwcrygyfqeih.site^
 ||qvwick.mister-auto.de^
 ||qvwvsajsiwmhb.site^
+||qvwyvgqiiiblm.space^
 ||qvxnn.kulanikinis.com.au^
 ||qvxvvjom.com^
 ||qvzbdw.johngreed.com^
@@ -193458,7 +193508,6 @@ wykop.pl$badfilter
 ||qwvhatqjlfbmp.online^
 ||qwvv.com^
 ||qwwrqxlbplpws.website^
-||qwwyf.extraholidays.com^
 ||qwxcs.com^
 ||qwxhqxbubtnay.site^
 ||qwxolavxykodb.site^
@@ -193570,6 +193619,7 @@ wykop.pl$badfilter
 ||qywjep.miniinthebox.com^
 ||qyxiangr.com^
 ||qyxiorypl.lovable.app^
+||qyxknnrmeuagy.site^
 ||qyxlypmuckbsw.online^
 ||qyxpefyzhauch.site^
 ||qyxrwl.com^
@@ -193646,6 +193696,7 @@ wykop.pl$badfilter
 ||qzzkydvzyxgxv.site^
 ||qzzle.formulandcanada.com^
 ||qzzswl.com^
+||qzztebzbeyonz.website^
 ||qzzusj.bygghjemme.no^
 ||qzzxqwytkjzk.com^
 ||qzzynz76mqrz5w.cfd^
@@ -194369,7 +194420,6 @@ wykop.pl$badfilter
 ||rastreamento.kazicuritiba.com.br^
 ||rastreamento.pratesdelimapsiquiatria.com.br^
 ||rastreamento.thebesocial.cc^
-||rastrear.fesantolaiabeauty.com.br^
 ||rastrear.nadianeiva.com.br^
 ||rastrear.remocaodetatuagem.com^
 ||rastreio.leglu.com.br^
@@ -195053,6 +195103,7 @@ wykop.pl$badfilter
 ||reasulty.com^
 ||reatasesetitoefa.com^
 ||reate.info^
+||reauditjaspersshamoy.cfd^
 ||reauojyojmlcc.site^
 ||reauthenticator.com^
 ||reaveorganum.com^
@@ -195662,6 +195713,7 @@ wykop.pl$badfilter
 ||reffkeyboards.info^
 ||reffpa.com^
 ||reffsdydfs1ehrr.fitnesssuperstore.com^
+||refiledwritee.cyou^
 ||refilmsbones.top^
 ||refinance.shengen.ru^
 ||refinedads.com^
@@ -196921,6 +196973,7 @@ wykop.pl$badfilter
 ||retargettracker.com^
 ||retcode.taobao.com^
 ||retdaz.fun^
+||retdpoddy.rest^
 ||retention.ankidecks.com^
 ||retentionscience.com^
 ||retenueyeven.com^
@@ -197305,6 +197358,7 @@ wykop.pl$badfilter
 ||rftwmk.skin.ro^
 ||rftxmwcivenzn.space^
 ||rfugjeqobps.com^
+||rfuubhrqyczir.online^
 ||rfv.pl^
 ||rfvbcdnoeffxv.online^
 ||rfvgcross.com^
@@ -197423,6 +197477,7 @@ wykop.pl$badfilter
 ||rguyfk7eiek5pl89e.cyou^
 ||rgvh8uvn9t11jupkn8y7oiu1pzwun9mtwt.cyou^
 ||rgvqddo.com^
+||rgwh5935ta.com^
 ||rgwhbjbbfwitt.site^
 ||rgwsxtshgpjwp.online^
 ||rgxbnnwjgyjcj.online^
@@ -198104,6 +198159,7 @@ wykop.pl$badfilter
 ||rkrmd.youknowwhos.co.uk^
 ||rkrpcguv.com^
 ||rkrzg.sillysanta.no^
+||rksasywzypchx.online^
 ||rkseug.dormeo.co.uk^
 ||rksnqq.com^
 ||rkstmr.cyrillus.ch^
@@ -198476,6 +198532,7 @@ wykop.pl$badfilter
 ||robustlamp.com^
 ||robustloaf.com^
 ||robustpsychology.com^
+||robuxmenu.vip^
 ||roby-casino-france.fr^
 ||roby-casinos.fr^
 ||robycasino-france.fr^
@@ -198794,6 +198851,7 @@ wykop.pl$badfilter
 ||roredi.com^
 ||rorer.ru^
 ||roricarni.cyou^
+||rorivestal.cfd^
 ||rorqualgazes.com^
 ||rorwdbuazjbxta.com^
 ||rorypelorus.com^
@@ -200271,19 +200329,16 @@ wykop.pl$badfilter
 ||rtk.trk.finalplanscoverage.com^
 ||rtk.trk.findmybestcoverage.com^
 ||rtk.trk.futurepeaceplan.com^
-||rtk.trk.goldencarepath.com^
 ||rtk.trk.healthaccesstoday.com^
 ||rtk.trk.healthbalancecenter.com^
 ||rtk.trk.healthbenefitwave.com^
 ||rtk.trk.healthcarebenefitscenter.com^
-||rtk.trk.healthchoiceassist.com^
 ||rtk.trk.healthcompassamerica.com^
 ||rtk.trk.healthinsightusa.com^
 ||rtk.trk.healthpathamerica.com^
 ||rtk.trk.healthpeaceofmind.com^
 ||rtk.trk.healthreviewstoday.com^
 ||rtk.trk.healthwellnesspoint.com^
-||rtk.trk.healthyfutureplans.com^
 ||rtk.trk.healthysolutionsnetwork.com^
 ||rtk.trk.healthywellbeingpath.com^
 ||rtk.trk.holisticwellbeingpath.com^
@@ -200304,7 +200359,6 @@ wykop.pl$badfilter
 ||rtk.trk.peaceofmindresource.com^
 ||rtk.trk.permitexpressusa.com^
 ||rtk.trk.planaheadsupport.com^
-||rtk.trk.premiumhealthsubsidy.com^
 ||rtk.trk.primecareconnections.com^
 ||rtk.trk.primehealthchoices.com^
 ||rtk.trk.purewellbeingbalance.com^
@@ -200608,6 +200662,7 @@ wykop.pl$badfilter
 ||rubrafoz.com^
 ||rubwonders.com^
 ||ruby.ops.iec.ch^
+||rubyblossom.org^
 ||rubyblu.com^
 ||rubyfortune.com^
 ||rubylife.go2cloud.org^
@@ -200821,10 +200876,8 @@ wykop.pl$badfilter
 ||runecast.biz^
 ||runelight.net^
 ||runelite.cc^
-||runelite.ch^
 ||runelitepluginhub.net^
 ||runeliteplus.net^
-||runerank.org^
 ||runerskyfte.cyou^
 ||runetki.co^
 ||runetki.com^
@@ -201089,6 +201142,7 @@ wykop.pl$badfilter
 ||rwglmbgecjkom.space^
 ||rwgsidrmjrghq.online^
 ||rwgvmsieccxdw.site^
+||rwh65noknu.com^
 ||rwhdta.bigsizeclub.co.kr^
 ||rwhneg.breaking-news.jp^
 ||rwhxz.space^
@@ -201104,6 +201158,7 @@ wykop.pl$badfilter
 ||rwlnfq.alindashop.ro^
 ||rwlqbrfsmtvyd.online^
 ||rwlywoe.keepnaturewild.com^
+||rwmcqsdavvgeb.site^
 ||rwmlrebkjwzsa.space^
 ||rwmswevrmftrr.website^
 ||rwofesciqvzgr.site^
@@ -201115,6 +201170,7 @@ wykop.pl$badfilter
 ||rwpt.top^
 ||rwpuqm.underarmour.es^
 ||rwpvjrjxyhpzr.space^
+||rwqoaodbhdwkcn.com^
 ||rwqrqw.emka.si^
 ||rwqtwhxumovoq.online^
 ||rwrb55.com^
@@ -201321,6 +201377,7 @@ wykop.pl$badfilter
 ||ryjipx.fishing.ne.jp^
 ||ryjknw.sonnenbrillen.com^
 ||ryke4peep.com^
+||rykhshailhymz.space^
 ||ryknkrwqlndj.com^
 ||ryknsblynbifq.store^
 ||rylesteadfinance.net^
@@ -202227,7 +202284,6 @@ wykop.pl$badfilter
 ||s.scourtinerie.com^
 ||s.scuolayogashanti.it^
 ||s.sdx.ru^
-||s.seelenverwandter.de^
 ||s.semitron.de^
 ||s.seomator.com^
 ||s.service.firestonecompleteautocare.com^
@@ -203588,7 +203644,6 @@ wykop.pl$badfilter
 ||samianpeahen.com^
 ||samiksha.com.sg^
 ||samktxppegfqo.website^
-||samling.beredskapsutstyr.net^
 ||sammierkelima.com^
 ||sammledenkonsens.com^
 ||samofinance.com^
@@ -204605,8 +204660,6 @@ wykop.pl$badfilter
 ||sc2metrics.exacttarget.com^
 ||scabbedcoaches.com^
 ||scadnet.com^
-||scadobe.bccard.com^
-||scadobe.ohpointcard.com^
 ||scadobe.vpay.co.kr^
 ||scafer.ru^
 ||scaffoldingspeaks.com^
@@ -205183,6 +205236,7 @@ wykop.pl$badfilter
 ||scudapogees.com^
 ||scuddlenudnik.com^
 ||scufflestyling.cfd^
+||scugboors.rest^
 ||scuhuh.cucannetshop.jp^
 ||scujknruxwcep.site^
 ||scukeknekbomd.website^
@@ -205643,6 +205697,7 @@ wykop.pl$badfilter
 ||sealine.youku.com^
 ||sealleghenynews.com^
 ||sealmetrics.com^
+||sealotus.info^
 ||sealserver.trustwave.com^
 ||sealsteroid.com^
 ||sealthatleak.com^
@@ -205949,7 +206004,6 @@ wykop.pl$badfilter
 ||secure.alga9frog.com^
 ||secure.amos5lynn.com^
 ||secure.analytics.candlewoodsuites.com^
-||secure.analytics.ichotelsgroup.com^
 ||secure.aran9midi.com^
 ||secure.arg.email-prudential.com^
 ||secure.arid5glop.com^
@@ -208825,10 +208879,8 @@ wykop.pl$badfilter
 ||serv-ac.com^
 ||serv-canada2024.com^
 ||serv.adspeed.com^
-||serv.barakah.ca^
 ||serv.barakah.ch^
 ||serv.barakah.ngo^
-||serv.barakah.org.uk^
 ||serv.bene.it^
 ||serv.bvsrv.com^
 ||serv.cidamacedoimoveis.com.br^
@@ -208856,7 +208908,6 @@ wykop.pl$badfilter
 ||serv.omnihypnosis.com.br^
 ||serv.onlinebizbuilders.com^
 ||serv.paulacunha.com.br^
-||serv.quebrandoofatorsorte.com.br^
 ||serv.sakinahcare.site^
 ||serv.stape.today^
 ||serv.tooplay.com^
@@ -209782,7 +209833,6 @@ wykop.pl$badfilter
 ||server.beautyzonebymbz.xyz^
 ||server.bebedenutri.com.br^
 ||server.bebepolis.es^
-||server.bebesemcolicas.com^
 ||server.bebutterflylady.com^
 ||server.becava.com.br^
 ||server.becopizzaemagia.com.br^
@@ -209791,7 +209841,6 @@ wykop.pl$badfilter
 ||server.beigelo.com^
 ||server.bekfah.com^
 ||server.belabluebeauty.com.br^
-||server.belanutricao.com^
 ||server.belasis.com.br^
 ||server.belchioradvogados.com.br^
 ||server.belezadoprato.com.br^
@@ -209900,7 +209949,6 @@ wykop.pl$badfilter
 ||server.brightpte.com^
 ||server.brinebargain.com^
 ||server.brisguaratuba.com.br^
-||server.britofinancas.com^
 ||server.briturebd.com^
 ||server.brmoveis.com.br^
 ||server.brochuwalker.com^
@@ -209946,7 +209994,6 @@ wykop.pl$badfilter
 ||server.cafellow.com.br^
 ||server.cafeterialucrativa.com.br^
 ||server.caffoff.com^
-||server.cafyrabd.com^
 ||server.cailinicoastal.com^
 ||server.caiogomespro.com.br^
 ||server.caixatomada.com^
@@ -209991,8 +210038,6 @@ wykop.pl$badfilter
 ||server.carrera.com.br^
 ||server.carrinhodasmarias.com.br^
 ||server.carroetecnica.com.br^
-||server.cartapremiadasportingbet.site^
-||server.cartasportingbet.site^
 ||server.carteira.duop.com.br^
 ||server.cartheorybd.com^
 ||server.casa-d-angelo.com^
@@ -210007,7 +210052,6 @@ wykop.pl$badfilter
 ||server.casarusso.com.br^
 ||server.casashiva.com.br^
 ||server.casaverdinha.com.br^
-||server.cashsubwaysurf.site^
 ||server.cashsuperbet.site^
 ||server.castelodicapri.com.br^
 ||server.castorleiloes.com.br^
@@ -210199,7 +210243,6 @@ wykop.pl$badfilter
 ||server.creageneve.com^
 ||server.creationfurniture.co.uk^
 ||server.creativeportrait.net.au^
-||server.creatorsbundle.com^
 ||server.criativiarte.com.br^
 ||server.crisfranklin1.com^
 ||server.crisrabaioli.com^
@@ -210293,7 +210336,6 @@ wykop.pl$badfilter
 ||server.deshali.com^
 ||server.deshcity.com^
 ||server.deshihutbazar.com^
-||server.deshunani.com^
 ||server.designbykarina.com^
 ||server.designtelling.com.br^
 ||server.desland.com.bd^
@@ -210422,7 +210464,6 @@ wykop.pl$badfilter
 ||server.drtulliofontana.com.br^
 ||server.drvictorcouto.com.br^
 ||server.drviniciusvasconcellos.com.br^
-||server.drynutri.com^
 ||server.dseclab.io^
 ||server.dsionline.com.br^
 ||server.dtf.skillprintestamparia.com.br^
@@ -210465,7 +210506,6 @@ wykop.pl$badfilter
 ||server.educaaudio.com.br^
 ||server.educator.com.bd^
 ||server.edulightenglishcare.com^
-||server.edumigrationbd.com^
 ||server.edwardmannix.com^
 ||server.efoshop.com^
 ||server.egregoramigration.com.br^
@@ -210599,7 +210639,6 @@ wykop.pl$badfilter
 ||server.facilcrm.com.br^
 ||server.facilitypay.com.br^
 ||server.factorproptrading.com.br^
-||server.factorysheba.com^
 ||server.faculdadeimes.org.br^
 ||server.faculdadeuniguacu.com.br^
 ||server.faelcrispim.com.br^
@@ -210678,7 +210717,6 @@ wykop.pl$badfilter
 ||server.fly.com.pt^
 ||server.flyorder.com^
 ||server.flyupintercambios.com.br^
-||server.focosalud.site^
 ||server.followersreports.app^
 ||server.followscope.app^
 ||server.fontainesfurniture.com^
@@ -210778,13 +210816,11 @@ wykop.pl$badfilter
 ||server.ghoreponno.com^
 ||server.ghorowagadget.com^
 ||server.ghorsajaobd.com^
-||server.ghoshenco.com^
 ||server.giantsdetailing.com^
 ||server.giealex.com.br^
 ||server.giftpay.app^
 ||server.giftsandcrafts.store^
 ||server.ginandger.com^
-||server.girasuperbet.site^
 ||server.girlsandboystore.com^
 ||server.girlssecretbd.com^
 ||server.gisellesell.com^
@@ -210949,7 +210985,6 @@ wykop.pl$badfilter
 ||server.honydiyar.com^
 ||server.hoophello.com^
 ||server.hops.es^
-||server.horadecodar.com.br^
 ||server.hormonare.com.br^
 ||server.hospedin.com^
 ||server.hossainbrothers.com.bd^
@@ -211088,7 +211123,6 @@ wykop.pl$badfilter
 ||server.izumibiosciences.in^
 ||server.jaabaal.com^
 ||server.jackdelehey.com^
-||server.jackpotbetano.site^
 ||server.jacquelinevilela.unifast.com.br^
 ||server.jafwan.com^
 ||server.jagokw.com^
@@ -211198,7 +211232,6 @@ wykop.pl$badfilter
 ||server.kilagbo.com^
 ||server.killasheehotel.com^
 ||server.kilometroeco.com^
-||server.kinbogadget.com^
 ||server.kioraa.com.bd^
 ||server.kleinod-atelier.com^
 ||server.klickhome.de^
@@ -211364,7 +211397,6 @@ wykop.pl$badfilter
 ||server.lucrandocomvideoscurtos.com.br^
 ||server.ludo-montessori.fr^
 ||server.luferrariimoveis.com.br^
-||server.luisveterinario.com.br^
 ||server.luizabzanotto.com.br^
 ||server.luizlive.com^
 ||server.luiztazinaffo.com.br^
@@ -211497,7 +211529,6 @@ wykop.pl$badfilter
 ||server.mbacomunicacao.unifast.com.br^
 ||server.mdcienciaearte.com^
 ||server.mdnaeemhossan.com^
-||server.mdyousufbd.com^
 ||server.me.awake.love^
 ||server.mecanismo6d.leomacieira.com.br^
 ||server.mecca.edialoguec.org.sa^
@@ -211518,7 +211549,6 @@ wykop.pl$badfilter
 ||server.megahomefurnishing.com.sg^
 ||server.megahut.net^
 ||server.meganilfashion.com^
-||server.meganovibet.site^
 ||server.megustalabrasa.com.br^
 ||server.meheru.com^
 ||server.mehra-fashion.com^
@@ -211632,7 +211662,6 @@ wykop.pl$badfilter
 ||server.mr-size.com^
 ||server.mrcatfranquia.com.br^
 ||server.mrcleanbd.com^
-||server.mrinformaticalages.com.br^
 ||server.mrncollection.com^
 ||server.mrtuning.se^
 ||server.msa.bm^
@@ -211640,7 +211669,6 @@ wykop.pl$badfilter
 ||server.mtmshopbd.com^
 ||server.mtmundialturbinas.com.br^
 ||server.mudibazarbd.com^
-||server.mugsbyron.shop^
 ||server.multiplicadolar.com.br^
 ||server.multirol.com.br^
 ||server.mumoii.com^
@@ -211963,7 +211991,6 @@ wykop.pl$badfilter
 ||server.pharmaconsulting.ai^
 ||server.pharmapele.com.br^
 ||server.phoneries.com^
-||server.phonesell.com.bd^
 ||server.pibedebarrio.com^
 ||server.pindoramabrinquedos.com.br^
 ||server.pineapplebd.com^
@@ -212158,7 +212185,6 @@ wykop.pl$badfilter
 ||server.rayanerodrigues.com.br^
 ||server.rayshani.com^
 ||server.rayzamoreira.com^
-||server.rdolar.com^
 ||server.readysetkidz.com^
 ||server.readytohire.com^
 ||server.realizaambientes.com.br^
@@ -212238,7 +212264,6 @@ wykop.pl$badfilter
 ||server.rohailpt.com^
 ||server.rokomaribagshouse.com^
 ||server.rokombd.com^
-||server.roletinhasurf.site^
 ||server.romulonomade.com^
 ||server.rongberong.com.bd^
 ||server.ronginshop.xyz^
@@ -212442,7 +212467,6 @@ wykop.pl$badfilter
 ||server.silveiraimoveis.com^
 ||server.silver.lovestoblog.com^
 ||server.silviamachadofinancas.com.br^
-||server.simantozone.com^
 ||server.simplebazarbd.com^
 ||server.simpleeducation.com.br^
 ||server.simplesbrasil.com.br^
@@ -212523,7 +212547,6 @@ wykop.pl$badfilter
 ||server.sotembraba.com.br^
 ||server.sototauniqueshopbd.com^
 ||server.sototazone.com^
-||server.soudigaopremios.site^
 ||server.soulstice.com^
 ||server.soumirantes.com.br^
 ||server.souqalajhza.com^
@@ -212589,13 +212612,11 @@ wykop.pl$badfilter
 ||server.sufyantrend.com.bd^
 ||server.suktala.com^
 ||server.sunaan.com^
-||server.sunglasss.croviobd.com^
 ||server.sunnah-shop.de^
 ||server.sunnahmove.com^
 ||server.sunnahsquare.com^
 ||server.sunnbiolabs.com^
 ||server.super-seat.com^
-||server.supercashback.site^
 ||server.superior.dsop.com.br^
 ||server.superlogica.com^
 ||server.supermartbd.com^
@@ -212873,7 +212894,6 @@ wykop.pl$badfilter
 ||server.varoninc.fr^
 ||server.vazadstck.site^
 ||server.vbarretoadvocacia.com.br^
-||server.vectorgraphics.store^
 ||server.vedanta.com.br^
 ||server.vega.dk^
 ||server.velinn.com^
@@ -213099,7 +213119,6 @@ wykop.pl$badfilter
 ||server1.magicbookseries.xyz^
 ||server1.metabolizein.com.br^
 ||server1.opentracker.net^
-||server1.poshaki.com^
 ||server1.regenera-brasil.com^
 ||server1.rsleatherbd.com^
 ||server1.sabressence.com^
@@ -213145,7 +213164,6 @@ wykop.pl$badfilter
 ||serverdecba.bookarks.com^
 ||serverdraanasorrentino.unifast.com.br^
 ||serverdrsdenegocios.unifast.com.br^
-||serveremjjdd.bookarks.com^
 ||serverenergiav2.winnervendasbrasil.com^
 ||serverer2.examerapido.com^
 ||serveresquadria.winnervendasbrasil.com^
@@ -213713,6 +213731,7 @@ wykop.pl$badfilter
 ||sesame.bg^
 ||sesbet.com^
 ||sesdnews.com^
+||sesehj110.sbs^
 ||seshat.speenwinkel.be^
 ||seshat.speenwinkel.nl^
 ||sesi.eyewish.com^
@@ -214161,6 +214180,7 @@ wykop.pl$badfilter
 ||sgcjwdshiacfv.space^
 ||sgcm.benluong.com^
 ||sgdsjb.yves-rocher.dk^
+||sgdynheuqldlg.space^
 ||sge.kingzeurope.com^
 ||sgegie.fun^
 ||sgejc.mooselabs.us^
@@ -214251,7 +214271,6 @@ wykop.pl$badfilter
 ||sgtm-cl-qc.qualcarreira.com^
 ||sgtm-dev.vitalsvault.com^
 ||sgtm-disc.qualcarreira.com^
-||sgtm-location.estimerlogement.fr^
 ||sgtm-measure.wildcatdigital.co.uk^
 ||sgtm-militar.qualtreino.com^
 ||sgtm-prod.vitalsvault.com^
@@ -215776,7 +215795,6 @@ wykop.pl$badfilter
 ||sgtm.hachettelearning.com^
 ||sgtm.hadiyaworld.com^
 ||sgtm.haglofs.com^
-||sgtm.hairmnl.com^
 ||sgtm.half-bakd.com^
 ||sgtm.halleausommeil.fr^
 ||sgtm.halmo-automobilia.com^
@@ -216236,7 +216254,6 @@ wykop.pl$badfilter
 ||sgtm.ldr.co.il^
 ||sgtm.leadster.com.br^
 ||sgtm.leadtime.dk^
-||sgtm.learnthearts.com^
 ||sgtm.leasecom.co.il^
 ||sgtm.leasy.dk^
 ||sgtm.leather-doc.com^
@@ -216320,7 +216337,6 @@ wykop.pl$badfilter
 ||sgtm.lp.expertassur.fr^
 ||sgtm.lp.travaux-facile.fr^
 ||sgtm.lucapino.com^
-||sgtm.lucaslocopremiacoes.com^
 ||sgtm.lucovitaal.nl^
 ||sgtm.luminosdate.com^
 ||sgtm.lumiyre.com.lumiyre.com^
@@ -217517,7 +217533,6 @@ wykop.pl$badfilter
 ||sgtm.startsro.sk^
 ||sgtm.stateofart.be^
 ||sgtm.stationdeus.com^
-||sgtm.staylongpro.shop^
 ||sgtm.stayonera.com^
 ||sgtm.stealthmanager.com^
 ||sgtm.stealthrdp.com^
@@ -217588,7 +217603,6 @@ wykop.pl$badfilter
 ||sgtm.superdry.de^
 ||sgtm.superdry.fr^
 ||sgtm.superego.nu^
-||sgtm.superglobalhost.com^
 ||sgtm.superiorfenceandrail.com^
 ||sgtm.supermom.cl^
 ||sgtm.supertotem.com^
@@ -218059,7 +218073,6 @@ wykop.pl$badfilter
 ||sgtm.wattsgwilliam-strategies.com^
 ||sgtm.wearecosmico.com^
 ||sgtm.wearosity.com^
-||sgtm.wearunderscore.com^
 ||sgtm.weathertech.com^
 ||sgtm.webmittel.de^
 ||sgtm.webuyanycar.com^
@@ -218342,7 +218355,6 @@ wykop.pl$badfilter
 ||shameful-farm.com^
 ||shamelesspackage.pro^
 ||shamerain.com^
-||shamim.digitaldataloom.com^
 ||shamim.thetechrock.com^
 ||shamimtanguin.com^
 ||shamining.com^
@@ -218647,6 +218659,7 @@ wykop.pl$badfilter
 ||shell.com.data.adobedc.net^
 ||shell.data.adobedc.net^
 ||shelljacket.us^
+||shellleaf.com^
 ||shellsrobes.com^
 ||shellstore.info^
 ||shellsunmaker.shop^
@@ -218655,6 +218668,7 @@ wykop.pl$badfilter
 ||shelteredoutbargaaaining.info^
 ||sheltermilligrammillions.com^
 ||shemedia.com^
+||shemitedemeans.com^
 ||shenandoahvalleynews.com^
 ||shenangovalleynews.com^
 ||shenbabao.com^
@@ -218840,7 +218854,6 @@ wykop.pl$badfilter
 ||shjhmephoytjh.site^
 ||shjnzobvskdp.com^
 ||shjwhv.falsepeti.com^
-||shkunjia.com.cn^
 ||shkxmeeweunguz.com^
 ||shlilfelzoelt.space^
 ||shminfo.com^
@@ -220238,6 +220251,7 @@ wykop.pl$badfilter
 ||singulier.pl^
 ||sinhcursed.com^
 ||sinhojajmaiyi.online^
+||sinhstupend.com^
 ||sinhvienvietnam2022.weebly.com^
 ||sinhxpdlctxvb.site^
 ||sinifyfimble.qpon^
@@ -220540,7 +220554,6 @@ wykop.pl$badfilter
 ||sizeersela-pl.shop^
 ||sizeerstores-pl.shop^
 ||sizierguyot.com^
-||sizjrr.mirage.co.kr^
 ||sizkvubl.wirklich-achtsam.de^
 ||sizohia.lovable.app^
 ||sizohia.pro^
@@ -220916,6 +220929,7 @@ wykop.pl$badfilter
 ||skouthgoal.cfd^
 ||skovenahome.com^
 ||skovorodnya.link^
+||skoyteqrwdgax.website^
 ||skp.jalg.me^
 ||skpanel.shop^
 ||skppwc.billabong.com.br^
@@ -220942,6 +220956,7 @@ wykop.pl$badfilter
 ||skvnlg.unisportstore.at^
 ||skvpwecqrbovi.online^
 ||skw.rngo.ca^
+||skwdsbhhptash.site^
 ||skwpzm4.beer^
 ||skwsg0.ru^
 ||skwstat.ru^
@@ -220987,7 +221002,6 @@ wykop.pl$badfilter
 ||skycrown-casino.fr^
 ||skycrown.fr^
 ||skycrowncasino.fr^
-||skydanceapparel.shop^
 ||skydancelook.shop^
 ||skydeutschland.data.adobedc.net^
 ||skydince.com^
@@ -221657,6 +221671,7 @@ wykop.pl$badfilter
 ||smeasurement.nissan.ca^
 ||smedizin.oewabox.at^
 ||smeethcertosa.cfd^
+||smegmabemocksrotula.cfd^
 ||smeins.shop^
 ||smelel.icu^
 ||smelt.allenpike.com^
@@ -223183,7 +223198,6 @@ wykop.pl$badfilter
 ||smetrics.e-abbott.com^
 ||smetrics.e-casio.co.jp^
 ||smetrics.e-roche.si^
-||smetrics.e-techstore.com^
 ||smetrics.e-wie-einfach.de^
 ||smetrics.earpros.com^
 ||smetrics.eas.com^
@@ -226676,6 +226690,7 @@ wykop.pl$badfilter
 ||smnnij.gate-to-the-games.de^
 ||smnrj.lifestylecrave.com^
 ||smnycidaiyygj.site^
+||smnzpbkzpanlp.site^
 ||smobile.wotif.com^
 ||smockeddesmoid.qpon^
 ||smockerriflingparge.cfd^
@@ -226712,6 +226727,7 @@ wykop.pl$badfilter
 ||smonitor.com.br^
 ||smoodgeassaischen.cfd^
 ||smoorikin-glaik.shop^
+||smoothalmond.biz^
 ||smoothbestowednegligence.com^
 ||smoothcanoe.com^
 ||smoothdeclarationoperative.com^
@@ -227061,6 +227077,7 @@ wykop.pl$badfilter
 ||snarksovert.cfd^
 ||snarlingrequirement.com^
 ||snarlsfuzzes.com^
+||snarlyarricci.cfd^
 ||snat.goguardian.com^
 ||snatchattest.com^
 ||snatchcasino-fr.fr^
@@ -227080,6 +227097,7 @@ wykop.pl$badfilter
 ||sndcpy.com^
 ||sndkfw.24mx.es^
 ||sndkorea.co.kr^
+||sndpyfhissnoo.site^
 ||sndqar.rajapack.es^
 ||sndvoices.com^
 ||sneakboximbriiute.info^
@@ -229334,6 +229352,7 @@ wykop.pl$badfilter
 ||spitfulcapelet.com^
 ||spitter.pauk.ru^
 ||spittlegrame.cfd^
+||spitzerconines.cfd^
 ||spixel.socy.es^
 ||spjfgd.thisisaday.com^
 ||spjrfcogai.com^
@@ -229366,6 +229385,7 @@ wykop.pl$badfilter
 ||splc.news^
 ||spleennest.com^
 ||splendid-garage.com^
+||splendid-wash.pro^
 ||splendidaspen.com^
 ||splendidlinen.com^
 ||splendidstone.com^
@@ -229666,7 +229686,6 @@ wykop.pl$badfilter
 ||spotfolder.com^
 ||spotforlee.com^
 ||spotgee.com^
-||spotifymode.org^
 ||spotifypremiumapk.pk^
 ||spotifyprimiumapk.com^
 ||spotlabeasy.digital^
@@ -229701,6 +229720,7 @@ wykop.pl$badfilter
 ||spplamt.xyz^
 ||sppopups.com^
 ||sppxwntjpeujb.space^
+||sppygafpstsai.space^
 ||spqtpm.anifare.jp^
 ||spqurb.webtour.com^
 ||spr.bild.de^
@@ -229729,6 +229749,7 @@ wykop.pl$badfilter
 ||spreaghramus.cyou^
 ||spreaghsagiest.com^
 ||spreement.com^
+||sprewlmirkily.cfd^
 ||sprida.se^
 ||sprig.com^
 ||sprighterogateputted.cfd^
@@ -229769,6 +229790,7 @@ wykop.pl$badfilter
 ||spro.so.com^
 ||sprocket-ping.s3.amazonaws.com^
 ||sproose.com^
+||sprotoutrow.cfd^
 ||sprout.rootedhomemercantile.com^
 ||sproutingbag.com^
 ||sproutsocial.data.adobedc.net^
@@ -230518,7 +230540,6 @@ wykop.pl$badfilter
 ||srvs.united-states-flag.com^
 ||srvsi.munters.com^
 ||srvsi.viedoc.com^
-||srvstes.sogolaco.com.br^
 ||srvsynd.com^
 ||srvtag.bmond.com.br^
 ||srvtag.luisotaviopsicanalista.com.br^
@@ -230615,13 +230636,11 @@ wykop.pl$badfilter
 ||ss.aion-care.co.uk^
 ||ss.aion-clinic.com^
 ||ss.air-support.aero^
-||ss.airabreeze.com^
 ||ss.airasun.de^
 ||ss.airclairu.com^
 ||ss.airclinic.net^
 ||ss.airlandline.co.uk^
 ||ss.airtang.com^
-||ss.airzuma.com^
 ||ss.aishawilliamslaw.com^
 ||ss.aislamientosenvolvia.es^
 ||ss.aitanatour.com^
@@ -230885,7 +230904,6 @@ wykop.pl$badfilter
 ||ss.bggrill.co^
 ||ss.bhallot.eu^
 ||ss.bia-outdoor.com^
-||ss.biancbolie.com^
 ||ss.bicyclebooth.com^
 ||ss.bienetrefacile.com^
 ||ss.billigbrillen.dk^
@@ -230898,7 +230916,6 @@ wykop.pl$badfilter
 ||ss.biovitals.com^
 ||ss.bioxcellerator.com^
 ||ss.birdflyshop.com^
-||ss.biterelieve.com^
 ||ss.bkifoods.com^
 ||ss.blackbirdcoffee.dk^
 ||ss.blankhouse.com^
@@ -231033,7 +231050,6 @@ wykop.pl$badfilter
 ||ss.buynuroclean.com^
 ||ss.buyomnihear.com^
 ||ss.buyorthotoe.com^
-||ss.buyozoori.com^
 ||ss.buypuribreeze.com^
 ||ss.buypurieasy.com^
 ||ss.buyrustifix.com^
@@ -231091,7 +231107,6 @@ wykop.pl$badfilter
 ||ss.campusshop.be^
 ||ss.campusshop.nl^
 ||ss.camrixa.com^
-||ss.canadiannestschool.com^
 ||ss.candyjoy.de^
 ||ss.canelliofficial.com^
 ||ss.canifou.com^
@@ -231363,7 +231378,6 @@ wykop.pl$badfilter
 ||ss.dentasonicpro.com^
 ||ss.denteca.ro^
 ||ss.dentiplay.cl^
-||ss.deofridge.com^
 ||ss.deosastudio.com^
 ||ss.dermacentar.bg^
 ||ss.dermacentar.hr^
@@ -231439,7 +231453,6 @@ wykop.pl$badfilter
 ||ss.dreame.ua^
 ||ss.drecom-consulting.de^
 ||ss.dresden.vision^
-||ss.drflexa.com^
 ||ss.drinkbotanicalsireland.com^
 ||ss.drinkfoocus.fr^
 ||ss.drnishantgupta.com^
@@ -231469,7 +231482,6 @@ wykop.pl$badfilter
 ||ss.dulo.dk^
 ||ss.duloren.com.br^
 ||ss.dumortier.be^
-||ss.dustaclean.com^
 ||ss.dustapro.com^
 ||ss.dustavacuum.com^
 ||ss.duurzaamxl.nl^
@@ -231574,7 +231586,6 @@ wykop.pl$badfilter
 ||ss.envisionitagency.com^
 ||ss.epic-escapes.games^
 ||ss.epicautokoulu.fi^
-||ss.epicooler.com^
 ||ss.epivity.no^
 ||ss.epoka.com^
 ||ss.equinoxleather.com.co^
@@ -231683,7 +231694,6 @@ wykop.pl$badfilter
 ||ss.flapkap.com^
 ||ss.flashco.com^
 ||ss.flcaa.com^
-||ss.fleecimo.com^
 ||ss.flexecharge.com^
 ||ss.flexisolar.de^
 ||ss.flexlease.nu^
@@ -231835,7 +231845,6 @@ wykop.pl$badfilter
 ||ss.getjayshoes.com^
 ||ss.getjethose.com^
 ||ss.getjoyfood.com^
-||ss.getkatuchef.com^
 ||ss.getlazo.app^
 ||ss.getmarketpro.app^
 ||ss.getmemovault.com^
@@ -231937,8 +231946,6 @@ wykop.pl$badfilter
 ||ss.grupovk.com^
 ||ss.gruppoe43.it^
 ||ss.gualdatraining.com^
-||ss.guardality.com^
-||ss.guardaly.com^
 ||ss.guardicard.com^
 ||ss.guillermocollado.com^
 ||ss.guldsmedpade-shop.dk^
@@ -231962,7 +231969,6 @@ wykop.pl$badfilter
 ||ss.happiecamp.com^
 ||ss.happymiles.be^
 ||ss.happyscooper.com^
-||ss.hardparty.ru^
 ||ss.harekrishnamart.com^
 ||ss.hark-graaf.nl^
 ||ss.haroeyewear.com^
@@ -232011,7 +232017,6 @@ wykop.pl$badfilter
 ||ss.highlifeeventgroup.com^
 ||ss.hilda.sk^
 ||ss.hildashop.lt^
-||ss.himalla.com^
 ||ss.hiring.strikerads.com^
 ||ss.hiro.fm^
 ||ss.hobbyplotter.nl^
@@ -232064,7 +232069,6 @@ wykop.pl$badfilter
 ||ss.iamats.com^
 ||ss.iamluxurybrand.com^
 ||ss.iaparacadadia.com^
-||ss.ibuonipianidicamilla.com^
 ||ss.ice-switzerland.com^
 ||ss.icelandcarrental.is^
 ||ss.iconbeauty.no^
@@ -232200,7 +232204,6 @@ wykop.pl$badfilter
 ||ss.june-laboratoire.fr^
 ||ss.jupebyjackie.com^
 ||ss.juratrad.es^
-||ss.justfocusacademie-ecom.com^
 ||ss.jwrinc.com^
 ||ss.jyskflyttefirma.dk^
 ||ss.k9ti.org^
@@ -232387,7 +232390,6 @@ wykop.pl$badfilter
 ||ss.lingerieliving.com^
 ||ss.lingopie.com^
 ||ss.linkgoshop.com^
-||ss.lintzagenopmaat.nl^
 ||ss.lisakookt.nl^
 ||ss.literalenlinea.com^
 ||ss.lithogeo.com^
@@ -232826,7 +232828,6 @@ wykop.pl$badfilter
 ||ss.omcollection.xyz^
 ||ss.omnia.co.nz^
 ||ss.omnihear.com^
-||ss.omnihearshop.com^
 ||ss.onahole.com^
 ||ss.onbarefoot.com^
 ||ss.one2track.de^
@@ -232869,10 +232870,8 @@ wykop.pl$badfilter
 ||ss.ozcanopies.com.au^
 ||ss.ozhairandbeauty.com^
 ||ss.ozhairandbeauty.nz^
-||ss.ozofreshen.com^
 ||ss.ozokumatcha.com^
 ||ss.ozokumatchashop.com^
-||ss.ozoori.com^
 ||ss.p2pfurniture.com^
 ||ss.padelhq.co.uk^
 ||ss.padelmarket.com^
@@ -232998,7 +232997,6 @@ wykop.pl$badfilter
 ||ss.pravda.dk^
 ||ss.prayers.academy^
 ||ss.prayerscarves.com^
-||ss.preciinhobrasil.com.br^
 ||ss.precisionairandplumbing.com^
 ||ss.precisionwatches.shop^
 ||ss.predeskbd.com^
@@ -233078,6 +233076,7 @@ wykop.pl$badfilter
 ||ss.qziwelcome.com^
 ||ss.rac.quantior-france.com^
 ||ss.ragbagstudio.dk^
+||ss.rahianhussain.com^
 ||ss.railtekbyg.dk^
 ||ss.rajokiyofood.com^
 ||ss.rambergbrand.dk^
@@ -233846,7 +233845,6 @@ wykop.pl$badfilter
 ||ss.ventbd.com^
 ||ss.ventouxbike.dk^
 ||ss.veracases.com^
-||ss.vernissageperfumes.com.br^
 ||ss.versio.com^
 ||ss.verveit-services.com^
 ||ss.veterinariaelcountry.com^
@@ -233930,12 +233928,9 @@ wykop.pl$badfilter
 ||ss.welbyconsulting.com^
 ||ss.wellaback.com^
 ||ss.wellacooler.com^
-||ss.wellaheat.com^
 ||ss.wellanail.com^
-||ss.wellanaturals.com^
 ||ss.wellanaturalshop.com^
 ||ss.wellasmile.com^
-||ss.wellawhite.com^
 ||ss.wellawoman.com^
 ||ss.wellheatershop.com^
 ||ss.wellhuisdakwerken.nl^
@@ -234619,7 +234614,6 @@ wykop.pl$badfilter
 ||ssgtm.47brand.com^
 ||ssgtm.absolute-teamsport.bg^
 ||ssgtm.accesslightinglights.com^
-||ssgtm.americanhomeservicesusa.com^
 ||ssgtm.astkern.de^
 ||ssgtm.auping.com^
 ||ssgtm.avola.dk^
@@ -234824,7 +234818,6 @@ wykop.pl$badfilter
 ||ssgtm.roadsurfer.com^
 ||ssgtm.rodekors.dk^
 ||ssgtm.rodekorsgenbrug.dk^
-||ssgtm.rundfunkbeitragportal.de^
 ||ssgtm.sabervivirtv.com^
 ||ssgtm.sacramentoweddingportraits.com^
 ||ssgtm.sacweddingphotography.com^
@@ -235268,7 +235261,6 @@ wykop.pl$badfilter
 ||ssr.zonastore.com^
 ||ssrk.novaalab.store^
 ||ssrlot.lotoquebec.com^
-||ssrock.weezevent.com^
 ||ssrpr.intrepidtravel.com^
 ||ssrrad.markrydenbackpack.com^
 ||ssrt.digitalelite.site^
@@ -235932,7 +235924,6 @@ wykop.pl$badfilter
 ||sst.backdropsource.co.uk^
 ||sst.backdropsource.com.au^
 ||sst.backerz.com^
-||sst.backerz.de^
 ||sst.backpacker-eg.com^
 ||sst.backunbroken.com^
 ||sst.bad-varme.se^
@@ -237480,7 +237471,6 @@ wykop.pl$badfilter
 ||sst.elinerosina.co.uk^
 ||sst.eliotfurniture.com^
 ||sst.elitbet.bg^
-||sst.eliteattirebd.com^
 ||sst.elitebazaarbd.store^
 ||sst.elitejoyeria.com.co^
 ||sst.elitepiece.com^
@@ -239065,7 +239055,6 @@ wykop.pl$badfilter
 ||sst.kinedo.co.uk^
 ||sst.kinerent.be^
 ||sst.kingattitude.it^
-||sst.kingdance.nl^
 ||sst.kingofgraphx.com^
 ||sst.kingrichardsfaire.net^
 ||sst.kingslandfestival.nl^
@@ -239187,7 +239176,6 @@ wykop.pl$badfilter
 ||sst.labrasiliana.it^
 ||sst.labtag.com^
 ||sst.lac.us^
-||sst.lacademiadelser.com^
 ||sst.lackstore.de^
 ||sst.ladress.com^
 ||sst.lafeminite1.com^
@@ -239557,7 +239545,6 @@ wykop.pl$badfilter
 ||sst.macfor.com.br^
 ||sst.macopine.de^
 ||sst.macroscope.com^
-||sst.macundales.cl^
 ||sst.madaracosmetics.com^
 ||sst.madaryx.com^
 ||sst.madeinasia.be^
@@ -239594,7 +239581,6 @@ wykop.pl$badfilter
 ||sst.maisonnature.fr^
 ||sst.maisonnur.store^
 ||sst.maisonvase.com^
-||sst.maisoonofficefurniture.com^
 ||sst.majestichousehold.com^
 ||sst.majolieboucle.com^
 ||sst.majordarling.com^
@@ -240144,7 +240130,6 @@ wykop.pl$badfilter
 ||sst.naraa.co^
 ||sst.narailsweets.com^
 ||sst.naroomask.com^
-||sst.nashid.io^
 ||sst.nasic.de^
 ||sst.nasurflifecamisetas.com.br^
 ||sst.natchaculturaltours.com^
@@ -240514,7 +240499,6 @@ wykop.pl$badfilter
 ||sst.ontslagmeesters.nl^
 ||sst.onvista.de^
 ||sst.oogfonds.nl^
-||sst.ookulusook.com.br^
 ||sst.oosterpoort.nl^
 ||sst.oova.life^
 ||sst.openpropertygroup.com^
@@ -240544,7 +240528,6 @@ wykop.pl$badfilter
 ||sst.organicmatts.com^
 ||sst.organicminds.dk^
 ||sst.organicsocean.com^
-||sst.orgpulse360.com^
 ||sst.ori.ma^
 ||sst.originsofraw.nl^
 ||sst.origo.pet^
@@ -241756,7 +241739,6 @@ wykop.pl$badfilter
 ||sst.solarnorge.no^
 ||sst.solarnrg.nl^
 ||sst.solarplatten24.de^
-||sst.solarsaver24.de^
 ||sst.solcon.nl^
 ||sst.solenee.co.uk^
 ||sst.solfuerza.de^
@@ -241792,7 +241774,6 @@ wykop.pl$badfilter
 ||sst.soshigienizacaodf.com.br^
 ||sst.sotsuenalbum.com^
 ||sst.soulladywigs.com^
-||sst.soultattoo.net^
 ||sst.soundsnap.com^
 ||sst.sourireatous.net^
 ||sst.southbankart.co.uk^
@@ -241934,7 +241915,6 @@ wykop.pl$badfilter
 ||sst.studenten-kunstmarkt.de^
 ||sst.studentverhuisservice.nl^
 ||sst.studioobrazow.pl^
-||sst.studioskick.com^
 ||sst.studybox.dk^
 ||sst.stuhl-socken.ch^
 ||sst.stunick.com^
@@ -242560,7 +242540,6 @@ wykop.pl$badfilter
 ||sst.uprising.sk^
 ||sst.uproas.co^
 ||sst.uproas.io^
-||sst.uproas.org^
 ||sst.uproas.pro^
 ||sst.upsidedrinks.ca^
 ||sst.upstate.cabinet-connect.com^
@@ -242575,7 +242554,6 @@ wykop.pl$badfilter
 ||sst.upway.es^
 ||sst.upway.fr^
 ||sst.upway.nl^
-||sst.uramono-keiba.jp^
 ||sst.urb.style^
 ||sst.urbanaquafitness.com^
 ||sst.urbandoorscompany.com^
@@ -242638,7 +242616,6 @@ wykop.pl$badfilter
 ||sst.vansprang.nl^
 ||sst.vanvliet.com^
 ||sst.vapestation.de^
-||sst.varbilet1.com^
 ||sst.vardo.co.in^
 ||sst.varelotteriet.dk^
 ||sst.vargamezes.ro^
@@ -242664,7 +242641,6 @@ wykop.pl$badfilter
 ||sst.veloxinsurance.com^
 ||sst.veluwe.nl^
 ||sst.velvet-madrid.es^
-||sst.velvetdewbd.com^
 ||sst.vendor-now.com^
 ||sst.venenengel.de^
 ||sst.veneta.com^
@@ -243172,7 +243148,6 @@ wykop.pl$badfilter
 ||sst.z3sport.ae^
 ||sst.zackroman.com^
 ||sst.zaclony.sk^
-||sst.zagerguitar.com^
 ||sst.zakelijkeverzekering.nl^
 ||sst.zantarah.com^
 ||sst.zantmankliniek.nl^
@@ -244309,6 +244284,7 @@ wykop.pl$badfilter
 ||stangelinz.com^
 ||stanislausnews.com^
 ||stanjames.com^
+||stanksswear.com^
 ||stanley-cups.de^
 ||stanlybottle.shop^
 ||stantonamarlberghotels.com^
@@ -244447,7 +244423,6 @@ wykop.pl$badfilter
 ||stape.agenciafad.com.br^
 ||stape.agenciainsula.com.br^
 ||stape.agenciakoko.com.br^
-||stape.agencialegions.com.br^
 ||stape.agenciatopads.com.br^
 ||stape.agendacheia.online^
 ||stape.agentadvice.com^
@@ -244582,9 +244557,6 @@ wykop.pl$badfilter
 ||stape.arqlouisemaria.com.br^
 ||stape.arquitetosonline.com.br^
 ||stape.arquiteturanuvem.com.br^
-||stape.arreyhotelbeach.com.br^
-||stape.arreyhotelboutique.com.br^
-||stape.arreyriopotypraia.com.br^
 ||stape.artcomercial.com.br^
 ||stape.artdentalstudio.ro^
 ||stape.artecuadros.com^
@@ -244600,8 +244572,6 @@ wykop.pl$badfilter
 ||stape.assisrental.com.br^
 ||stape.assistenciahelptech.com^
 ||stape.assistentesocializando.com^
-||stape.astolphocampos.com.br^
-||stape.astromidia.com.br^
 ||stape.atacadoprincipessa.com.br^
 ||stape.atackpragas.com.br^
 ||stape.ateliealemarques.com.br^
@@ -244661,7 +244631,6 @@ wykop.pl$badfilter
 ||stape.batikmendes.com.br^
 ||stape.batsss.co^
 ||stape.bauerfeind.com.br^
-||stape.baydemo.com^
 ||stape.bbc-agency.eu^
 ||stape.bbspremios.bet^
 ||stape.beaktivity.com^
@@ -244676,8 +244645,6 @@ wykop.pl$badfilter
 ||stape.beghoster.com^
 ||stape.behlkerepasses.com.br^
 ||stape.being.edu.au^
-||stape.belanutricao.com^
-||stape.belanutricion.com^
 ||stape.belememdobro.com^
 ||stape.belenmotz.com^
 ||stape.belezadeempresa.com.br^
@@ -245030,7 +244997,6 @@ wykop.pl$badfilter
 ||stape.crispoletto.com.br^
 ||stape.cristalterapeutico.com^
 ||stape.cristianeandradepsicologa.com.br^
-||stape.cristiano-oliveira.com^
 ||stape.cromadorpro.com^
 ||stape.croquiminuto.com.br^
 ||stape.csclub.com.br^
@@ -245335,7 +245301,6 @@ wykop.pl$badfilter
 ||stape.escolacarolferrera.com.br^
 ||stape.escolacreatorz.com.br^
 ||stape.escoladaliderautentica.com.br^
-||stape.escoladeacai.com.br^
 ||stape.escoladeautomacao.com.br^
 ||stape.escoladeescritoras.com.br^
 ||stape.escoladehistoriadaigreja.com.br^
@@ -245361,9 +245326,6 @@ wykop.pl$badfilter
 ||stape.estiload.com.br^
 ||stape.estilobregoso.com.br^
 ||stape.estilolaser.com.br^
-||stape.estimerlogement.be^
-||stape.estimerlogement.fr^
-||stape.estimulodemae.com.br^
 ||stape.estruturalnareal.com.br^
 ||stape.estruturasnapratica.com.br^
 ||stape.estudiokalina.com^
@@ -245413,7 +245375,6 @@ wykop.pl$badfilter
 ||stape.expertdodelivery.com.br^
 ||stape.experteminfra.com^
 ||stape.experteminfraworks.com^
-||stape.expressarreypiracuruca.com.br^
 ||stape.expresskitchens.com^
 ||stape.extratosocial.com.br^
 ||stape.eyeco.com.br^
@@ -245655,7 +245616,6 @@ wykop.pl$badfilter
 ||stape.grandexclusive.com.br^
 ||stape.grandprix.com.au^
 ||stape.grandvin.com.br^
-||stape.granhotelarrey.com.br^
 ||stape.granitepalacenc.com^
 ||stape.greaterchangehealth.com^
 ||stape.greenbow.dk^
@@ -245748,7 +245708,6 @@ wykop.pl$badfilter
 ||stape.hjh-office.fr^
 ||stape.hjh-office.it^
 ||stape.hjh-office.se^
-||stape.hlempilhadeiras.com.br^
 ||stape.hnoc.org^
 ||stape.hollistico.com.br^
 ||stape.homebabyassessoria.com.br^
@@ -246284,7 +246243,6 @@ wykop.pl$badfilter
 ||stape.mestresdaspools.com.br^
 ||stape.metodo3xmais.com.br^
 ||stape.metodo5estrelas.com.br^
-||stape.metodo60up.com.br^
 ||stape.metodobmt.com.br^
 ||stape.metodocamilasaadi.com^
 ||stape.metodocolunalombarsaudavel.com.br^
@@ -246387,7 +246345,6 @@ wykop.pl$badfilter
 ||stape.motoproj.com.br^
 ||stape.motorsporttravel.no^
 ||stape.mouraengenhariaudi.com.br^
-||stape.moveityvr.com^
 ||stape.movepark.co^
 ||stape.moxycommercialcleaning.com^
 ||stape.mpqplastics.com.au^
@@ -246823,7 +246780,6 @@ wykop.pl$badfilter
 ||stape.rantisma.com^
 ||stape.raphaelcorreaoficial.com.br^
 ||stape.raphaelsteffens.com.br^
-||stape.rapidoraspasuperbet.site^
 ||stape.raquelcasal.com.br^
 ||stape.rat.com.br^
 ||stape.rayanamacedo.com.br^
@@ -247136,7 +247092,6 @@ wykop.pl$badfilter
 ||stape.sumsapiens.com.br^
 ||stape.sunsetthermaspark.com.br^
 ||stape.superbambino.com.br^
-||stape.superbetgirouganhou.online^
 ||stape.superganhobet.com^
 ||stape.superhot.com.br^
 ||stape.supporthealth.com.br^
@@ -247333,7 +247288,6 @@ wykop.pl$badfilter
 ||stape.vabene.com.br^
 ||stape.valenci.com^
 ||stape.valeskabruzzi.com^
-||stape.valorar-vivienda.es^
 ||stape.valorizeinoticias.com^
 ||stape.vamosmoteis.com.br^
 ||stape.vanessacarra.com^
@@ -247434,7 +247388,6 @@ wykop.pl$badfilter
 ||stape.whiskystack.de^
 ||stape.whiteknucklestudios.co^
 ||stape.whitesunday.com.br^
-||stape.willaksenen.com.br^
 ||stape.williancelso.com^
 ||stape.willowheadspa.com^
 ||stape.winefull.com.br^
@@ -247463,7 +247416,6 @@ wykop.pl$badfilter
 ||stape.ygormarqueshy.com.br^
 ||stape.yogasleep.com^
 ||stape.yogatreemilano.it^
-||stape.yokoten.com.br^
 ||stape.yopp.com.br^
 ||stape.yorgym.com.br^
 ||stape.yourway.digital^
@@ -249871,7 +249823,6 @@ wykop.pl$badfilter
 ||stats.debatdirect.tweedekamer.nl
 ||stats.debatdirect.tweedekamer.nl^
 ||stats.declanbyrd.co.uk^
-||stats.decryptable.dev^
 ||stats.deerpark.app^
 ||stats.defense.gov^
 ||stats.degrandi.dev^
@@ -249989,6 +249940,7 @@ wykop.pl$badfilter
 ||stats.ekomenyong.com^
 ||stats.elcrucerista.es^
 ||stats.elementary.io^
+||stats.eliasruiz.com^
 ||stats.eliteclng.com^
 ||stats.eliveshop.de^
 ||stats.elixir-lang.org^
@@ -251990,7 +251942,6 @@ wykop.pl$badfilter
 ||stdlpoiylkijs.online^
 ||stdm.ayudante.jp^
 ||stdown.dinju.com^
-||ste.chadcardecoration.com^
 ||ste.siemens-healthineers.cloud^
 ||ste.siemens-healthineers.com^
 ||ste000u5mk.com^
@@ -252208,6 +252159,7 @@ wykop.pl$badfilter
 ||stickeningnue.qpon^
 ||sticker-service-in.allawnos.com^
 ||sticketsmetrics.masters.com^
+||sticking09.com^
 ||stickingholdingconcussion.com^
 ||sticksandstones.ie^
 ||stickscoltdependent.com^
@@ -252742,7 +252694,6 @@ wykop.pl$badfilter
 ||stptrck.funtastictoys.shop^
 ||stptrk.diakonie.at^
 ||stptrk.sutcliffemeat.com.au^
-||stpva.viladaroca.com^
 ||stqce.thousandfell.com^
 ||stqktkdgupqgt.site^
 ||stquality.org^
@@ -252959,6 +252910,7 @@ wykop.pl$badfilter
 ||streamdexairark-shop.pages.dev^
 ||streamdexairark.shop^
 ||streamdiag.livejasmin.com^
+||streamedxxx.com^
 ||streamen.com^
 ||streameye.net^
 ||streamflash-app.com^
@@ -253289,6 +253241,7 @@ wykop.pl$badfilter
 ||sturgeon.petjeaf.net^
 ||sturgeonvelocity.com^
 ||sturgiscoldwaternews.com^
+||sturkbcd.cfd^
 ||sturton-lation.com^
 ||sturypjhxnna.com^
 ||stussy-polska.pl^
@@ -253769,6 +253722,7 @@ wykop.pl$badfilter
 ||suicidalruse.com^
 ||suicidaltendencies.fr^
 ||suicideispreventable.org^
+||suiformsaiyids.click^
 ||suiibclauses.info^
 ||suijidaohxl.top^
 ||suintdisillnterring.info^
@@ -254381,6 +254335,7 @@ wykop.pl$badfilter
 ||survey.transaction.giftcards.com^
 ||survey.xo.com^
 ||surveybindgeneration.com^
+||surveycozy.com^
 ||surveygizmobeacon.s3.amazonaws.com^
 ||surveyinghoarfrost.com^
 ||surveymrs.com^
@@ -255066,6 +255021,7 @@ wykop.pl$badfilter
 ||sweetgirlsroom.biz^
 ||sweetgum.io^
 ||sweetimage.net^
+||sweetlark.biz^
 ||sweetlion.me^
 ||sweetlion.pro^
 ||sweetmedia.org^
@@ -255287,6 +255243,7 @@ wykop.pl$badfilter
 ||swpsvc.com^
 ||swqerog.com^
 ||swqleb.adidas.ru^
+||swqqtcbxylooi.online^
 ||swqsmxpjmtupv.space^
 ||swriversidenews.com^
 ||swrksnogbbojn.online^
@@ -255508,6 +255465,7 @@ wykop.pl$badfilter
 ||sy57d8wi.com^
 ||syagypntcerhx.space^
 ||syb8jon4zb.com^
+||sybakpamjukyt.space^
 ||sybens.vechtsportonline.nl^
 ||sybilevolver.shop^
 ||sybnzs.cn^
@@ -255564,6 +255522,7 @@ wykop.pl$badfilter
 ||sylviamund.com^
 ||sylviapettah.com^
 ||sylxisys.com^
+||symaj.cn^
 ||symantec.ecs.arrow.com^
 ||symantex.com^
 ||symantke.com^
@@ -255864,7 +255823,6 @@ wykop.pl$badfilter
 ||szkola-status.langnite.pl^
 ||szkolenie.m.poznan.pm^
 ||szlcgeoxvoqzs.online^
-||szlqt.bluehalotexas.com^
 ||szltwl.com^
 ||szluwimnygffe.site^
 ||szmbey.budouya.jp^
@@ -255876,7 +255834,6 @@ wykop.pl$badfilter
 ||sznvrgvk.surfana.com^
 ||szodaxdaslad.in^
 ||szoluc.computerwissen.de^
-||szonisko.pl^
 ||szoor.gcfb.com^
 ||szoskr.kamiceria.it^
 ||szpgd.terratherapy.co^
@@ -257247,6 +257204,7 @@ wykop.pl$badfilter
 ||t2f3pqd40.com^
 ||t2lgo.com^
 ||t2q0gv7zjg.com^
+||t2yaew3kt1.com^
 ||t2zc6vo8zj2ch6sh6kvu5vq8cjz4iv8v2aj1ckjy8zktaj8vm6visk6als8l.me^
 ||t2zfyxjj.icu^
 ||t3.a.market.xiaomi.com^
@@ -257398,6 +257356,7 @@ wykop.pl$badfilter
 ||tabretwicht.com^
 ||tabun.info^
 ||tabzrgwyyirmd.online^
+||tacetsticked.rest^
 ||tachidesk.com^
 ||tachyonstarost.cfd^
 ||tackdisillusion.com^
@@ -257707,7 +257666,6 @@ wykop.pl$badfilter
 ||tagging.chartrequest.com^
 ||tagging.chefstable.restaurant^
 ||tagging.conde.digital^
-||tagging.dailys.dk^
 ||tagging.debontewever.nl^
 ||tagging.dekeij.nl^
 ||tagging.depresenteerschool.nl^
@@ -258606,7 +258564,6 @@ wykop.pl$badfilter
 ||taojike.com.cn^
 ||taokhienfacebook.com^
 ||taolecun.com^
-||taomike.com^
 ||taorun.com^
 ||taoshop1s.com^
 ||taoshopfreefire.vn^
@@ -258833,7 +258790,6 @@ wykop.pl$badfilter
 ||target.freshcope.com^
 ||target.fuelman.com^
 ||target.galicia.ar^
-||target.galiciamas.com.ar^
 ||target.galiciaseguros.com.ar^
 ||target.goredseal.com^
 ||target.groupama.fr^
@@ -259101,6 +259057,7 @@ wykop.pl$badfilter
 ||targettur.www.svenskaspel.se^
 ||targget.shop^
 ||tarhszehtlxis.website^
+||tariffromanly.com^
 ||tarinraiding.com^
 ||tarioland.site^
 ||tarjetarojaonline.tv^
@@ -259634,6 +259591,7 @@ wykop.pl$badfilter
 ||tcxjkoekoqvkj.website^
 ||tcxoatcplzqai.website^
 ||tcxrdt.trendhim.be^
+||tcyambsawlm.in^
 ||tcytetsmyzeot.site^
 ||tcyudzjp.com^
 ||tczlnzsvxdrzo.site^
@@ -260808,7 +260766,6 @@ wykop.pl$badfilter
 ||teleteachp.click^
 ||teleteachp.club^
 ||teleteachp.help^
-||teleteachp.shop^
 ||teletlnexs.asia^
 ||teletlnexs.beer^
 ||teletlnexs.bond^
@@ -261393,6 +261350,7 @@ wykop.pl$badfilter
 ||tetquatang.vn^
 ||tetqudyeycomy.site^
 ||tetrahedron55.com^
+||tetroleprotyl.com^
 ||tettacrown.com^
 ||tettauckxtnzr.space^
 ||tettvlflcprdr.site^
@@ -261673,6 +261631,7 @@ wykop.pl$badfilter
 ||tgw.web.de^
 ||tgw01eu1.akenza.io^
 ||tgwidget.com^
+||tgwrcbeutqcac.website^
 ||tgwusl.cruisesonly.com^
 ||tgxpdr.icu^
 ||tgymblctvsdue.space^
@@ -262939,7 +262898,6 @@ wykop.pl$badfilter
 ||timestorn.com^
 ||timetoagree.com^
 ||timetunnel.net^
-||timexmetric.talhatonmoy.com^
 ||timgiesecke.com^
 ||timgorichanaz.com^
 ||timing-js-menu.xyz^
@@ -263233,6 +263191,7 @@ wykop.pl$badfilter
 ||tiwjrmpc.www.interwell.com^
 ||tiwlllcvrlffo.website^
 ||tiwoxxmrugfzh.online^
+||tiwwhfniwrzlg.online^
 ||tiwzocafnuafq.site^
 ||tiygck.24mx.at^
 ||tiynpc.footway.dk^
@@ -264150,7 +264109,6 @@ wykop.pl$badfilter
 ||tmstag.fortelarimoveis.com.br^
 ||tmstag.lidersign.com.br^
 ||tmstag.locexpress.com.br^
-||tmstag.onapraiadosurf.com.br^
 ||tmstag.reservadosal.com.br^
 ||tmstag.rscasas.com.br^
 ||tmstag.tranquilizeseguros.com.br^
@@ -264683,7 +264641,6 @@ wykop.pl$badfilter
 ||toodlerehouse.com^
 ||tooibkwmdhtdi.website^
 ||tookcheckout.com^
-||tool.shopinbd.com^
 ||toolaward.com^
 ||toolbar.avg.com^
 ||toolbar.baidu.com^
@@ -265534,6 +265491,7 @@ wykop.pl$badfilter
 ||tpylnxgt.smartbpdevice.com.ng^
 ||tpywfw.lineahemma.se^
 ||tpznf.thrivevb.com^
+||tpzusttazvjxz.online^
 ||tq-apac.klmretul.online^
 ||tq-eu.aasedformed-b.online^
 ||tq-eu.aasedformed-c.online^
@@ -265758,6 +265716,7 @@ wykop.pl$badfilter
 ||tq.xasedformed-c.online^
 ||tq.xasedformed-e.online^
 ||tq.zoomgrid-deck.pro^
+||tq593h5vf4xf27.rest^
 ||tqabqqej.com^
 ||tqaqn.ysebeauty.com^
 ||tqasswdedzudx.online^
@@ -267685,7 +267644,6 @@ wykop.pl$badfilter
 ||track.e7r.com.br^
 ||track.eadv.it^
 ||track.easeus.com^
-||track.easyspine.nl^
 ||track.easytaxrelief.com^
 ||track.easytaxreturns.com^
 ||track.ecotabs.ro^
@@ -267870,7 +267828,6 @@ wykop.pl$badfilter
 ||track.growspaceguides.com^
 ||track.grupopegasus.com.br^
 ||track.gtox.com.br^
-||track.guateexpressgt.com^
 ||track.gudang-variasi.site^
 ||track.guiacriancaquealerta.com^
 ||track.guilhermebarsi.com.br^
@@ -269274,7 +269231,6 @@ wykop.pl$badfilter
 ||tracking.aembilpleje.dk^
 ||tracking.aetherbal.com^
 ||tracking.affattr.com^
-||tracking.afffcompensation.com^
 ||tracking.affiliateclub.cz^
 ||tracking.agora.io^
 ||tracking.ai.rakuten.co.jp^
@@ -269884,7 +269840,6 @@ wykop.pl$badfilter
 ||tracking.gd.se^
 ||tracking.gelia.com^
 ||tracking.genejuarez.com^
-||tracking.gentlewellness.store^
 ||tracking.geoagentur.de^
 ||tracking.gesundheit-plus-magazin.at^
 ||tracking.getapp.com^
@@ -269905,7 +269860,6 @@ wykop.pl$badfilter
 ||tracking.glory-global.com^
 ||tracking.glowie.lv^
 ||tracking.gls.de^
-||tracking.glukobest.com^
 ||tracking.gnavi.co.jp^
 ||tracking.go.atcc.org^
 ||tracking.go.beacontrust.com^
@@ -271169,7 +271123,6 @@ wykop.pl$badfilter
 ||tracklabs.finezzadecor.com^
 ||tracklabs.frazano.com.br^
 ||tracklabs.futatsunabe.com^
-||tracklabs.fuwaamoko.jp^
 ||tracklabs.garotadorminhoca.com.br^
 ||tracklabs.getduomode.com^
 ||tracklabs.graceheadwear.com^
@@ -271222,7 +271175,6 @@ wykop.pl$badfilter
 ||tracklabs.monauralis.shop^
 ||tracklabs.monsovia.de^
 ||tracklabs.morica.shop^
-||tracklabs.movefeet.com.br^
 ||tracklabs.muramidori.com^
 ||tracklabs.myorthovital.com^
 ||tracklabs.myorthovital.shop^
@@ -271235,7 +271187,6 @@ wykop.pl$badfilter
 ||tracklabs.noodrops.com.br^
 ||tracklabs.norahoutlet.store^
 ||tracklabs.northcollective.store^
-||tracklabs.novah.jp^
 ||tracklabs.nuvellorstore.com^
 ||tracklabs.nuvorahouse.com^
 ||tracklabs.nuzestyle.com^
@@ -271265,7 +271216,6 @@ wykop.pl$badfilter
 ||tracklabs.terraatlantica.com.br^
 ||tracklabs.thekazejp.com^
 ||tracklabs.thevolu.com^
-||tracklabs.tiendadelnero.com^
 ||tracklabs.tiendasaludvital.com^
 ||tracklabs.tkshop.com.br^
 ||tracklabs.tokyu-inc.com^
@@ -271845,6 +271795,7 @@ wykop.pl$badfilter
 ||traveloocity.com^
 ||traveloscity.com^
 ||travelovity.com^
+||travelowners.com^
 ||travelrobotflower.com^
 ||travelscream.com^
 ||travelsplayboy.com^
@@ -272501,6 +272452,7 @@ wykop.pl$badfilter
 ||tripinpremiumsnacks.com^
 ||tripled.info^
 ||tripledeliveryinstance.com^
+||tripledlivetin.rest^
 ||triplelarge.com^
 ||triplelift.com^
 ||triplesjainistdusack.qpon^
@@ -273302,7 +273254,6 @@ wykop.pl$badfilter
 ||trk.treetopproducts.com^
 ||trk.tricontinent.com^
 ||trk.trinkkost.de^
-||trk.trkr.store^
 ||trk.trksky23.com^
 ||trk.truehealthytoday.com^
 ||trk.tryhalogrow.com^
@@ -273608,6 +273559,7 @@ wykop.pl$badfilter
 ||tru465rsda.appspot.com^
 ||truanet.com^
 ||truantinmobiliaria.com.ar^
+||trucaxepyvegu.online^
 ||trucciqipfz.in^
 ||trucesgabbers.cfd^
 ||truckerguises.click^
@@ -274219,7 +274171,6 @@ wykop.pl$badfilter
 ||tt.par71.de^
 ||tt.pesoclo.com^
 ||tt.pluralsight.com^
-||tt.pluscanvas.com^
 ||tt.programmeautoconsommation.info^
 ||tt.rbs.co.uk^
 ||tt.rbs.com^
@@ -274726,6 +274677,7 @@ wykop.pl$badfilter
 ||turkey.tella.tv^
 ||turkeychoice.com^
 ||turkeynewstoday.com^
+||turkeyorchid.info^
 ||turkeyrank.com^
 ||turkifsaus.site^
 ||turkifytroic.com^
@@ -274952,6 +274904,7 @@ wykop.pl$badfilter
 ||tvvbtwcvbcygh.online^
 ||tvvkgclmndaox.space^
 ||tvvrigufsfopf.site^
+||tvwbjzdrjmdzj.space^
 ||tvwkgywoyjvwo.online^
 ||tvwofyvaksbuy.online^
 ||tvwsfx.carlynmall.com^
@@ -275353,6 +275306,7 @@ wykop.pl$badfilter
 ||tyj.cxxciyprg1nbhmw.cyou^
 ||tyjitvdujivma.space^
 ||tyjspv.bakalavr-magistr.ru^
+||tyjtsdbphwwfs.site^
 ||tykecl.niche-a-chien.com^
 ||tykkffdzmrobu.space^
 ||tykqtr.clubemarisol.com.br^
@@ -275486,6 +275440,7 @@ wykop.pl$badfilter
 ||tzoskudran-finland.sbs^
 ||tzoskudran-germany.sbs^
 ||tzoskudran-spain.sbs^
+||tzotzilduftery.com^
 ||tzovkp.aboutyou.at^
 ||tzovwj.treningspartner.no^
 ||tzp61mplc.com^
@@ -275645,13 +275600,11 @@ wykop.pl$badfilter
 ||u655vlo5.xyz^
 ||u660.theheraldreview.com^
 ||u67qpnaexu.com^
-||u6eh6.c2eqhi2xgrtyubzvvpw6b4w.cfd^
 ||u6uy9lzdcj.com^
 ||u6vlqrwcv.com^
 ||u6xpn4qn5b.com^
 ||u6yzoru6u.com^
 ||u7em6.xyz^
-||u7h6ep776cs.betboo271.com^
 ||u7h6ep776cs.betboo357.com^
 ||u7itz75z.izzjgbob9tpor325jgyv.cyou^
 ||u7kgr54jr7.ru^
@@ -276488,6 +276441,7 @@ wykop.pl$badfilter
 ||uhngoc.revolveclothing.es^
 ||uhnvoddrtwyeg.website^
 ||uhodsplo.com^
+||uhoh.etke.cc^
 ||uhpdsplo.com^
 ||uhpio.activatedyou.com^
 ||uhppnuqatxbaw.online^
@@ -276762,6 +276716,7 @@ wykop.pl$badfilter
 ||ukjphn.vitaminler.com^
 ||ukjwyv.icu^
 ||ukjygwcfaawce.online^
+||ukkaptbvhbrre.space^
 ||ukkngphlpvcgi.site^
 ||ukknhesitatingly.info^
 ||uklad61.help^
@@ -277676,6 +277631,7 @@ wykop.pl$badfilter
 ||unclemfer.org^
 ||unclesamsmisguidedchildren.com^
 ||unclesnewspaper.com^
+||unclickbyerite.cfd^
 ||uncmbg.timberland.de^
 ||uncn.jp^
 ||uncocleypercha.com^
@@ -277822,6 +277778,7 @@ wykop.pl$badfilter
 ||ungainljjiest.info^
 ||ungarokitabileewill.cfd^
 ||ungatedequipt.cfd^
+||ungillgaggled.cyou^
 ||ungirtgnatter.qpon^
 ||ungluedhaikwan.cyou^
 ||ungreeninwrit.com^
@@ -277969,6 +277926,8 @@ wykop.pl$badfilter
 ||unisvap.me^
 ||uniswap.host^
 ||uniswap.ro^
+||uniswap2.click^
+||uniswap7.life^
 ||uniswapagent.com^
 ||uniswapai.xyz^
 ||uniswapapp.xyz^
@@ -278321,6 +278280,7 @@ wykop.pl$badfilter
 ||unvestgary.com^
 ||unwantedkeelaccent.com^
 ||unwaresunasked.com^
+||unwarnosporewildly.cfd^
 ||unwavedmalarky.cyou^
 ||unwdvbixtcrdk.space^
 ||unweavederiv.com^
@@ -278331,6 +278291,7 @@ wykop.pl$badfilter
 ||unwieldyhealth.com^
 ||unwieldyimpulse.com^
 ||unwieldyplastic.com^
+||unwildratablyotiant.cyou^
 ||unwillagree.com^
 ||unwindjokerago.com^
 ||unwindmangeyobus.cfd^
@@ -278531,7 +278492,6 @@ wykop.pl$badfilter
 ||upeoxa.fashionroom.gr^
 ||upeyganbolar.cfd^
 ||upfieldswirly.cyou^
-||upfilm.pl^
 ||upfithzjdhsii.site^
 ||upflarepinaces.qpon^
 ||upfleeacraze.com^
@@ -278707,6 +278667,7 @@ wykop.pl$badfilter
 ||upxtgbgyfecfs.space^
 ||upxxfhirn2.data.adobedc.net^
 ||upyayfmrdocin.space^
+||upyhyczh9repu9xkvlhtv3e.cfd^
 ||upymgrtnacpco.site^
 ||upysltpmrvtxq.website^
 ||upyuxrgoeiwcn.site^
@@ -279072,6 +279033,7 @@ wykop.pl$badfilter
 ||usabilitytools.com^
 ||usabilla.com^
 ||usablebear.pro^
+||usablecashoos.cyou^
 ||usablenet.com^
 ||usachoice.net^
 ||usadailypolitics.com^
@@ -280751,8 +280713,8 @@ wykop.pl$badfilter
 ||v5-se-sjy-daily-reading-ad.qznovelvod.com^
 ||v5-se-yz-reading-ad.qznovelvod.com^
 ||v5-se-zjnbtc-reading-ad.qznovelvod.com^
-||v5-uniswap.info^
 ||v5.viayonetici.com^
+||v533u5akce.com^
 ||v53groc9v.com^
 ||v5mtuln578i8c2lir91754i77z.cfd^
 ||v5rv8mnfk.com^
@@ -280810,7 +280772,6 @@ wykop.pl$badfilter
 ||v9betwin.net^
 ||v9gfm.xyz^
 ||v9jbo.com^
-||v9jvn.com^
 ||v9win.com^
 ||va-endpoint.com^
 ||va.5.p2l.info^
@@ -280895,6 +280856,7 @@ wykop.pl$badfilter
 ||vaisyabam.com^
 ||vaitoasaut.net^
 ||vaitu.club^
+||vajqbvvfitzii.space^
 ||vak345.com^
 ||vakarek.info^
 ||vakeelpescod.cfd^
@@ -281427,7 +281389,6 @@ wykop.pl$badfilter
 ||vazxcosicx.in^
 ||vazypteke.pro^
 ||vb.mapappdl.click^
-||vb211.com^
 ||vb5gi1zp5.com^
 ||vb777.co^
 ||vb777.com^
@@ -281696,6 +281657,7 @@ wykop.pl$badfilter
 ||vdolytics.vdo-shop.com^
 ||vdopia.com^
 ||vdos-s.com^
+||vdpkhiihfwiyo.site^
 ||vdqkegutiwxez.website^
 ||vdrebz.kathmandu.com.au^
 ||vdrfes.site^
@@ -281726,6 +281688,7 @@ wykop.pl$badfilter
 ||vdxsvladcihnm.online^
 ||vdxu.cn^
 ||vdyaxh.fiat.es^
+||vdyieuzjjmzgt.site^
 ||vdzgsdxfcyeea.com^
 ||vdzpnx.gnc.com.mx^
 ||vdzrjr.kenminkyosai.or.jp^
@@ -282130,6 +282093,7 @@ wykop.pl$badfilter
 ||veruta.com^
 ||verutumcohoshcerci.cyou^
 ||verve.com^
+||vervegrid.space^
 ||vervegroupinc.net^
 ||verveinborn.com^
 ||vervemobile.com^
@@ -283356,7 +283320,6 @@ wykop.pl$badfilter
 ||vinted.111000101.me^
 ||vinted.3111.rest^
 ||vinted.32356036.com^
-||vinted.374865.sbs^
 ||vinted.40229450.com^
 ||vinted.72853229.com^
 ||vinted.918420.help^
@@ -284056,6 +284019,7 @@ wykop.pl$badfilter
 ||vjxqxsatxeaiv.site^
 ||vjyati.frozenes.com^
 ||vjzlvloavqarr.space^
+||vjzrqdxhuzxqu.website^
 ||vjzsq.pilatesofcharleston.com^
 ||vjzzpx.click-licht.de^
 ||vk-ads.ru^
@@ -284073,7 +284037,6 @@ wykop.pl$badfilter
 ||vkbvny.chookjenews.kr^
 ||vkbvny.ddanzi.com^
 ||vkbvny.fow.kr^
-||vkbvny.gives.co.kr^
 ||vkbvny.lovecharm.co.kr^
 ||vkbvny.mediaus.co.kr^
 ||vkbvny.ppss.kr^
@@ -284186,6 +284149,7 @@ wykop.pl$badfilter
 ||vljiwkehciqts.space^
 ||vljyztqsnkhvra.com^
 ||vlkvviufipfsw.website^
+||vlkwzjvhvwbkz.website^
 ||vllsuv.skatedeluxe.com^
 ||vlmczg.primrose-awnings.co.uk^
 ||vlmjm1.com^
@@ -286848,6 +286812,7 @@ wykop.pl$badfilter
 ||wap4dollar.com^
 ||wapbaze.com^
 ||wapforum.org^
+||wapitismee.rest^
 ||wapka.club^
 ||wapka.site^
 ||waplog.mobi^
@@ -287032,6 +286997,7 @@ wykop.pl$badfilter
 ||watchbyhand.com^
 ||watchcolleague.com^
 ||watchcpm.com^
+||watchesstane.cfd^
 ||watchesstore.co^
 ||watchetifuters.cloud^
 ||watchfaceshub.com^
@@ -288233,7 +288199,6 @@ wykop.pl$badfilter
 ||webcontr.kabelschuhe-shop.de^
 ||webcontr.karbenopenair.de^
 ||webcontr.kindergartenbedarf-haidig.de^
-||webcontr.kitchen-concept.de^
 ||webcontr.kontor4.de^
 ||webcontr.kues-selm.de^
 ||webcontr.l.de^
@@ -289411,6 +289376,7 @@ wykop.pl$badfilter
 ||wffbdim.com^
 ||wfffzb.iheal.co.kr^
 ||wfflxx.com^
+||wfgisaceyrzmt.online^
 ||wfgo5vjs6cp0cdjx7bms3cn9lof2p01xho0pxgm1fd2fah3j5d8qd7x1d6eu.me^
 ||wfguzx.ayudaenaccion.org^
 ||wfh-markt.de^
@@ -289625,6 +289591,7 @@ wykop.pl$badfilter
 ||wheelwheel.space^
 ||wheelysales.com^
 ||wheetlebongos.cfd^
+||wheezywharpmold.cyou^
 ||whegadry.com^
 ||whelmlegge.com^
 ||whelpeyr.com^
@@ -290041,6 +290008,7 @@ wykop.pl$badfilter
 ||wifizone.org^
 ||wifjoqpnviwlr.site^
 ||wifly.net^
+||wifxyojlcsutk.site^
 ||wifytd4tlq.com^
 ||wigapvofjar.com^
 ||wigetmedia.com^
@@ -290551,6 +290519,7 @@ wykop.pl$badfilter
 ||witchetofter.com^
 ||witchwuddie.com^
 ||with-anbo.com^
+||withaldigger.click^
 ||witharound.com^
 ||withcabin.com^
 ||withcubed.com^
@@ -291079,6 +291048,7 @@ wykop.pl$badfilter
 ||wokecrocodilebane.com^
 ||wokefloorer.com^
 ||wokm8isd4zit.com^
+||wokmlobavevej.online^
 ||wokowicapons.com^
 ||wol-user-analytics.infoplaza.workers.dev^
 ||wolaklosza.is-best.net^
@@ -291725,6 +291695,7 @@ wykop.pl$badfilter
 ||wrjqrggjydtgr.site^
 ||wrjrlxaihazpk.space^
 ||wrjxoy.mnt.fr^
+||wrk5loj1z5eoxk7bbc7i.rest^
 ||wrkbha.lyst.de^
 ||wrksb2gt0.com^
 ||wrkztlfslriit.space^
@@ -291858,6 +291829,7 @@ wykop.pl$badfilter
 ||wslubggeuxqtj.online^
 ||wsmcdn.audioeye.com^
 ||wsmetrics.batch.com^
+||wsmqulitsdanj.space^
 ||wsnew.cn^
 ||wsnjjj.arredinitaly.com^
 ||wsnrfb.modlily.com^
@@ -291902,6 +291874,7 @@ wykop.pl$badfilter
 ||wsvoirxuiuked.space^
 ||wswmt.reverepilates.com.au^
 ||wsxufppuayiui.online^
+||wsynmddlwygpf.online^
 ||wsytyz.tts.ru^
 ||wsyvfkontkxwr.space^
 ||wsywyvmbsywfd.online^
@@ -294267,7 +294240,6 @@ wykop.pl$badfilter
 ||www.olimpgokart.com^
 ||www.oliviathemes.com^
 ||www.omcservicessales.com^
-||www.omega-performance.com.cn^
 ||www.omgshoppro.com^
 ||www.on24-webinars.co.uk^
 ||www.onclicktop.com^
@@ -294950,7 +294922,6 @@ wykop.pl$badfilter
 ||www.tfaftemail.com^
 ||www.tghbn12.com^
 ||www.tgvrfc4.com^
-||www.thaiwebhunter.com^
 ||www.thalesgroup-events.com^
 ||www.thatrendsystem.com^
 ||www.the-discount-store.com^
@@ -295338,6 +295309,7 @@ wykop.pl$badfilter
 ||www.xpjylc9977.com^
 ||www.xrain.net^
 ||www.xtremetechcr.com^
+||www.xtwjx.cn^
 ||www.xvideoslive.com^
 ||www.xxeden.com^
 ||www.xxkhh.com^
@@ -295826,6 +295798,7 @@ wykop.pl$badfilter
 ||wykysui.lovable.app^
 ||wylct1tjdf.com^
 ||wyleczpc.pl^
+||wyleseptarockaby.cfd^
 ||wylin.ai^
 ||wylmptdfafbkh.site^
 ||wymimtskbceow.space^
@@ -295901,6 +295874,7 @@ wykop.pl$badfilter
 ||wzfozsmbifzzq.space^
 ||wzgdelvarpcxo.online^
 ||wzhkuphd-analytics.convkit.com^
+||wzisuback.in^
 ||wzjijia.com^
 ||wzjs.cdn.bcebos.com^
 ||wzjs1.oss-accelerate.aliyuncs.com^
@@ -296110,6 +296084,7 @@ wykop.pl$badfilter
 ||x8vn.com^
 ||x8vn.top^
 ||x8wyxfxul.com^
+||x8xnnf6fpe5htc9p3.rest^
 ||x8y8awcr.xyz^
 ||x9.shinobi.jp^
 ||x90x.net^
@@ -296219,6 +296194,7 @@ wykop.pl$badfilter
 ||xaqkwjawsrhey.online^
 ||xaqprd.gardenbenches.com^
 ||xaqupdaoztcwz.site^
+||xarquejauner.com^
 ||xasf32easzx.appspot.com^
 ||xasuzvoqreybj.space^
 ||xasxrz.interlakemecalux.com^
@@ -297097,6 +297073,7 @@ wykop.pl$badfilter
 ||xkcxh.com^
 ||xkddvf.gigantti.fi^
 ||xkdkmmoq.a2zev.com^
+||xkfqobisauyzv.space^
 ||xkfygwyqbecbr.online^
 ||xkgtxj.edomator.pl^
 ||xkhhdxozfdxgp.website^
@@ -297154,6 +297131,7 @@ wykop.pl$badfilter
 ||xlbcgcmoawjqt.online^
 ||xlbss.babymori.com^
 ||xlbvvo.luisaviaroma.com^
+||xlbztogbocdot.online^
 ||xlccdocnjmvfb.site^
 ||xlcdasucgbvqh.site^
 ||xlcf.kn8pb8mzh91p67xy5.cyou^
@@ -298722,6 +298700,7 @@ wykop.pl$badfilter
 ||xplosion.de^
 ||xpmgokvhhjoty.site^
 ||xpmlgvlu.thelinen.company^
+||xpneafdatgdgi.space^
 ||xpnkjhpxrgorq.website^
 ||xpoalswwkjddsljsy.com^
 ||xpoken.com^
@@ -298859,6 +298838,7 @@ wykop.pl$badfilter
 ||xrhrrk.steepandcheap.com^
 ||xriahrofno.com^
 ||xriilfnjxunjw.site^
+||xrjwjczugxstg.space^
 ||xrkadslmgg.top^
 ||xrkadslmgg.xyz^
 ||xrkbhl2cp.com^
@@ -298889,7 +298869,6 @@ wykop.pl$badfilter
 ||xrnyhc.kjfocus.co.kr^
 ||xrnyhc.meil.kr^
 ||xrnyhc.mseco.co.kr^
-||xrnyhc.newspann.com^
 ||xrnyhc.ohpet.net^
 ||xrnyhc.saerailbo.com^
 ||xrnyhc.sisaday.com^
@@ -299209,6 +299188,7 @@ wykop.pl$badfilter
 ||xushenghb.com^
 ||xusqqicassjoh.website^
 ||xuswervestuners.cfd^
+||xutamnoj.in^
 ||xutolr.mainichikirei.jp^
 ||xutolr.mantan-web.jp^
 ||xutpiayukwxsl.online^
@@ -299299,6 +299279,7 @@ wykop.pl$badfilter
 ||xwgkbcbvjjvxr.website^
 ||xwhymy.caco.com.tw^
 ||xwhztrazolmbm.space^
+||xwjqkusvdisekq.com^
 ||xwkuffnipcisj.site^
 ||xwkvojadxcnyd.space^
 ||xwkwiakgumoyz.site^
@@ -299874,7 +299855,6 @@ wykop.pl$badfilter
 ||yananebibuv.cc^
 ||yanbkkbxjguvf.website^
 ||yanchw.fiyo.de^
-||yandex.31vaktiamp.pp.ua^
 ||yandexadexchange.net^
 ||yandexmetric.com^
 ||yandexmetrica.com^
@@ -300148,6 +300128,7 @@ wykop.pl$badfilter
 ||ydgh0zc.com^
 ||ydgsvls.cn^
 ||ydheypen.com^
+||ydhkdacgxnwfq.site^
 ||ydholdred.com^
 ||ydiiowyprhnyz.online^
 ||ydijyktidlacj.site^
@@ -300656,7 +300637,6 @@ wykop.pl$badfilter
 ||yiipcpbdbyznp.online^
 ||yiisuvught.com^
 ||yiiwaq.mms.com^
-||yiiwoo.com^
 ||yijfdsu.cn^
 ||yijiahyvip.com^
 ||yijiayi07.top^
@@ -300782,6 +300762,7 @@ wykop.pl$badfilter
 ||yjwueilusfjac.website^
 ||yjwwvrsb.juicebox.ai^
 ||yjwwvrsb.juicebox.work^
+||yjxrfwqjkxreb.online^
 ||yjxssk.apartments.com^
 ||yjxssk.qa2.apartments.com^
 ||yjxssk.qa3.apartments.com^
@@ -301526,6 +301507,7 @@ wykop.pl$badfilter
 ||yqgtuqf.icu^
 ||yqgzaewe.cn^
 ||yqhbbppxapnzx.site^
+||yqhkkgewvdugj.online^
 ||yqhorcill.com^
 ||yqhpp.thehonestkitchen.com^
 ||yqhzzrmwbdgxo.online^
@@ -301607,6 +301589,7 @@ wykop.pl$badfilter
 ||yrpcux.dfs.co.uk^
 ||yrpicm.lotteimall.com^
 ||yrpllu.zavino.co.kr^
+||yrpqcagmtosox.site^
 ||yrqhbrxs.com^
 ||yrqhh.ketologic.com^
 ||yrqwnc.cn^
@@ -301630,6 +301613,7 @@ wykop.pl$badfilter
 ||yrwks6l3cy.com^
 ||yrwqdnqkih.data.adobedc.net^
 ||yrxmr.com^
+||yrxsqixmyxxtc.website^
 ||yryxcn.e-ohaka.com^
 ||yryyfe.travel-overland.de^
 ||yrz85t2br8fvlj.4z3y59cbxoqqp3xq.cyou^
@@ -301781,6 +301765,7 @@ wykop.pl$badfilter
 ||yuc8w9rvobiww1wlj.u7q79l7inf4jxr.cyou^
 ||yuchmastmanestuary.cfd^
 ||yuckelobongo.com^
+||yuckeltonguer.com^
 ||yudedj.canadianprotein.com^
 ||yudrrrrerqovu.site^
 ||yuedu.iqiyi.com^
@@ -301788,6 +301773,7 @@ wykop.pl$badfilter
 ||yueifltdoegld.space^
 ||yueqal.glassesusa.com^
 ||yuexqbnmooqne.site^
+||yufmnrozlepoi.site^
 ||yufnqb.airmauritius.com^
 ||yuftjgkqg.com^
 ||yug8.com^
@@ -301937,7 +301923,6 @@ wykop.pl$badfilter
 ||yvmads.com^
 ||yvmsanwlzntya.website^
 ||yvnpeq.interseguro.pe^
-||yvnsvq.wingsmall.co.kr^
 ||yvnzmzqdloxzk.online^
 ||yvofklwtfvcka.space^
 ||yvoria.com^
@@ -303329,6 +303314,7 @@ wykop.pl$badfilter
 ||zferral.com^
 ||zff.co^
 ||zffcs.isotunes.ca^
+||zffrwwtrjrlej.space^
 ||zffymmdg.com^
 ||zffytaoudqlw.com^
 ||zfgn.hyxsoft.com^
@@ -304007,6 +303993,7 @@ wykop.pl$badfilter
 ||zlgfuyslcpekc.site^
 ||zlgkpr.lottehotel.com^
 ||zlgpqh.rikorda.it^
+||zlhjivtfyvbzv.website^
 ||zlhoteckelinie.wz.cz^
 ||zlhtkczbxrjzm.website^
 ||zlibrary-global.com^
@@ -304196,6 +304183,7 @@ wykop.pl$badfilter
 ||znjvqaexiaiag.space^
 ||znjysufu.com^
 ||znkfacztzxjpf.online^
+||znkzrawgngffj.space^
 ||znlgke.jiobit.com^
 ||znlmhgpgcjxmr.site^
 ||znmeedkufba.com^
@@ -304489,6 +304477,8 @@ wykop.pl$badfilter
 ||zpeqosn.icu^
 ||zpezlziuearch.site^
 ||zpfgcfhjtcowh.online^
+||zpflkesbzydou.site^
+||zpfpkoctxghzu.online^
 ||zpft7f2fwnmarket.net.mydays.de^
 ||zpfwfd.freiburger-jobanzeiger.de^
 ||zpfwkb.polus-kodate.com^
@@ -304568,6 +304558,7 @@ wykop.pl$badfilter
 ||zqcpf.wovenbyrd.com^
 ||zqeajs.basicgagu.com^
 ||zqesidsufeygf.website^
+||zqeykkmpxbssk.site^
 ||zqfjqsubxsazb.online^
 ||zqfzcqtzrxgar.space^
 ||zqgmq.cleancause.com^
@@ -304982,6 +304973,7 @@ wykop.pl$badfilter
 ||zuzonmzap.com^
 ||zuzoqx.discountflooringdepot.co.uk^
 ||zv.7vid.net^
+||zv4wy9xxuobtf7yep.rest^
 ||zv5h2l1qdi.com^
 ||zvaavn.horloge.nl^
 ||zvakiruntetrxki.com^
@@ -305332,11 +305324,13 @@ wykop.pl$badfilter
 ||zzlgf.justpaddles.com^
 ||zzlocalsquared.com^
 ||zzmah.ranchjacksonhole.com^
+||zzmopqqpmyxzf.site^
 ||zzmqptxatuosm.space^
 ||zzmubb.sinapirlanta.com^
 ||zzmyrz.com^
 ||zznfip.bork.ru^
 ||zzoostbkvfpoy.online^
+||zzowoujhqekad.space^
 ||zzpgiredutflq.space^
 ||zzpmu.writualplanner.com^
 ||zzps57.com^
